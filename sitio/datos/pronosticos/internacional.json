@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-11-28T13:06:26Z",
-  "fallas": [],
+  "actualizado": "2026-11-28T21:01:07Z",
+  "fallas": [
+    "ciifen"
+  ],
   "cpc": {
     "emitido": "2026-11-12",
     "estado": "El Niño Advisory",
@@ -519,18 +521,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-11-23",
-      "pc1": -1.277,
-      "pc2": -0.269,
-      "amplitud": 1.31
+      "fecha": "2026-11-24",
+      "pc1": -1.196,
+      "pc2": -0.293,
+      "amplitud": 1.23
     },
     "serie": [
-      {
-        "fecha": "2026-10-10",
-        "pc1": 1.064,
-        "pc2": -0.375,
-        "amplitud": 1.13
-      },
       {
         "fecha": "2026-10-11",
         "pc1": 1.211,
@@ -773,27 +769,33 @@
       },
       {
         "fecha": "2026-11-20",
-        "pc1": -0.804,
-        "pc2": 0.353,
-        "amplitud": 0.88
+        "pc1": -0.846,
+        "pc2": 0.314,
+        "amplitud": 0.9
       },
       {
         "fecha": "2026-11-21",
-        "pc1": -1.084,
-        "pc2": 0.078,
-        "amplitud": 1.09
+        "pc1": -1.095,
+        "pc2": 0.048,
+        "amplitud": 1.1
       },
       {
         "fecha": "2026-11-22",
-        "pc1": -1.278,
-        "pc2": -0.138,
-        "amplitud": 1.29
+        "pc1": -1.26,
+        "pc2": -0.154,
+        "amplitud": 1.27
       },
       {
         "fecha": "2026-11-23",
-        "pc1": -1.277,
-        "pc2": -0.269,
-        "amplitud": 1.31
+        "pc1": -1.256,
+        "pc2": -0.27,
+        "amplitud": 1.28
+      },
+      {
+        "fecha": "2026-11-24",
+        "pc1": -1.196,
+        "pc2": -0.293,
+        "amplitud": 1.23
       }
     ],
     "activa": true,
@@ -867,7 +869,8 @@
       "titulo": "Boletin_oceano_septiembre_2026",
       "fecha": "2026-10-02",
       "url": "https://ciifen.org/wp-content/uploads/2026/10/Boletin_oceano_septiembre_2026.pdf"
-    }
+    },
+    "atrasado": true
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (August 2026)",
@@ -947,7 +950,8 @@
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
       "huella": "87949d8ceb57",
       "archivo": "chirps10.png",
-      "fecha": "2026-11-28"
+      "fecha": "2026-11-28",
+      "atrasada": true
     }
   ]
 }
