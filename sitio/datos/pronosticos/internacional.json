@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-11-29T10:30:17Z",
+  "actualizado": "2026-11-29T19:20:45Z",
   "fallas": [],
   "cpc": {
     "emitido": "2026-11-12",
@@ -519,18 +519,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-11-24",
-      "pc1": -1.196,
-      "pc2": -0.293,
-      "amplitud": 1.23
+      "fecha": "2026-11-25",
+      "pc1": -1.054,
+      "pc2": -0.247,
+      "amplitud": 1.08
     },
     "serie": [
-      {
-        "fecha": "2026-10-11",
-        "pc1": 1.211,
-        "pc2": -0.324,
-        "amplitud": 1.25
-      },
       {
         "fecha": "2026-10-12",
         "pc1": 1.307,
@@ -773,27 +767,33 @@
       },
       {
         "fecha": "2026-11-21",
-        "pc1": -1.095,
-        "pc2": 0.048,
-        "amplitud": 1.1
+        "pc1": -1.047,
+        "pc2": 0.029,
+        "amplitud": 1.05
       },
       {
         "fecha": "2026-11-22",
-        "pc1": -1.26,
-        "pc2": -0.154,
-        "amplitud": 1.27
+        "pc1": -1.184,
+        "pc2": -0.158,
+        "amplitud": 1.19
       },
       {
         "fecha": "2026-11-23",
-        "pc1": -1.256,
-        "pc2": -0.27,
-        "amplitud": 1.28
+        "pc1": -1.168,
+        "pc2": -0.26,
+        "amplitud": 1.2
       },
       {
         "fecha": "2026-11-24",
-        "pc1": -1.196,
-        "pc2": -0.293,
-        "amplitud": 1.23
+        "pc1": -1.103,
+        "pc2": -0.276,
+        "amplitud": 1.14
+      },
+      {
+        "fecha": "2026-11-25",
+        "pc1": -1.054,
+        "pc2": -0.247,
+        "amplitud": 1.08
       }
     ],
     "activa": true,
@@ -927,9 +927,9 @@
       "titulo": "Pronóstico de la MJO, ECMWF corregido",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/ECMF_BC.png",
-      "huella": "21350282f865",
+      "huella": "cbf1165ba69c",
       "archivo": "mjo.png",
-      "fecha": "2026-11-28"
+      "fecha": "2026-11-29"
     },
     {
       "id": "gth",
@@ -945,10 +945,9 @@
       "titulo": "Lluvia pronosticada a 10 días, Sudamérica",
       "fuente": "CIIFEN (CHIRPS-GEFS)",
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
-      "huella": "87949d8ceb57",
+      "huella": "19d4631e6f2c",
       "archivo": "chirps10.png",
-      "fecha": "2026-11-28",
-      "atrasada": true
+      "fecha": "2026-11-29"
     }
   ]
 }
