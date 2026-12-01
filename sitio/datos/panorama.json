@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-01T22:25:30Z",
+  "generado": "2026-12-01T22:29:32Z",
   "fecha": "2026-12-01",
   "lectura": [
     {
@@ -30,13 +30,13 @@
     {
       "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 17, entre ellos Chicama, Chira, Zaña, Chancay-Lambayeque; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-01T22:25:30Z",
+      "fecha": "2026-12-01T22:29:32Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 339 distritos en riesgo muy alto por lluvia, hasta el 2 de diciembre; en ellos viven 2 018 047 personas (suma ENSO Perú de los 3 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-01T22:24:00Z",
+      "fecha": "2026-12-01T22:29:02Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -46,9 +46,9 @@
       "url": "https://coen.indeci.gob.pe/mer/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 571 en 7 días; el mayor número en Coronel Portillo (Ucayali), 162.",
+      "t": "Focos de calor detectados por satélite: 581 en 7 días; el mayor número en Coronel Portillo (Ucayali), 166.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
     }
   ],
@@ -214,7 +214,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 24,
+      "focos": 25,
       "n_focos": "alto",
       "dias_fuertes": 7,
       "n_lluvia": "muy alto",
@@ -277,7 +277,7 @@
       "aviso_lluvia_desde": null,
       "mar": 5.12,
       "n_mar": "muy alto",
-      "focos": 22,
+      "focos": 24,
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
@@ -528,7 +528,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 79,
+      "focos": 82,
       "n_focos": "muy alto",
       "dias_fuertes": 6,
       "n_lluvia": "muy alto",
@@ -593,7 +593,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 183,
+      "focos": 187,
       "n_focos": "muy alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -1802,8 +1802,8 @@
       "id": "2501",
       "nombre": "Coronel Portillo",
       "region": "Ucayali",
-      "focos": 162,
-      "frp": 1958.9
+      "focos": 166,
+      "frp": 1975.5
     },
     {
       "id": "1701",
@@ -1827,18 +1827,18 @@
       "frp": 178.3
     },
     {
+      "id": "2202",
+      "nombre": "Bellavista",
+      "region": "San Martin",
+      "focos": 21,
+      "frp": 169.4
+    },
+    {
       "id": "2207",
       "nombre": "Picota",
       "region": "San Martin",
       "focos": 20,
       "frp": 181.9
-    },
-    {
-      "id": "2202",
-      "nombre": "Bellavista",
-      "region": "San Martin",
-      "focos": 18,
-      "frp": 160.5
     },
     {
       "id": "2205",
@@ -1855,18 +1855,18 @@
       "frp": 154.4
     },
     {
+      "id": "1105",
+      "nombre": "Pisco",
+      "region": "Ica",
+      "focos": 13,
+      "frp": 72.0
+    },
+    {
       "id": "0812",
       "nombre": "Quispicanchi",
       "region": "Cusco",
       "focos": 12,
       "frp": 14.2
-    },
-    {
-      "id": "1105",
-      "nombre": "Pisco",
-      "region": "Ica",
-      "focos": 11,
-      "frp": 53.6
     }
   ],
   "rios_altos": [
@@ -2191,7 +2191,7 @@
     "avisos": 3,
     "rojos": 3,
     "rios_altos": 17,
-    "focos": 571,
+    "focos": 581,
     "distritos_riesgo_alto": 766
   }
 }
