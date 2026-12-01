@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-01T17:23:58Z",
+  "actualizado": "2026-12-01T17:32:32Z",
   "fallas": [
     "coen"
   ],
@@ -436,6 +436,11 @@
         "fecha": "2026-12-01T16:26"
       },
       {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16742 – 1/12/2026 / COEN – INDECI / 10:45 HORAS (Reporte N.° 3) LLUVIAS INTENSAS EN EL DISTRITO DE PACOCHA – MOQUEGUA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-12679-22-9-2026-coen-indeci-0650-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-pacocha-moquegua/",
+        "fecha": "2026-12-01T15:45"
+      },
+      {
         "titulo": "REPORTE COMPLEMENTARIO N.° 16740 -1/12/2026 / COEN – INDECI / 10:40 HORAS (Reporte N.º1) INCENDIO FORESTAL EN EL DISTRITO DE VINCHOS – AYACUCHO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1201-1-12-2026-coen-indeci-0058-horas-incendio-forestal-en-el-distrito-de-vinchos-ayacucho/",
         "fecha": "2026-12-01T15:34"
@@ -494,15 +499,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.° 16734 – 1/12/2026 / COEN – INDECI / 06:41 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE YANAHUANCA – PASCO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16734-1-12-2026-coen-indeci-0641-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-yanahuanca-pasco/",
         "fecha": "2026-12-01T11:49"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16733 – 1/12/2026 / COEN – INDECI / 06:21 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE SAN JUAN DE LURIGANCHO – LIMA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16733-1-12-2026-coen-indeci-0621-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-san-juan-de-lurigancho-lima/",
-        "fecha": "2026-12-01T11:46"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-01T17:24:00Z"
+    "leido": "2026-12-01T17:32:33Z"
   },
   "escenario": {
     "vigente": true,
@@ -5150,7 +5150,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-01T17:24:01Z"
+    "leido": "2026-12-01T17:32:38Z"
   },
   "quebradas": {
     "fecha": "2026-12-01",
@@ -8630,7 +8630,7 @@
     },
     "sin_cruce": 110,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-01T17:24:20Z"
+    "leido": "2026-12-01T17:32:57Z"
   },
   "hidro": {
     "avisos": [
@@ -8720,7 +8720,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-01T17:24:21Z"
+    "leido": "2026-12-01T17:32:58Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -23285,11 +23285,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-01T17:24:30Z"
+    "leido": "2026-12-01T17:32:59Z"
   },
   "agua": {
-    "total": 64,
-    "conexiones": 3422393326,
+    "total": 63,
+    "conexiones": 3422391271,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -23322,6 +23322,16 @@
         "distrito": "021801"
       },
       {
+        "eps": "EPS EMAPICA S.A.",
+        "lugar": "Ica, Ica",
+        "conexiones": 17102,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-12",
+        "restablece": "2026-12-13",
+        "distrito": "110101"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "San Juan De Lurigancho, Lima",
         "conexiones": 14374,
@@ -23330,26 +23340,6 @@
         "inicio": "2026-12-07",
         "restablece": "2026-12-08",
         "distrito": "150132"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Comas, Lima",
-        "conexiones": 9749,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-01",
-        "restablece": "2026-12-01",
-        "distrito": "150110"
-      },
-      {
-        "eps": "EPS EMAPICA S.A.",
-        "lugar": "Ica, Ica",
-        "conexiones": 9408,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-01",
-        "restablece": "2026-12-01",
-        "distrito": "110101"
       },
       {
         "eps": "EPS TACNA S.A.",
@@ -23890,6 +23880,16 @@
         "inicio": "2026-12-10",
         "restablece": "2026-12-10",
         "distrito": "080106"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "Saylla, Cusco",
+        "conexiones": 30,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-01",
+        "restablece": "2026-12-01",
+        "distrito": "080107"
       }
     ],
     "distritos": {
@@ -23905,17 +23905,13 @@
         "cortes": 1,
         "conexiones": 20000
       },
+      "110101": {
+        "cortes": 1,
+        "conexiones": 17102
+      },
       "150132": {
         "cortes": 1,
         "conexiones": 14374
-      },
-      "150110": {
-        "cortes": 1,
-        "conexiones": 9749
-      },
-      "110101": {
-        "cortes": 1,
-        "conexiones": 9408
       },
       "230101": {
         "cortes": 1,
@@ -24147,7 +24143,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-01T17:24:30Z"
+    "leido": "2026-12-01T17:33:02Z"
   },
   "incendios": {
     "total": 15,
@@ -24289,7 +24285,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-01T17:24:31Z"
+    "leido": "2026-12-01T17:33:03Z"
   },
   "phisis": {
     "estaciones": [
@@ -26509,7 +26505,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-01T17:24:32Z"
+    "leido": "2026-12-01T17:33:05Z"
   },
   "dhn": {
     "generado": "2026-12-01T14:12:07Z",
@@ -27021,7 +27017,7 @@
         }
       ]
     },
-    "leido": "2026-12-01T17:24:32Z"
+    "leido": "2026-12-01T17:33:06Z"
   },
   "inaigem": {
     "estaciones": [
@@ -27059,7 +27055,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-01T17:24:33Z"
+    "leido": "2026-12-01T17:33:06Z"
   },
   "enfen_docs": {
     "docs": [
