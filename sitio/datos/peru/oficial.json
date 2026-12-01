@@ -1,8 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-01T14:20:23Z",
+  "actualizado": "2026-12-01T14:24:10Z",
   "fallas": [
-    "coen"
+    "coen",
+    "phisis"
   ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -10,7 +11,7 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-01T14:20:24Z"
+    "leido": "2026-12-01T14:24:10Z"
   },
   "coen": {
     "dias": 7,
@@ -502,7 +503,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-01T14:20:25Z"
+    "leido": "2026-12-01T14:24:11Z"
   },
   "escenario": {
     "vigente": true,
@@ -5150,7 +5151,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-01T14:20:28Z"
+    "leido": "2026-12-01T14:24:12Z"
   },
   "quebradas": {
     "fecha": "2026-11-30",
@@ -7242,7 +7243,7 @@
     },
     "sin_cruce": 90,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-01T14:20:38Z"
+    "leido": "2026-12-01T14:24:20Z"
   },
   "hidro": {
     "avisos": [
@@ -7332,7 +7333,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-01T14:20:39Z"
+    "leido": "2026-12-01T14:24:21Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -7452,13 +7453,13 @@
         "rio": "Chira",
         "estacion": "Pte. Simón Rodríguez",
         "lugar": "Amotape, Piura",
-        "valor": 1302.53,
+        "valor": 1291.44,
         "unidad": "m³/s",
         "alerta": 1000.0,
         "emergencia": 1300.0,
         "tendencia": "Ascendente",
-        "hora": "08:00",
-        "estado": "emergencia",
+        "hora": "09:00",
+        "estado": "alerta",
         "estiaje": false,
         "lat": -4.8801,
         "lon": -81.0216,
@@ -7484,12 +7485,12 @@
         "rio": "Chira",
         "estacion": "El Ciruelo",
         "lugar": "Suyo, Piura",
-        "valor": 93.64,
+        "valor": 90.12,
         "unidad": "m³/s",
         "alerta": 800.0,
         "emergencia": 1000.0,
         "tendencia": "Ascendente",
-        "hora": "08:00",
+        "hora": "09:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.299054,
@@ -7980,12 +7981,12 @@
         "rio": "Cotahuasi",
         "estacion": "Cuyau",
         "lugar": "Cotahuasi, Arequipa",
-        "valor": 0.47,
+        "valor": 0.46,
         "unidad": "m",
         "alerta": null,
         "emergencia": null,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "09:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.218517,
@@ -9305,10 +9306,10 @@
         "reporte": "678-2026"
       }
     ],
-    "en_alerta": 2,
-    "en_emergencia": 2,
+    "en_alerta": 3,
+    "en_emergencia": 1,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-01T14:20:44Z"
+    "leido": "2026-12-01T14:24:25Z"
   },
   "ana_embalses": {
     "embalses": [
@@ -9556,7 +9557,7 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-01T14:20:44Z"
+    "leido": "2026-12-01T14:24:26Z"
   },
   "ana_pc": {
     "total": 536,
@@ -9567,7 +9568,7 @@
     },
     "avance_medio": 59.6,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-01T14:20:45Z"
+    "leido": "2026-12-01T14:24:26Z"
   },
   "emergencia": {
     "decretos": {
@@ -14533,7 +14534,7 @@
       "ONRH/DEE_DS_140_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-01T14:20:46Z"
+    "leido": "2026-12-01T14:24:27Z"
   },
   "preparacion": {
     "conteo": {
@@ -21689,7 +21690,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-01T14:20:50Z"
+    "leido": "2026-12-01T14:24:28Z"
   },
   "agua": {
     "total": 60,
@@ -22535,7 +22536,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-01T14:20:51Z"
+    "leido": "2026-12-01T14:24:29Z"
   },
   "incendios": {
     "total": 8,
@@ -22614,7 +22615,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-01T14:20:52Z"
+    "leido": "2026-12-01T14:24:29Z"
   },
   "phisis": {
     "estaciones": [
@@ -24021,7 +24022,8 @@
     ],
     "sobre_umbral": 8,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-01T14:20:59Z"
+    "leido": "2026-12-01T14:20:59Z",
+    "atrasado": false
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -24619,7 +24621,7 @@
         ]
       ]
     },
-    "leido": "2026-12-01T14:21:03Z"
+    "leido": "2026-12-01T14:24:51Z"
   },
   "igp": {
     "e": [
@@ -24824,7 +24826,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-01T14:21:04Z"
+    "leido": "2026-12-01T14:24:51Z"
   },
   "dhn": {
     "generado": "2026-12-01T14:12:07Z",
@@ -25336,7 +25338,7 @@
         }
       ]
     },
-    "leido": "2026-12-01T14:21:04Z"
+    "leido": "2026-12-01T14:24:51Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25374,7 +25376,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-01T14:21:05Z"
+    "leido": "2026-12-01T14:24:52Z"
   },
   "enfen_docs": {
     "docs": [
@@ -25440,6 +25442,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-01T14:21:07Z"
+    "leido": "2026-12-01T14:24:53Z"
   }
 }
