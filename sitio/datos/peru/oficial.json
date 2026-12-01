@@ -1,9 +1,8 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-01T18:24:12Z",
+  "actualizado": "2026-12-01T18:32:59Z",
   "fallas": [
-    "coen",
-    "prono"
+    "coen"
   ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -432,6 +431,16 @@
   "indeci_rss": {
     "reportes": [
       {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1766-2026 Del 01-12-2026",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1766-2026-del-01-12-2026/",
+        "fecha": "2026-12-01T18:28"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO DE CORTO PLAZO ANTE LLUVIAS INTENSAS N334-2026 DEL 01-12-2026",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-de-corto-plazo-ante-lluvias-intensas-n334-2026-del-01-12-2026/",
+        "fecha": "2026-12-01T18:23"
+      },
+      {
         "titulo": "INFORME DE EMERGENCIA N.° 2638 – 1/12/2026 / COEN – INDECI /11:50 HORAS (Informe N.° 2) INCENDIO FORESTAL EN EL DISTRITO DE COLQUEMARCA – CUSCO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-12971-26-9-2026-coen-indeci-1145-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-colquemarca-cusco/",
         "fecha": "2026-12-01T17:08"
@@ -490,20 +499,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.° 16739 – 1/12/2026 / COEN – INDECI / 08:01 HORAS (Reporte N.° 4) LLUVIAS INTENSAS EN EL DISTRITO DE YAMANGO – PIURA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-15405-3-11-2026-coen-indeci-1100-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-yamango-piura/",
         "fecha": "2026-12-01T13:06"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16738 – 1/12/2026 / COEN – INDECI / 07:40 HORAS (Reporte N.º 21) SISMO DE MAGNITUD 6.7 CON EPICENTRO EN EL DISTRITO DE JUNÍN – JUNÍN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1159-20-11-2026-coen-indeci-1940-horas-sismo-de-magnitud-6-7-con-epicentro-en-el-junin-junin/",
-        "fecha": "2026-12-01T12:54"
-      },
-      {
-        "titulo": "REPORTE PRELIMINAR N.º 1203 – 1/12/2026 /COEN – INDECI / 07:25 HORAS LLUVIAS INTENSAS EN EL DISTRITO DE CHUPURO – JUNÍN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1203-1-12-2026-coen-indeci-0725-horas-lluvias-intensas-en-el-distrito-de-chupuro-junin/",
-        "fecha": "2026-12-01T12:35"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-01T18:24:13Z"
+    "leido": "2026-12-01T18:33:01Z"
   },
   "escenario": {
     "vigente": true,
@@ -5151,7 +5150,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-01T18:24:14Z"
+    "leido": "2026-12-01T18:33:05Z"
   },
   "quebradas": {
     "fecha": "2026-12-01",
@@ -8631,7 +8630,7 @@
     },
     "sin_cruce": 110,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-01T18:24:30Z"
+    "leido": "2026-12-01T18:33:19Z"
   },
   "hidro": {
     "avisos": [
@@ -8733,7 +8732,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-01T18:24:33Z"
+    "leido": "2026-12-01T18:33:19Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -23314,11 +23313,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-01T18:24:41Z"
+    "leido": "2026-12-01T18:33:20Z"
   },
   "agua": {
-    "total": 65,
-    "conexiones": 3422413107,
+    "total": 66,
+    "conexiones": 3422413357,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -23881,6 +23880,16 @@
         "distrito": "040307"
       },
       {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "Cusco, Cusco",
+        "conexiones": 250,
+        "tipo": "Imprevista",
+        "motivo": "Cambio de válvula",
+        "inicio": "2026-12-01",
+        "restablece": "2026-12-01",
+        "distrito": "080101"
+      },
+      {
         "eps": "EPS EMAPA CAÑETE S.A",
         "lugar": "Cerro Azul, Lima",
         "conexiones": 215,
@@ -23909,16 +23918,6 @@
         "inicio": "2026-12-01",
         "restablece": "2026-12-02",
         "distrito": "120801"
-      },
-      {
-        "eps": "EPS SIERRA CENTRAL S.R.L.",
-        "lugar": "Tarma, Junin",
-        "conexiones": 150,
-        "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-03",
-        "restablece": "2026-12-03",
-        "distrito": "120701"
       }
     ],
     "distritos": {
@@ -24142,6 +24141,10 @@
         "cortes": 1,
         "conexiones": 489
       },
+      "080101": {
+        "cortes": 1,
+        "conexiones": 250
+      },
       "150504": {
         "cortes": 1,
         "conexiones": 215
@@ -24180,7 +24183,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-01T18:24:42Z"
+    "leido": "2026-12-01T18:33:23Z"
   },
   "incendios": {
     "total": 15,
@@ -24322,7 +24325,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-01T18:24:42Z"
+    "leido": "2026-12-01T18:33:24Z"
   },
   "phisis": {
     "estaciones": [
@@ -26543,7 +26546,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-01T18:25:05Z"
+    "leido": "2026-12-01T18:33:26Z"
   },
   "dhn": {
     "generado": "2026-12-01T14:12:07Z",
@@ -27055,7 +27058,7 @@
         }
       ]
     },
-    "leido": "2026-12-01T18:25:05Z"
+    "leido": "2026-12-01T18:33:26Z"
   },
   "inaigem": {
     "estaciones": [
@@ -27093,7 +27096,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-01T18:25:06Z"
+    "leido": "2026-12-01T18:33:27Z"
   },
   "enfen_docs": {
     "docs": [
