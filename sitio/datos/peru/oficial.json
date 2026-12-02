@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-02T15:25:37Z",
+  "actualizado": "2026-12-02T16:12:58Z",
   "fallas": [
     "coen"
   ],
@@ -502,7 +502,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-02T15:25:38Z"
+    "leido": "2026-12-02T16:13:00Z"
   },
   "escenario": {
     "vigente": true,
@@ -5247,7 +5247,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-02T15:25:44Z"
+    "leido": "2026-12-02T16:13:04Z"
   },
   "quebradas": {
     "fecha": "2026-12-01",
@@ -8727,7 +8727,7 @@
     },
     "sin_cruce": 110,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-02T15:26:02Z"
+    "leido": "2026-12-02T16:13:19Z"
   },
   "hidro": {
     "avisos": [
@@ -8829,7 +8829,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-02T15:26:03Z"
+    "leido": "2026-12-02T16:13:20Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -23330,11 +23330,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-02T15:26:04Z"
+    "leido": "2026-12-02T16:13:21Z"
   },
   "agua": {
-    "total": 67,
-    "conexiones": 3422525970,
+    "total": 68,
+    "conexiones": 3422529970,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -23585,6 +23585,16 @@
         "inicio": "2026-12-11",
         "restablece": "2026-12-12",
         "distrito": "070106"
+      },
+      {
+        "eps": "EPS SEDACAJ S.A.",
+        "lugar": "Cajamarca, Cajamarca",
+        "conexiones": 4000,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-02",
+        "restablece": "2026-12-02",
+        "distrito": "060101"
       },
       {
         "eps": "SEDAPAL",
@@ -23925,16 +23935,6 @@
         "inicio": "2026-12-02",
         "restablece": "2026-12-03",
         "distrito": "021801"
-      },
-      {
-        "eps": "EMSAPA YAULI LA OROYA  S.R.L.",
-        "lugar": "La Oroya, Junin",
-        "conexiones": 200,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-01",
-        "restablece": "2026-12-02",
-        "distrito": "120801"
       }
     ],
     "distritos": {
@@ -24037,6 +24037,10 @@
       "070106": {
         "cortes": 1,
         "conexiones": 5305
+      },
+      "060101": {
+        "cortes": 1,
+        "conexiones": 4000
       },
       "150108": {
         "cortes": 1,
@@ -24204,7 +24208,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-02T15:26:16Z"
+    "leido": "2026-12-02T16:13:23Z"
   },
   "incendios": {
     "total": 15,
@@ -24346,7 +24350,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-02T15:26:17Z"
+    "leido": "2026-12-02T16:13:24Z"
   },
   "phisis": {
     "estaciones": [
@@ -26596,7 +26600,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-02T15:26:19Z"
+    "leido": "2026-12-02T16:13:26Z"
   },
   "dhn": {
     "generado": "2026-12-02T14:21:43Z",
@@ -27108,7 +27112,7 @@
         }
       ]
     },
-    "leido": "2026-12-02T15:26:21Z"
+    "leido": "2026-12-02T16:13:28Z"
   },
   "inaigem": {
     "estaciones": [
@@ -27154,7 +27158,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-02T15:26:21Z"
+    "leido": "2026-12-02T16:13:28Z"
   },
   "enfen_docs": {
     "docs": [
