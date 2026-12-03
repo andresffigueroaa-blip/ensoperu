@@ -1,8 +1,12 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-03T20:27:22Z",
+  "actualizado": "2026-12-03T22:24:12Z",
   "fallas": [
-    "coen"
+    "ana_rios",
+    "ana_embalses",
+    "ana_pc",
+    "emergencia",
+    "prono"
   ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -10,426 +14,442 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-03T20:24:11Z"
+    "leido": "2026-12-03T22:24:12Z"
   },
   "coen": {
     "dias": 7,
-    "total": 129,
+    "total": 118,
     "por_peligro": {
-      "Incendios forestales": 34,
-      "Lluvias intensas": 26,
-      "Huaico (flujo de detritos)": 16,
-      "Vientos fuertes": 15,
-      "Incendios urbanos": 11,
-      "Granizada": 10,
-      "Deslizamiento": 3,
+      "Lluvias intensas": 43,
+      "Inundaciones por desborde ríos (fluvial) ": 14,
+      "Huaico (flujo de detritos)": 14,
+      "Vientos fuertes": 10,
+      "Incendios urbanos": 8,
+      "Deslizamiento": 7,
+      "Granizada": 7,
+      "Incendios forestales": 5,
+      "Derrumbe de roca": 3,
+      "C00 erosión": 2,
       "Derrumbe de cerro": 2,
-      "Sismos": 2,
-      "E00 déficit hídrico": 2,
-      "Inundaciones por saturación del suelo para drenaje (pluvial)": 1,
-      "Inundaciones por desborde ríos (fluvial) ": 1,
-      "Colapso de estructura por agente climático": 1,
       "Inundaciones por desborde de canales o drenes": 1,
-      "Accidentes de transporte acuático fluvial": 1,
       "A00 tormentas eléctricas": 1,
-      "Incendios industriales": 1,
-      "Derrumbe de roca": 1
+      "E00 déficit hídrico": 1
     },
     "por_region": {
-      "12": 8,
-      "15": 6,
-      "25": 9,
-      "09": 8,
-      "05": 4,
-      "19": 5,
-      "08": 18,
-      "02": 24,
-      "06": 7,
-      "03": 6,
-      "18": 2,
-      "11": 2,
-      "01": 2,
-      "16": 1,
-      "24": 6,
-      "04": 2,
-      "20": 4,
-      "10": 1,
-      "22": 4,
-      "17": 2,
-      "13": 2,
+      "19": 9,
+      "03": 17,
       "14": 3,
-      "07": 1,
-      "21": 1
+      "01": 13,
+      "08": 5,
+      "15": 6,
+      "12": 2,
+      "09": 11,
+      "20": 3,
+      "16": 2,
+      "04": 6,
+      "02": 16,
+      "06": 11,
+      "05": 2,
+      "17": 1,
+      "24": 5,
+      "22": 2,
+      "21": 1,
+      "18": 1,
+      "13": 1
     },
     "ultimas": [
       {
-        "fecha": "2026-11-20 13:05",
-        "peligro": "Vientos fuertes",
-        "distrito": "120427",
-        "lugar": "Ricran, Jauja, Junin",
-        "hechos": "Se registraron vientos fuertes que ocasionaron daños materiales (viviendas e infraestructura de educación) en el barrio La Esperanza, distrito de Ricrán, provincia de Jauja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795209218566.pdf",
+        "fecha": "2026-12-03 08:30",
+        "peligro": "Inundaciones por desborde de canales o drenes",
+        "distrito": "190306",
+        "lugar": "Puerto Bermudez, Oxapampa, Pasco",
+        "hechos": "A consecuencias de las lluvias intensas se produjo inundación por desborde de canales afectando la IE 34545 Playapampa en la Comunidad Nativa Playapampa, distrito de Puerto Bermúdez, provincia de Oxapampa.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796326471509.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-20 07:17",
+        "fecha": "2026-12-02 21:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "030202",
+        "lugar": "Andarapa, Andahuaylas, Apurimac",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas y local público) en el distrito de Andarapa, provincia de Andahuaylas.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796316906015.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 19:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "140109",
+        "lugar": "Nueva Arica, Chiclayo, Lambayeque",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo la activación de quebradas causando daños materiales (infraestructura de transporte) en diferentes sectores de la Red Vial Nacional en el distrito de Nueva Arica, provincia de Chiclay",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796313760978.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 19:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "140102",
+        "lugar": "Chongoyape, Chiclayo, Lambayeque",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo la activación de quebradas causando daños materiales (infraestructura de transporte) en la Red Vial Nacional, sector Juana Rios, en el distrito de Chongoyape, provincia de Chiclayo.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796279514936.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 17:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "010302",
+        "lugar": "Chisquilla, Bongara, Amazonas",
+        "hechos": "A consecuencias de lluvias intensas se registraron derrumbes de cerros, caída de rocas y árboles que ocasionaron daños materiales (infraestructura de trasporte) en el sector Piscuyacu – Llován Grande, distrito de Chisquilla, provincia de Bongará.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796262741056.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 16:40",
+        "peligro": "C00 erosión",
+        "distrito": "190108",
+        "lugar": "San Francisco De Asis De Yarusyacan, Pasco, Pasco",
+        "hechos": "Debido a las lluvias intensas, se registró una erosión que causó daños materiales (infraestructura de transporte) en el caserío Chauyar distrito de San Francisco de Asis de Yarusyacan, provincia de Pasco.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796269150689.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 13:15",
+        "peligro": "Lluvias intensas",
+        "distrito": "190105",
+        "lugar": "Ninacaca, Pasco, Pasco",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas) en la localidad matriz de Ninacaca del distrito de Ninacaca, provincia Pasco.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796264323176.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 10:30",
+        "peligro": "Deslizamiento",
+        "distrito": "081106",
+        "lugar": "Kosñipata, Paucartambo, Cusco",
+        "hechos": "Se registró un deslizamiento a consecuencia de las lluvias intensas, que ocasionó daños materiales (infraestructura de transporte) en el sector San Pedro entre el tramo de Chontachaca a San Pedro, distrito de Kosñipata, provincia de Paucartambo.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796266225160.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 06:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "010401",
+        "lugar": "Nieva, Condorcanqui, Amazonas",
+        "hechos": "A consecuencias de las lluvias intensas en la zona se registró el incremento del caudal y posterior desborde del río Nieva se registró el desborde del río Nieva causando una inundación que provocó daños materiales (Vivienda e infraestructura de salud), en el distrito de Nieva, provincia de Condorcanqui.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796245679355.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 04:00",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": null,
+        "lugar": ", Pallasca, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte) en la vía nacional PE – 3N en el tramo Llapo - Tauca en el centro poblado de Llapo, distrito de Llapo, provincia de Pallasca.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796279114727.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 01:07",
         "peligro": "Incendios urbanos",
-        "distrito": "150143",
-        "lugar": "Villa Maria Del Triunfo, Lima, Lima",
-        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (vivienda) en el cruce de las calles Unión y José de Sucre, distrito de Villa María del Triunfo, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795194338574.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-19 17:50",
-        "peligro": "Vientos fuertes",
-        "distrito": "250302",
-        "lugar": "Irazola, Padre Abad, Ucayali",
+        "distrito": "150114",
+        "lugar": "La Molina, Lima, Lima",
         "hechos": "",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795194900634.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796256855995.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 17:14",
+        "fecha": "2026-12-01 22:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "030503",
+        "lugar": "Coyllurqui, Cotabambas, Apurimac",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas y establecimiento de salud) en el sector de Faco Coyllurqui, distrito de Coyllurqui, provincia de Cotabambas.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796267057860.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 19:00",
         "peligro": "Incendios urbanos",
-        "distrito": "150133",
-        "lugar": "San Juan De Miraflores, Lima, Lima",
-        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (vivienda) en la calle Víctor Jara Mz. J Lt. 18 A, distrito de San Juan de Miraflores, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795171631230.pdf",
+        "distrito": "150111",
+        "lugar": "El Agustino, Lima, Lima",
+        "hechos": "Se registró un incendio urbano que causó daños a la vida de una persona y daños y materiales (vivienda) en la calle García Salcedo N° 245, distrito de El Agustino, provincia de Lima.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796208872683.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 15:30",
-        "peligro": "Incendios forestales",
-        "distrito": "250107",
-        "lugar": "Manantay, Coronel Portillo, Ucayali",
-        "hechos": "Se registró un incendio forestal que causó daños materiales (vivienda), sectores diversos (producción agrícola) en el caserío Nuevo Belen, distrito de Manantay, provincia de Coronel Portillo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795152454007.pdf",
+        "fecha": "2026-12-01 18:00",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "120111",
+        "lugar": "Chupuro, Huancayo, Junin",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en la Localidad de Soccos, distrito de Chupuro, provincia de Huancayo.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796183270424.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 15:30",
-        "peligro": "Incendios forestales",
-        "distrito": "090711",
-        "lugar": "Pazos, Tayacaja, Huancavelica",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en las localidades de Chura y Quishuancancha, distrito de Pazos, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795208909047.pdf",
+        "fecha": "2026-12-01 17:00",
+        "peligro": "A00 tormentas eléctricas",
+        "distrito": "090206",
+        "lugar": "Paucara, Acobamba, Huancavelica",
+        "hechos": "Se registraron tormentas eléctricas que causaron daños a la salud de una persona en la localidad de Paucará, distrito de Pucará, provincia de Acobamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796296878131.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 15:15",
-        "peligro": "Incendios forestales",
-        "distrito": "050501",
-        "lugar": "San Miguel, La Mar, Ayacucho",
-        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos (cobertura natural) en el sector Qatunrumi, distrito de San Miguel, provincia de La Mar.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795209262772.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-19 14:00",
+        "fecha": "2026-12-01 17:00",
         "peligro": "Lluvias intensas",
-        "distrito": "190109",
-        "lugar": "Simon Bolivar, Pasco, Pasco",
-        "hechos": "A consecuencia de las lluvias intensas se produjo filtración de agua que causó daños materiales (viviendas) en la comunidad de Yurajhuanca, distrito de Simón Bolívar, provincia Pasco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795138893560.pdf",
+        "distrito": "200406",
+        "lugar": "Salitral, Morropon, Piura",
+        "hechos": "Se registraron lluvias intensas que causaron daños materiales (viviendas y servicios básicos) y medios de vida (agricultura y ganadería) en el Centro Poblado Serran, distrito de Salitral, provincia de Morropón.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796301481074.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 13:52",
-        "peligro": "Incendios forestales",
-        "distrito": "080105",
-        "lugar": "San Sebastian, Cusco, Cusco",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a la salud (persona herida) y a sectores diversos (cobertura natural), en las localidades de Rumiwasi y Machu Andén, distrito de San Sebastián, provincia de Cusco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795145268823.pdf",
+        "fecha": "2026-12-01 17:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "200805",
+        "lugar": "Vice, Sechura, Piura",
+        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas e infraestructura de transporte) en el centro poblado Letira Becará, distrito de Vice, provincia de Sechura",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796256219736.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 11:00",
-        "peligro": "Incendios forestales",
-        "distrito": "090119",
-        "lugar": "Huando, Huancavelica, Huancavelica",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a sectores diversos (cobertura natural) en el anexo Escalera, distrito de Huando, provincia Huancavelica .",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795207072070.pdf",
+        "fecha": "2026-12-01 15:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "160113",
+        "lugar": "San Juan Bautista, Maynas, Loreto",
+        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (viviendas) en el asentamiento humano Ollanta Humala, distrito de San Juan Bautista, provincia de Maynas",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796335395163.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 11:00",
-        "peligro": "Incendios forestales",
+        "fecha": "2026-12-01 13:40",
+        "peligro": "Huaico (flujo de detritos)",
         "distrito": "080601",
         "lugar": "Sicuani, Canchis, Cusco",
-        "hechos": "Se registra un incendio forestal que ocasiona daños diversos (cobertura natural), en el sector Pampaansa, distrito de Sicuani, provincia de Canchis.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795210558822.pdf",
+        "hechos": "A consecuencia de las lluvias intensas se registró un huaico que causó daños materiales (viviendas e infraestructura de transporte) y medios de vida (agricultura) en la comunidad Chihuaco, distrito de Sicuani, provincia de La Canchis.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796229427975.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-19 04:00",
+        "fecha": "2026-12-01 12:30",
         "peligro": "Lluvias intensas",
-        "distrito": "090114",
-        "lugar": "Palca, Huancavelica, Huancavelica",
-        "hechos": "Se registraron lluvias intensas que ocasionaron el incremento del caudal y posterior desborde del Río Palca, causando daños materiales (vivienda) en la localidad y distrito de Palca, provincia de Huancavelica",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795137692820.pdf",
+        "distrito": "080606",
+        "lugar": "San Pablo, Canchis, Cusco",
+        "hechos": "Se registraron lluvias intensas, acompañadas de granizadas, que causaron daños materiales (vivienda) en las comunidades de Irubamba, Roconi, Huayllani, Inca Parte, Chara y Huaroccani, distrito de San Pablo, provincia de Canchis",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796334719315.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 20:30",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "020901",
-        "lugar": "Corongo, Corongo, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de quebradas que generó un huaico, causando daños materiales (infraestructura de transporte, baños termales), en el caserío Aticara, distrito y provincia de Corongo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795174734977.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 18:30",
-        "peligro": "Incendios forestales",
-        "distrito": "080901",
-        "lugar": "Santa Ana, La Convencion, Cusco",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en los sectores de Empalizada Grande y Huayanay Alto, distrito de Santa Ana, provincia de La Convención.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795201616878.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 18:30",
-        "peligro": "Incendios forestales",
-        "distrito": "080902",
-        "lugar": "Echarate, La Convencion, Cusco",
-        "hechos": "Se registra un incendio forestal que ocasiona daños diversos (cobertura natural), en el sector Balcompata, distrito de Echarati, provincia de La Convención.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795137940314.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 18:00",
-        "peligro": "Derrumbe de cerro",
-        "distrito": "021510",
-        "lugar": "Santa Rosa, Pallasca, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas se produjo un derrumbe de cerro que causó daños materiales (infraestructura de transporte) en el sector Quiroz, distrito de Santa Rosa, provincia de Pallasca.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795138423570.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 17:30",
+        "fecha": "2026-12-01 12:06",
         "peligro": "Vientos fuertes",
-        "distrito": "120303",
-        "lugar": "Pichanaqui, Chanchamayo, Junin",
-        "hechos": "Se registraron vientos fuertes que causaron daños materiales (vivienda) en el centro poblado de Maunari Voca Ipoki, distrito de Pichanaqui, provincia de Chanchamayo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795211879178.pdf",
+        "distrito": "030307",
+        "lugar": "Sabaino, Antabamba, Apurimac",
+        "hechos": "Se registraron vientos fuertes que causaron daños materiales (viviendas) en la comunidad de Tijia, distrito de Sabaino, provincia de Antabamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796189945394.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 17:10",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "020508",
-        "lugar": "Huallanca, Bolognesi, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de quebradas que generó un huaico, causando daños materiales (infraestructura de transporte), en los sectores San Pedro y Eymar, distrito Huallanca, provincia Huaylas",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795138557723.pdf",
+        "fecha": "2026-12-01 12:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "010602",
+        "lugar": "Chirimoto, Rodriguez De Mendoza, Amazonas",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por desborde de rio que ocasionó daños materiales (infraestructura vial) y a medios de vida (agricultura), en el sector Chirimoto centro, distrito de Chirimoto, provincia de Rodríguez de Mendoza",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796299735361.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 16:00",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "021510",
-        "lugar": "Santa Rosa, Pallasca, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de quebradas que generó huaico, causando daños materiales (infraestructura de transporte) en el sector de Quiroz, distrito de Santa Rosa, provincia de Pallasca.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795129445187.pdf",
+        "fecha": "2026-12-01 11:00",
+        "peligro": "Derrumbe de cerro",
+        "distrito": "010117",
+        "lugar": "Quinjalca, Chachapoyas, Amazonas",
+        "hechos": "Se registró un derrumbe de cerro que causó daños materiales (infraestructura de transporte) a la altura del Km 57 de la ruta AM-106, el distrito de Quinjalca, provincia de Chachapoyas.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796241526123.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 16:00",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "021901",
-        "lugar": "Sihuas, Sihuas, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en el sector Colpa, distrito y provincia de Sihuas.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795134267453.pdf",
+        "fecha": "2026-12-01 09:50",
+        "peligro": "Vientos fuertes",
+        "distrito": "190308",
+        "lugar": "Constitucion, Oxapampa, Pasco",
+        "hechos": "A consecuencia de los vientos fuertes se produjeron daños materiales (vivienda) en el centro poblado Lorencillo y sector IV etapa, distrito de Constitución, provincia de Oxapampa.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796171051128.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 15:43",
-        "peligro": "Incendios forestales",
-        "distrito": "120608",
-        "lugar": "Rio Tambo, Satipo, Junin",
-        "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural), en el centro poblado de Cutivireni y comunidades nativas de Tincareni y Tsyapo, distrito de Río Tambo, provincia de Satipo .",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795204108219.pdf",
+        "fecha": "2026-12-01 09:18",
+        "peligro": "Deslizamiento",
+        "distrito": "190308",
+        "lugar": "Constitucion, Oxapampa, Pasco",
+        "hechos": "A consecuencia de las lluvias intensas, se registró un deslizamiento que ocasionó daños materiales (vivienda) en el sector IV etapa Asociación de Vivienda Primavera, distrito de Constitución, provincia de Oxapampa.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796168918843.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 15:09",
-        "peligro": "Incendios forestales",
-        "distrito": "080601",
-        "lugar": "Sicuani, Canchis, Cusco",
-        "hechos": "Se registra un incendio forestal que ocasiona daños diversos (cobertura natural), en el sector de Hercca, distrito de Sicuani, provincia de Canchis.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795121463871.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 15:00",
+        "fecha": "2026-12-01 05:30",
         "peligro": "Lluvias intensas",
-        "distrito": "020105",
-        "lugar": "Independencia, Huaraz, Ancash",
-        "hechos": "Se registraron lluvias intensas que causó daños materiales (vivienda) en los centros poblados Huanchac, Huacrajirca y Shancayan distrito de Independencia, provincia de Huaraz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795211393073.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 14:30",
-        "peligro": "Lluvias intensas",
-        "distrito": "061001",
-        "lugar": "Pedro Galvez, San Marcos, Cajamarca",
-        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (centro de salud) en el Sector Asunción, distrito de Pedro Gálvez, provincia de San Marcos.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795106462196.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 14:00",
-        "peligro": "Incendios forestales",
-        "distrito": "030606",
-        "lugar": "Ongoy, Chincheros, Apurimac",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural y medios de vida) en el sector San Pedro, distrito de Ongoy, provincia de Chincheros.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795202678965.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 13:00",
-        "peligro": "Incendios forestales",
-        "distrito": "080101",
-        "lugar": "Cusco, Cusco, Cusco",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el sector de Huillcapata, distrito y provincia de Cusco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795134459046.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 12:31",
-        "peligro": "Incendios forestales",
-        "distrito": "250102",
-        "lugar": "Campoverde, Coronel Portillo, Ucayali",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a sectores diversos (cobertura natural y cultivos) en el caserío de Pimental, distrito de Campo Verde, provincia de Coronel Portillo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795201560839.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 12:27",
-        "peligro": "Incendios forestales",
-        "distrito": "120502",
-        "lugar": "Carhuamayo, Junin, Junin",
-        "hechos": "Se registró un incendio forestal que ocasionó daños materiales a sectores diversos (cobertura natural) en el sector de Quilcacancha, distrito de Carhuamayo, provincia de Junín.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795212991245.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 12:00",
-        "peligro": "Incendios forestales",
-        "distrito": "250105",
-        "lugar": "Yarinacocha, Coronel Portillo, Ucayali",
-        "hechos": "Se registra un incendio forestal que causa daños materiales (vivienda) y sectores diversos (cobertura natural), en la comunidad nativa Santa Teresita de Cashibococha, distrito de Yarinacocha, provincia de Coronel Portillo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795172397905.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 10:30",
-        "peligro": "Incendios forestales",
-        "distrito": "050903",
-        "lugar": "Chalcos, Sucre, Ayacucho",
-        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos ( cobertura natural) en el sector Orotocco, distrito de Chalcos, provincia de Sucre.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795102176250.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 10:30",
-        "peligro": "Incendios forestales",
-        "distrito": "090703",
-        "lugar": "Acraquia, Tayacaja, Huancavelica",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en la localidad Valle del Colca, distrito Acraquia, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795124250253.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 07:40",
-        "peligro": "Incendios forestales",
-        "distrito": "180208",
-        "lugar": "Puquina, General Sanchez Cerro, Moquegua",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a sectores diversos (cobertura natural) en el sector de Maucallacta, distrito de Puquina, provincia de General Sánchez Cerro.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795211285019.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 05:20",
-        "peligro": "Granizada",
-        "distrito": "022001",
-        "lugar": "Yungay, Yungay, Ancash",
-        "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en el centro poblado Chilcabamba, distrito Yanama, provincia Yungay.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795148382210.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-18 04:00",
-        "peligro": "Inundaciones por saturación del suelo para drenaje (pluvial)",
         "distrito": "030301",
         "lugar": "Antabamba, Antabamba, Apurimac",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación, por saturación de suelo para drenaje (pluvial) que causó daños materiales (vivienda) en el sector Jr. Hipólito Unánue, distrito y provincia de Antabamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795066523342.pdf",
+        "hechos": "Se registraron lluvias intensas que causaron daños materiales (viviendas) en la comunidad, distrito y provincia de Antabamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796189684376.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-18 01:07",
-        "peligro": "Sismos",
-        "distrito": "110304",
-        "lugar": "Marcona, Nasca, Ica",
-        "hechos": "Se registró un sismo de magnitud 6.0, con epicentro en el mar, referencia 96 km al oeste de San Juan de Marcona - Nasca - Ica, profundidad 36 km, latitud -15.23 y longitud -76.05, intensidad IV San Juan de Marcona.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795086710502.pdf",
+        "fecha": "2026-12-01 05:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "010607",
+        "lugar": "Mariscal Benavides, Rodriguez De Mendoza, Amazonas",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por desborde de rio que ocasionó daños materiales (viviendas), y a la agricultura, en el sector Tingo, distrito de Mariscal Benavides, provincia de Rodríguez de Mendoza.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796273022579.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-17 21:30",
+        "fecha": "2026-12-01 05:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "090717",
+        "lugar": "Surcubamba, Tayacaja, Huancavelica",
+        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas) y a sectores diversos (producción agrícola) en el centro poblado Vista Alegre, distrito de Surcubamba, provincia de Tayacaja.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796265238375.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 04:00",
         "peligro": "Huaico (flujo de detritos)",
-        "distrito": "190305",
-        "lugar": "Pozuzo, Oxapampa, Pasco",
-        "hechos": "A consecuencias de las lluvias intensas, se produjo un huaico que ocasionó daños materiales (infraestructura de transporte) vía vecinal (PA 647), en la localidad de Quebrada Berastein, distrito de Pozuzo, provincia de Oxapampa.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795028357217.pdf",
+        "distrito": "040308",
+        "lugar": "Chaparra, Caraveli, Arequipa",
+        "hechos": "Debido a las lluvias intensas, se produjo un huaico que ocasionó daños materiales (infraestructura de transporte) en el distrito de Chaparra, provincia de Caravelí.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796162679527.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-17 20:20",
-        "peligro": "Incendios forestales",
-        "distrito": "010609",
-        "lugar": "Omia, Rodriguez De Mendoza, Amazonas",
-        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el centro poblado y distrito de Omia, provincia de Rodríguez de Mendoza.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795040411604.pdf",
+        "fecha": "2026-11-30 23:50",
+        "peligro": "Lluvias intensas",
+        "distrito": "120111",
+        "lugar": "Chupuro, Huancayo, Junin",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (infraestructura de transporte) en la localidad de Soccos, distrito de Chupuro, provincia de Huancayo.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796246549483.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-17 19:15",
-        "peligro": "Granizada",
-        "distrito": "021602",
-        "lugar": "Huayllan, Pomabamba, Ancash",
-        "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en los centros poblados de Putaca, Huanchabamba, Huayllancocha, Ashuaj, Jachaspampa, distrito de Huayllan, provincia de Pomabamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795147257906.pdf",
+        "fecha": "2026-11-30 22:58",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "021408",
+        "lugar": "San Cristobal De Rajan, Ocros, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas se produjo un huaico, que ocasionó daños materiales (infraestructura de transporte) en el sector Puche, centro poblado de Rajan, distrito de San Cristóbal de Rajan, provincia de Ocros.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796316198989.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-17 18:00",
-        "peligro": "Incendios forestales",
-        "distrito": "050105",
-        "lugar": "Chiara, Huamanga, Ayacucho",
-        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos ( cobertura natural) en el centro poblado de Sachabamba, distrito de Chiara, provincia de Huamanga.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795106016447.pdf",
+        "fecha": "2026-11-30 22:49",
+        "peligro": "E00 déficit hídrico",
+        "distrito": "040406",
+        "lugar": "Choco, Castilla, Arequipa",
+        "hechos": "La disminución de las precipitaciones pluviales ha generado un déficit hídrico en el distrito de Choco, provincia de Castilla, ocasionando la reducción de la disponibilidad de agua en fuentes naturales, manantiales, quebradas y sistemas de captación, situación que pone en riesgo la vida y salud de las personas, medios de vida (agricultura y ganadería) y servicios básicos.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1796097265845.pdf",
         "sinpad": null
       },
       {
-        "fecha": "2026-11-17 17:00",
-        "peligro": "Incendios forestales",
-        "distrito": "021009",
-        "lugar": "Masin, Huari, Ancash",
-        "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural) en el centro poblado Taulli, distrito Masin, provincia de Huari.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1795106712130.pdf",
+        "fecha": "2026-11-30 22:41",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "040413",
+        "lugar": "Uraca, Castilla, Arequipa",
+        "hechos": "La ocurrencia de precipitaciones pluviales intensas durante la temporada de lluvias 2026-2027 podría ocasionar el incremento del caudal del río Majes y su posterior desborde en el distrito de Uraca, provincia de Castilla, fenómeno que generaría inundaciones, erosión y socavación de sus márgenes, con riesgo de daños a la vida y salud de las personas, daños materiales (viviendas, servicios básicos, ",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1796096727235.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 20:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "090117",
+        "lugar": "Yauli, Huancavelica, Huancavelica",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en la localidad de Antacancha Castilla en el distrito de Yauli, provincia Huancavelica.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796327942267.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 19:55",
+        "peligro": "Derrumbe de roca",
+        "distrito": "040303",
+        "lugar": "Atico, Caraveli, Arequipa",
+        "hechos": "Debido a lluvias intensas, se produjo un derrumbe de roca que causó daños materiales (infraestructura de transporte) en el sector Quebrada Honda, distrito de Atico, provincia de Caravelí.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796247628924.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 19:50",
+        "peligro": "Vientos fuertes",
+        "distrito": "030606",
+        "lugar": "Ongoy, Chincheros, Apurimac",
+        "hechos": "Se registraron vientos fuertes que causaron daños materiales (infraestructura de educación) en el sector Cercado Ongoy, distrito de Ongoy, provincia de chincheros.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796190882094.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 19:40",
+        "peligro": "Derrumbe de roca",
+        "distrito": "040206",
+        "lugar": "Ocoña, Camana, Arequipa",
+        "hechos": "30/11/2026 22:32 horas Se registró un derrumbe de roca que causó daños materiales (infraestructura de transporte) en la carretera Panamericana Sur Km 762 al 782, sector La Planchada, distrito de Ocoña, provincia de Camaná. 2/12/2026 02:30 horas A consecuencia de las lluvias intensas, se registra un derrumbe de roca, ocasionando daños materiales (infraestructura de transporte) en la carretera Panam",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796297588467.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 18:10",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "020509",
+        "lugar": "Huasta, Bolognesi, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte) en el centro poblado Pampan, distrito Huasta, provincia Bolognesi.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796181559128.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 18:00",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "020512",
+        "lugar": "Mangas, Bolognesi, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte) en el centro poblado de Nanis, distrito de Mangas, provincia de Bolognesi",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796169319521.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-11-30 17:53",
+        "peligro": "Incendios urbanos",
+        "distrito": "150132",
+        "lugar": "San Juan De Lurigancho, Lima, Lima",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el asentamiento humano Señor Hijos de 27 de Marzo Mz. I lotes 11, 12 y 13, distrito de San Juan de Lurigancho, provincia de Lima.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796124326991.pdf",
         "sinpad": null
       }
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-11-20T22:24:15Z",
-    "atrasado": true
+    "leido": "2026-12-03T22:24:14Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16879 – 3/12/2026 / COEN – INDECI / 16:50 HORAS (Reporte N.° 2) INCENDIO URBANO EN EL DISTRITO DE SAN JUAN BAUTISTA – LORETO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16798-2-12-2026-coen-indeci-0445-horas-reporte-n-1-incendio-urbano-en-el-distrito-de-san-juan-bautista-loreto/",
+        "fecha": "2026-12-03T22:08"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 16878 – 3/12/2026 / COEN-INDECI / 16:30 HORAS (Reporte N.° 3) INCENDIO FORESTAL EN EL DISTRITO DE CAMPO VERDE – UCAYALI",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1157-19-11-2026-coen-indeci-0540-horas-incendio-forestal-en-el-distrito-de-campo-verde-ucayali/",
+        "fecha": "2026-12-03T22:02"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16877 – 3/12/2026 / COEN – INDECI / 16:25 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE SANTA ROSA – CAJAMARCA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16787-1-12-2026-coen-indeci-2305-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-santa-rosa-cajamarca/",
+        "fecha": "2026-12-03T21:41"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16876 – 3/12/2026/ COEN – INDECI / 16:20 HORAS (Reporte N.º 3) LLUVIAS INTENSAS EN EL DISTRITO DE SAN PABLO – CUSCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16805-2-12-2026-coen-indeci-1220-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-san-pablo-cusco/",
+        "fecha": "2026-12-03T21:39"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO N°337 MONITOREO DE PELIGROS Y PERSPECTIVAS 03 DE DICIEMBRE DE 2026 15:00 h",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-n337-monitoreo-de-peligros-y-perspectivas-03-de-diciembre-de-2026-1500-h/",
+        "fecha": "2026-12-03T21:16"
+      },
       {
         "titulo": "INFORME DE EMERGENCIA N.° 2654 – 3/12/2026 / COEN – INDECI / 15:10 HORAS (Informe N.º 1) GRANIZADA EN EL DISTRITO DE MARÍA PARADO DE BELLIDO – AYACUCHO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16405-24-11-2026-coen-indeci-2200-horas-reporte-n-1-granizada-en-el-distrito-de-maria-parado-de-bellido-ayacucho/",
@@ -474,35 +494,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.° 16869 – 3/12/2026 / COEN-INDECI / 11:40 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE CHONGOYAPE – LAMBAYEQUE",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16698-30-11-2026-coen-indeci-1427-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-chongoyape-lambayeque/",
         "fecha": "2026-12-03T17:01"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16868 – 3/12/2026 / COEN-INDECI / 11:35 HORAS (Reporte N.° 1) HUAICO EN EL DISTRITO DE SAN CRISTÓBAL DE RAJAN – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16868-3-12-2026-coen-indeci-1135-horas-reporte-n-1-huaico-en-el-distrito-de-san-cristobal-de-rajan-ancash/",
-        "fecha": "2026-12-03T16:58"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1782-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1782-2026-indeci-coen/",
-        "fecha": "2026-12-03T16:19"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16867 – 3/12/2026 / COEN – INDECI / 10:55 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE NUEVA ARICA – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1212-3-12-2026-coen-indeci-0130-horas-lluvias-intensas-en-el-distrito-de-nueva-arica-lambayeque/",
-        "fecha": "2026-12-03T16:17"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16850 – 3/12/2026 / COEN – INDECI / 01:40 HORAS (Reporte N.º 3) LLUVIAS INTENSAS EN EL DISTRITO DE MARCAVELICA – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16371-24-11-2026-coen-indeci-0740-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-marcavelica-piura/",
-        "fecha": "2026-12-03T14:47"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16866 – 3/12/2026 / COEN – INDECI / 07:20 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE SALITRAL – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16866-3-12-2026-coen-indeci-0720-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-salitral-piura/",
-        "fecha": "2026-12-03T12:46"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-03T20:27:23Z"
+    "leido": "2026-12-03T22:24:18Z"
   },
   "escenario": {
     "vigente": true,
@@ -2097,7 +2092,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-03T20:27:27Z"
+    "leido": "2026-12-03T22:24:20Z"
   },
   "quebradas": {
     "fecha": "2026-12-02",
@@ -5417,7 +5412,7 @@
     },
     "sin_cruce": 89,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-03T20:27:40Z"
+    "leido": "2026-12-03T22:24:34Z"
   },
   "hidro": {
     "avisos": [
@@ -5483,7 +5478,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-03T20:27:41Z"
+    "leido": "2026-12-03T22:24:35Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -7619,7 +7614,8 @@
     "en_alerta": 2,
     "en_emergencia": 1,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-03T20:24:39Z"
+    "leido": "2026-12-03T20:24:39Z",
+    "atrasado": false
   },
   "ana_embalses": {
     "embalses": [
@@ -7878,7 +7874,8 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-03T20:24:40Z"
+    "leido": "2026-12-03T20:24:40Z",
+    "atrasado": false
   },
   "ana_pc": {
     "total": 536,
@@ -7889,7 +7886,8 @@
     },
     "avance_medio": 63.9,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-03T20:24:40Z"
+    "leido": "2026-12-03T20:24:40Z",
+    "atrasado": false
   },
   "emergencia": {
     "decretos": {
@@ -12855,7 +12853,8 @@
       "ONRH/DEE_DS_140_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-03T20:24:41Z"
+    "leido": "2026-12-03T20:24:41Z",
+    "atrasado": false
   },
   "preparacion": {
     "conteo": {
@@ -20011,11 +20010,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-03T20:27:42Z"
+    "leido": "2026-12-03T22:26:02Z"
   },
   "agua": {
-    "total": 64,
-    "conexiones": 3422445190,
+    "total": 67,
+    "conexiones": 3422461892,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -20106,6 +20105,16 @@
         "inicio": "2026-12-08",
         "restablece": "2026-12-08",
         "distrito": "230101"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa Maria Del Triunfo, Lima",
+        "conexiones": 8960,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-03",
+        "restablece": "2026-12-04",
+        "distrito": "150143"
       },
       {
         "eps": "EPS SEDALORETO S.A.",
@@ -20219,6 +20228,16 @@
       },
       {
         "eps": "SEDAPAL",
+        "lugar": "Santiago De Surco, Lima",
+        "conexiones": 4874,
+        "tipo": "Programada",
+        "motivo": "Otros",
+        "inicio": "2026-12-03",
+        "restablece": "2026-12-04",
+        "distrito": "150140"
+      },
+      {
+        "eps": "SEDAPAL",
         "lugar": "Rimac, Lima",
         "conexiones": 4020,
         "tipo": "Imprevista",
@@ -20248,6 +20267,16 @@
         "distrito": "150125"
       },
       {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "Zorritos, Tumbes",
+        "conexiones": 3500,
+        "tipo": "Imprevista",
+        "motivo": " suspensión del servicio de agua potable extendida por colmatación del canal la peña en 19 puntos críticos por activación de quebrada",
+        "inicio": "2026-11-30",
+        "restablece": "2026-12-12",
+        "distrito": "240201"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Pachacamac, Lima",
         "conexiones": 3430,
@@ -20256,16 +20285,6 @@
         "inicio": "2026-12-11",
         "restablece": "2026-12-12",
         "distrito": "150123"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Villa Maria Del Triunfo, Lima",
-        "conexiones": 3004,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-11",
-        "distrito": "150143"
       },
       {
         "eps": "SEDAPAL",
@@ -20336,6 +20355,16 @@
         "inicio": "2026-12-10",
         "restablece": "2026-12-11",
         "distrito": "150102"
+      },
+      {
+        "eps": "EMAPACOP S.A.",
+        "lugar": "Calleria, Ucayali",
+        "conexiones": 2372,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-03",
+        "restablece": "2026-12-03",
+        "distrito": "250101"
       },
       {
         "eps": "SEDAPAL",
@@ -20586,36 +20615,6 @@
         "inicio": "2026-12-02",
         "restablece": "2026-12-03",
         "distrito": "021801"
-      },
-      {
-        "eps": "EPS SIERRA CENTRAL S.R.L.",
-        "lugar": "Tarma, Junin",
-        "conexiones": 150,
-        "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-03",
-        "restablece": "2026-12-03",
-        "distrito": "120701"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Santiago, Cusco",
-        "conexiones": 100,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-10",
-        "distrito": "080106"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Wanchaq, Cusco",
-        "conexiones": 100,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-03",
-        "restablece": "2026-12-03",
-        "distrito": "080108"
       }
     ],
     "distritos": {
@@ -20654,6 +20653,10 @@
       "230101": {
         "cortes": 1,
         "conexiones": 9000
+      },
+      "150143": {
+        "cortes": 1,
+        "conexiones": 8960
       },
       "160101": {
         "cortes": 1,
@@ -20699,6 +20702,10 @@
         "cortes": 1,
         "conexiones": 5305
       },
+      "150140": {
+        "cortes": 1,
+        "conexiones": 4874
+      },
       "150128": {
         "cortes": 1,
         "conexiones": 4020
@@ -20711,13 +20718,13 @@
         "cortes": 1,
         "conexiones": 3585
       },
+      "240201": {
+        "cortes": 1,
+        "conexiones": 3500
+      },
       "150123": {
         "cortes": 1,
         "conexiones": 3430
-      },
-      "150143": {
-        "cortes": 1,
-        "conexiones": 3004
       },
       "150117": {
         "cortes": 1,
@@ -20746,6 +20753,10 @@
       "150102": {
         "cortes": 1,
         "conexiones": 2401
+      },
+      "250101": {
+        "cortes": 1,
+        "conexiones": 2372
       },
       "150101": {
         "cortes": 1,
@@ -20877,11 +20888,20 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-03T20:27:44Z"
+    "leido": "2026-12-03T22:26:04Z"
   },
   "incendios": {
-    "total": 1,
+    "total": 2,
     "lista": [
+      {
+        "fecha": "2026-12-03",
+        "hora": "16:50",
+        "lugar": "San Francisco De Cayran, Huanuco",
+        "distrito": "100107",
+        "cobertura": "Cobertura Forestal",
+        "lat": -9.97562,
+        "lon": -76.29775
+      },
       {
         "fecha": "2026-12-03",
         "hora": "08:30",
@@ -20893,14 +20913,14 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-03T20:27:45Z"
+    "leido": "2026-12-03T22:26:04Z"
   },
   "phisis": {
     "estaciones": [
       {
         "estacion": "Sauzal",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Felipe, Cajamarca",
@@ -20910,7 +20930,7 @@
       {
         "estacion": "Puente Eguiguren",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Piura, Piura",
@@ -20920,7 +20940,7 @@
       {
         "estacion": "El Tigre",
         "cuenca": "Cuenca Tumbes",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jacinto, Tumbes",
@@ -20940,7 +20960,7 @@
       {
         "estacion": "Puente Ñacara",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chulucanas, Piura",
@@ -20950,7 +20970,7 @@
       {
         "estacion": "Tambogrande",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Tambo Grande, Piura",
@@ -20960,7 +20980,7 @@
       {
         "estacion": "Salitral",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Salitral, Piura",
@@ -20970,7 +20990,7 @@
       {
         "estacion": "Hacienda Barrios",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Juan De Bigote, Piura",
@@ -20980,7 +21000,7 @@
       {
         "estacion": "San Pedro",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Morropon, Piura",
@@ -20990,7 +21010,7 @@
       {
         "estacion": "La Ardilla",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
@@ -21000,7 +21020,7 @@
       {
         "estacion": "Pte. Simón Rodríguez",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "rojo",
         "variable": "caudal",
         "lugar": "Amotape, Piura",
@@ -21010,7 +21030,7 @@
       {
         "estacion": "Pte. Int. Macara",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -21020,7 +21040,7 @@
       {
         "estacion": "Alamor",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
@@ -21030,7 +21050,7 @@
       {
         "estacion": "Lagartera",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Las Lomas, Piura",
@@ -21040,7 +21060,7 @@
       {
         "estacion": "El Ciruelo",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -21060,7 +21080,7 @@
       {
         "estacion": "Puente Lutis",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Miracosta, Cajamarca",
@@ -21120,7 +21140,7 @@
       {
         "estacion": "Cirato",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -21130,7 +21150,7 @@
       {
         "estacion": "Huallape",
         "cuenca": "Cuenca Chinchipe",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Santa Rosa, Cajamarca",
@@ -21140,7 +21160,7 @@
       {
         "estacion": "Corral Quemado",
         "cuenca": "Intercuenca Alto Marañón III",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cumba, Amazonas",
@@ -21150,7 +21170,7 @@
       {
         "estacion": "Cañad",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -21160,7 +21180,7 @@
       {
         "estacion": "Túnel Chotano",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cochabamba, Cajamarca",
@@ -21170,7 +21190,7 @@
       {
         "estacion": "Salinar",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ascope, La Libertad",
@@ -21220,7 +21240,7 @@
       {
         "estacion": "Balsas",
         "cuenca": "Intercuenca Alto Marañón IV",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Utco, Cajamarca",
@@ -21230,7 +21250,7 @@
       {
         "estacion": "Yónan Gore",
         "cuenca": "Cuenca Jequetepeque",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Yonan, Cajamarca",
@@ -21240,7 +21260,7 @@
       {
         "estacion": "Pte. Chilete",
         "cuenca": "Cuenca Jequetepeque",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Chilete, Cajamarca",
@@ -21250,7 +21270,7 @@
       {
         "estacion": "Puente Palmira",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cascas, La Libertad",
@@ -21260,7 +21280,7 @@
       {
         "estacion": "El Tambo",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Marmot, La Libertad",
@@ -21270,7 +21290,7 @@
       {
         "estacion": "Picoy",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pachangara, Lima",
@@ -21290,7 +21310,7 @@
       {
         "estacion": "Condorcerro",
         "cuenca": "Cuenca Santa",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chao, La Libertad",
@@ -21300,7 +21320,7 @@
       {
         "estacion": "San Mateo",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Mateo, Lima",
@@ -21310,7 +21330,7 @@
       {
         "estacion": "Puente Huachipa",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Lurigancho, Lima",
@@ -21320,7 +21340,7 @@
       {
         "estacion": "Antapucro",
         "cuenca": "Cuenca Lurín",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Antioquia, Lima",
@@ -21330,7 +21350,7 @@
       {
         "estacion": "La Capilla",
         "cuenca": "Cuenca Mala",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calango, Lima",
@@ -21360,7 +21380,7 @@
       {
         "estacion": "Socsi",
         "cuenca": "Cuenca Cañete",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lunahuana, Lima",
@@ -21370,7 +21390,7 @@
       {
         "estacion": "Sayán",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Sayan, Lima",
@@ -21380,7 +21400,7 @@
       {
         "estacion": "Chosica",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lurigancho, Lima",
@@ -21390,7 +21410,7 @@
       {
         "estacion": "Pariacancha",
         "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huaros, Lima",
@@ -21400,7 +21420,7 @@
       {
         "estacion": "Santo Domingo",
         "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huaral, Lima",
@@ -21410,7 +21430,7 @@
       {
         "estacion": "Puente Callantama",
         "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lampian, Lima",
@@ -21420,7 +21440,7 @@
       {
         "estacion": "Obrajillo",
         "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Buenaventura, Lima",
@@ -21440,7 +21460,7 @@
       {
         "estacion": "Letrayoc",
         "cuenca": "Cuenca Pisco",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancano, Ica",
@@ -21460,7 +21480,7 @@
       {
         "estacion": "Los Molinos",
         "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jose De Los Molinos, Ica",
@@ -21490,7 +21510,7 @@
       {
         "estacion": "Challaca",
         "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Santiago De Chocorvos, Huancavelica",
@@ -21500,7 +21520,7 @@
       {
         "estacion": "Cuyau",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cotahuasi, Arequipa",
@@ -21550,7 +21570,7 @@
       {
         "estacion": "Charcani",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cayma, Arequipa",
@@ -21560,7 +21580,7 @@
       {
         "estacion": "Puente Del Diablo",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Uchumayo, Arequipa",
@@ -21570,7 +21590,7 @@
       {
         "estacion": "Sibayo",
         "cuenca": "Cuenca Camaná",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Callalli, Arequipa",
@@ -21580,7 +21600,7 @@
       {
         "estacion": "Sumbay",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Antonio De Chuca, Arequipa",
@@ -21590,7 +21610,7 @@
       {
         "estacion": "Tingo Grande",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jacobo Hunter, Arequipa",
@@ -21600,7 +21620,7 @@
       {
         "estacion": "Boyadero",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Vitor, Arequipa",
@@ -21610,7 +21630,7 @@
       {
         "estacion": "Ancoaque",
         "cuenca": "Cuenca Mauri",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -21660,7 +21680,7 @@
       {
         "estacion": "Ticapampa",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Ilabaya, Tacna",
@@ -21680,7 +21700,7 @@
       {
         "estacion": "La Tranca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Inclan, Tacna",
@@ -21690,7 +21710,7 @@
       {
         "estacion": "Cerro Blanco",
         "cuenca": "Intercuenca 13155",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calana, Tacna",
@@ -21700,7 +21720,7 @@
       {
         "estacion": "Caplina",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Palca, Tacna",
@@ -21710,7 +21730,7 @@
       {
         "estacion": "Puente Talapalca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Heroes Albarracin, Tacna",
@@ -21720,7 +21740,7 @@
       {
         "estacion": "Coranchay",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cairani, Tacna",
@@ -21730,7 +21750,7 @@
       {
         "estacion": "Túnel Kovire",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -21750,7 +21770,7 @@
       {
         "estacion": "Challata",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Pachia, Tacna",
@@ -21800,7 +21820,7 @@
       {
         "estacion": "Yurimaguas Dhn",
         "cuenca": "Intercuenca Medio Bajo Huallaga",
-        "fecha": "2026-12-02T11:00:00Z",
+        "fecha": "2026-12-03T11:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Yurimaguas, Loreto",
@@ -21890,7 +21910,7 @@
       {
         "estacion": "Shanao",
         "cuenca": "Cuenca Mayo",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Shanao, San Martin",
@@ -21900,7 +21920,7 @@
       {
         "estacion": "Huayabamba",
         "cuenca": "Cuenca Huayabamba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Juanjui, San Martin",
@@ -21920,7 +21940,7 @@
       {
         "estacion": "Biavo",
         "cuenca": "Cuenca Biabo",
-        "fecha": "2026-12-02T23:00:00Z",
+        "fecha": "2026-12-03T19:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Alto Biavo, San Martin",
@@ -22030,7 +22050,7 @@
       {
         "estacion": "Tingo María",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -22040,7 +22060,7 @@
       {
         "estacion": "Taruca",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Santa Maria Del Valle, Huanuco",
@@ -22060,7 +22080,7 @@
       {
         "estacion": "Pte. Bella",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -22070,7 +22090,7 @@
       {
         "estacion": "Puente Tocache",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "amarillo",
         "variable": "A",
         "lugar": "Tocache, San Martin",
@@ -22110,7 +22130,7 @@
       {
         "estacion": "Salcca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Pablo, Cusco",
@@ -22130,7 +22150,7 @@
       {
         "estacion": "Puente Pampas",
         "cuenca": "Cuenca Pampas",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ocros, Ayacucho",
@@ -22140,7 +22160,7 @@
       {
         "estacion": "Intihuatana Km105",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Machupicchu, Cusco",
@@ -22150,7 +22170,7 @@
       {
         "estacion": "Pisac",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pisac, Cusco",
@@ -22160,7 +22180,7 @@
       {
         "estacion": "Chilca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ollantaytambo, Cusco",
@@ -22170,7 +22190,7 @@
       {
         "estacion": "Santa Rosa Chapimarca",
         "cuenca": "Intercuenca Alto Apurímac",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Colcabamba, Apurimac",
@@ -22190,7 +22210,7 @@
       {
         "estacion": "Huancasaya",
         "cuenca": "Cuenca Suches",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cojata, Puno",
@@ -22300,7 +22320,7 @@
       {
         "estacion": "Puente Desaguadero",
         "cuenca": "Lago Titicaca",
-        "fecha": "2026-12-03T20:00:00Z",
+        "fecha": "2026-12-03T22:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Desaguadero, Puno",
@@ -22310,7 +22330,7 @@
       {
         "estacion": "Puente Ramis",
         "cuenca": "Intercuenca Ramis",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancane, Puno",
@@ -22320,7 +22340,7 @@
       {
         "estacion": "Muelle Enafer",
         "cuenca": "Intercuenca 0173",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Puno, Puno",
@@ -22330,7 +22350,7 @@
       {
         "estacion": "Pte. Carretera Ilave",
         "cuenca": "Cuenca Ilave",
-        "fecha": "2026-12-03T19:00:00Z",
+        "fecha": "2026-12-03T21:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ilave, Puno",
@@ -22340,7 +22360,7 @@
     ],
     "sobre_umbral": 4,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-03T20:24:48Z"
+    "leido": "2026-12-03T22:26:05Z"
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -22938,7 +22958,8 @@
         ]
       ]
     },
-    "leido": "2026-12-03T20:24:56Z"
+    "leido": "2026-12-03T20:24:56Z",
+    "atrasado": false
   },
   "igp": {
     "e": [
@@ -23143,7 +23164,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-03T20:27:47Z"
+    "leido": "2026-12-03T22:26:27Z"
   },
   "dhn": {
     "generado": "2026-12-03T14:07:19Z",
@@ -23655,7 +23676,7 @@
         }
       ]
     },
-    "leido": "2026-12-03T20:27:48Z"
+    "leido": "2026-12-03T22:26:27Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23669,7 +23690,7 @@
       },
       {
         "nombre": "Gangrajanca",
-        "semaforo": "verde",
+        "semaforo": "amarillo",
         "altitud": 4200.5,
         "lat": -10.26028,
         "lon": -76.87694,
@@ -23701,7 +23722,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-03T20:27:48Z"
+    "leido": "2026-12-03T22:26:28Z"
   },
   "enfen_docs": {
     "docs": [
@@ -23767,6 +23788,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-03T20:24:59Z"
+    "leido": "2026-12-03T22:26:29Z"
   }
 }
