@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-04T05:31:50Z",
+  "actualizado": "2026-12-04T09:45:06Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -12,13 +12,13 @@
   },
   "coen": {
     "dias": 7,
-    "total": 123,
+    "total": 118,
     "por_peligro": {
-      "Lluvias intensas": 46,
-      "Inundaciones por desborde ríos (fluvial) ": 13,
+      "Lluvias intensas": 42,
       "Huaico (flujo de detritos)": 13,
       "Vientos fuertes": 11,
-      "Incendios urbanos": 9,
+      "Inundaciones por desborde ríos (fluvial) ": 11,
+      "Incendios urbanos": 10,
       "Incendios forestales": 7,
       "Granizada": 7,
       "Deslizamiento": 6,
@@ -32,18 +32,18 @@
       "Oleaje anomalo": 1
     },
     "por_region": {
+      "20": 4,
       "04": 7,
+      "09": 12,
       "02": 20,
       "19": 7,
       "03": 16,
       "14": 1,
-      "06": 12,
-      "01": 12,
+      "06": 10,
       "12": 3,
+      "01": 7,
       "08": 6,
       "15": 7,
-      "20": 3,
-      "09": 11,
       "16": 2,
       "25": 1,
       "23": 1,
@@ -56,12 +56,30 @@
     },
     "ultimas": [
       {
+        "fecha": "2026-12-03 15:10",
+        "peligro": "Lluvias intensas",
+        "distrito": "200705",
+        "lugar": "Los Organos, Talara, Piura",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas e infraestructura de transporte) en el sector de Vichayito, en el distrito de Los Órganos, provincia Talara.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796365411132.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-03 14:30",
         "peligro": "Incendios urbanos",
         "distrito": "040104",
         "lugar": "Cerro Colorado, Arequipa, Arequipa",
         "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en la asociación APIPA sector 14, distrito de Cerro Colorado, provincia de Arequipa",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796342568757.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-03 13:20",
+        "peligro": "Incendios urbanos",
+        "distrito": "090405",
+        "lugar": "Chupamarca, Castrovirreyna, Huancavelica",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en la localidad Pampa Junín, distrito de Chupamarca, provincia de Castrovirreyna.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796362910364.pdf",
         "sinpad": null
       },
       {
@@ -120,15 +138,6 @@
       },
       {
         "fecha": "2026-12-02 17:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "010302",
-        "lugar": "Chisquilla, Bongara, Amazonas",
-        "hechos": "A consecuencias de lluvias intensas se registraron derrumbes de cerros, caída de rocas y árboles que ocasionaron daños materiales (infraestructura de trasporte) en el sector Piscuyacu – Llován Grande, distrito de Chisquilla, provincia de Bongará.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796262741056.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-02 17:00",
         "peligro": "Vientos fuertes",
         "distrito": "120121",
         "lugar": "Huayucachi, Huancayo, Junin",
@@ -137,12 +146,21 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-02 17:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "010302",
+        "lugar": "Chisquilla, Bongara, Amazonas",
+        "hechos": "A consecuencias de lluvias intensas se registraron derrumbes de cerros, caída de rocas y árboles que ocasionaron daños materiales (infraestructura de trasporte) en el sector Piscuyacu – Llován Grande, distrito de Chisquilla, provincia de Bongará.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796262741056.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-02 16:40",
         "peligro": "C00 erosión",
         "distrito": "190108",
         "lugar": "San Francisco De Asis De Yarusyacan, Pasco, Pasco",
         "hechos": "Debido a las lluvias intensas, se registró una erosión que causó daños materiales (infraestructura de transporte) en el caserío Chauyar distrito de San Francisco de Asis de Yarusyacan, provincia de Pasco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796269150689.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796362372986.pdf",
         "sinpad": null
       },
       {
@@ -354,20 +372,20 @@
       },
       {
         "fecha": "2026-12-01 05:00",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "010607",
-        "lugar": "Mariscal Benavides, Rodriguez De Mendoza, Amazonas",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por desborde de rio que ocasionó daños materiales (viviendas), y a la agricultura, en el sector Tingo, distrito de Mariscal Benavides, provincia de Rodríguez de Mendoza.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796273022579.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 05:00",
         "peligro": "Lluvias intensas",
         "distrito": "090717",
         "lugar": "Surcubamba, Tayacaja, Huancavelica",
         "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas) y a sectores diversos (producción agrícola) en el centro poblado Vista Alegre, distrito de Surcubamba, provincia de Tayacaja.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796265238375.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 05:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "010607",
+        "lugar": "Mariscal Benavides, Rodriguez De Mendoza, Amazonas",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por desborde de rio que ocasionó daños materiales (viviendas), y a la agricultura, en el sector Tingo, distrito de Mariscal Benavides, provincia de Rodríguez de Mendoza.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796273022579.pdf",
         "sinpad": null
       },
       {
@@ -396,32 +414,39 @@
         "hechos": "A consecuencia de las lluvias intensas se produjo un huaico, que ocasionó daños materiales (infraestructura de transporte) en el sector Puche, centro poblado de Rajan, distrito de San Cristóbal de Rajan, provincia de Ocros.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796316198989.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-11-30 22:49",
-        "peligro": "E00 déficit hídrico",
-        "distrito": "040406",
-        "lugar": "Choco, Castilla, Arequipa",
-        "hechos": "La disminución de las precipitaciones pluviales ha generado un déficit hídrico en el distrito de Choco, provincia de Castilla, ocasionando la reducción de la disponibilidad de agua en fuentes naturales, manantiales, quebradas y sistemas de captación, situación que pone en riesgo la vida y salud de las personas, medios de vida (agricultura y ganadería) y servicios básicos.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1796097265845.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-11-30 22:41",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "040413",
-        "lugar": "Uraca, Castilla, Arequipa",
-        "hechos": "La ocurrencia de precipitaciones pluviales intensas durante la temporada de lluvias 2026-2027 podría ocasionar el incremento del caudal del río Majes y su posterior desborde en el distrito de Uraca, provincia de Castilla, fenómeno que generaría inundaciones, erosión y socavación de sus márgenes, con riesgo de daños a la vida y salud de las personas, daños materiales (viviendas, servicios básicos, ",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1796096727235.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-04T05:31:53Z"
+    "leido": "2026-12-04T09:45:08Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0134 – 4/12/2026/ COEN – INDECI / 01:20 HORAS (Reporte N.º 1) INUNDACION POR DESBORDE DE RÍO EN EL DISTRITO DE TICAPAMPA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0134-4-12-2026-coen-indeci-0120-horas-reporte-n-o-1-inundacion-por-desborde-de-rio-en-el-distrito-de-ticapampa-ancash/",
+        "fecha": "2026-12-04T06:41"
+      },
+      {
+        "titulo": "REPORTE PRELIMINAR N.° 1214 – 4/12/2026 / COEN-INDECI / 00:55 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE LOS ÓRGANOS – PIURA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1214-4-12-2026-coen-indeci-0055-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-los-organos-piura/",
+        "fecha": "2026-12-04T06:37"
+      },
+      {
+        "titulo": "REPORTE PRELIMINAR N.° 1213 – 4/12/2026/ COEN – INDECI / 00:35 HORAS INCENDIO URBANO EN EL DISTRITO DE CHUPAMARCA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1213-4-12-2026-coen-indeci-0035-horas-incendio-urbano-en-el-distrito-de-chupamarca-huancavelica/",
+        "fecha": "2026-12-04T06:34"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16907 – 4/12/2026 / COEN – INDECI / 00:25 HORAS (Reporte N.° 2) EROSIÓN EN EL DISTRITO DE SAN FRANCISCO DE ASIS DE YARUSYACAN – PASCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16838-2-12-2026-coen-indeci-2210-horas-reporte-n-1-erosion-en-el-distrito-de-san-francisco-de-asis-de-yarusyacan-pasco/",
+        "fecha": "2026-12-04T06:30"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 16906 – 4/12/2026 / COEN-INDECI / 00:15 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE SAMANCO – ANCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16906-4-12-2026-coen-indeci-0015-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-samanco-ancash/",
+        "fecha": "2026-12-04T06:28"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.º 16905 – 4/12/2026 / COEN – INDECI / 00:00 HORAS (Reporte N.° 3) INCENDIO URBANO EN EL DISTRITO DE SAN JUAN BAUTISTA – LORETO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16798-2-12-2026-coen-indeci-0445-horas-reporte-n-1-incendio-urbano-en-el-distrito-de-san-juan-bautista-loreto/",
@@ -466,35 +491,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.º 16898 – 3/12/2026 / COEN – INDECI / 22:50 HORAS (Reporte N.º 22) SISMO DE MAGNITUD 6.7 CON EPICENTRO EN EL DISTRITO DE JUNÍN – JUNÍN",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1159-20-11-2026-coen-indeci-1940-horas-sismo-de-magnitud-6-7-con-epicentro-en-el-junin-junin/",
         "fecha": "2026-12-04T04:05"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16897 – 3/12/2026 / COEN-INDECI / 22:25 HORAS (Reporte N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE MANANTAY – UCAYALI",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16897-3-12-2026-coen-indeci-2225-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-manantay-ucayali/",
-        "fecha": "2026-12-04T04:03"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16896 – 3/12/2026 / COEN – INDECI / 22:20 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE SOLOCO – AMAZONAS",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16642-28-11-2026-coen-indeci-2035-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-soloco-amazonas/",
-        "fecha": "2026-12-04T03:57"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16895 – 3/12/2026 / COEN-INDECI / 22:15 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE PÍTIPO – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16895-3-12-2026-coen-indeci-2215-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-pitipo-lambayeque/",
-        "fecha": "2026-12-04T03:55"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16894 – 3/12/2026 / COEN-INDECI / 22:10 HORAS (Reporte N.° 2) DERRUMBE DE CERRO EN EL DISTRITO DE QUINJALCA – AMAZONAS",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16814-2-12-2026-coen-indeci-1500-horas-reporte-n-1-derrumbe-de-cerro-en-el-distrito-de-quinjalca-amazonas/",
-        "fecha": "2026-12-04T03:28"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16893 – 3/12/2026 / COEN-INDECI / 22:05 HORAS (Reporte N.º 1) VIENTOS FUERTES EN EL DISTRITO DE HUAYUCACHI – JUNÍN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16893-3-12-2026-coen-indeci-2205-horas-reporte-n-o-1-vientos-fuertes-en-el-distrito-de-huayucachi-junin/",
-        "fecha": "2026-12-04T03:26"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-04T05:31:54Z"
+    "leido": "2026-12-04T09:45:09Z"
   },
   "escenario": {
     "vigente": true,
@@ -2089,7 +2089,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-04T05:32:01Z"
+    "leido": "2026-12-04T09:45:21Z"
   },
   "quebradas": {
     "fecha": "2026-12-02",
@@ -5409,7 +5409,7 @@
     },
     "sin_cruce": 89,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-04T05:32:21Z"
+    "leido": "2026-12-04T09:45:34Z"
   },
   "hidro": {
     "avisos": [
@@ -5475,7 +5475,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-04T05:32:21Z"
+    "leido": "2026-12-04T09:45:35Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -20056,7 +20056,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-04T05:32:23Z"
+    "leido": "2026-12-04T09:45:36Z"
   },
   "agua": {
     "total": 54,
@@ -20822,7 +20822,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-04T05:32:25Z"
+    "leido": "2026-12-04T09:45:39Z"
   },
   "incendios": {
     "total": 2,
@@ -20847,7 +20847,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-04T05:32:27Z"
+    "leido": "2026-12-04T09:45:40Z"
   },
   "phisis": {
     "estaciones": [
@@ -23097,7 +23097,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-04T05:32:29Z"
+    "leido": "2026-12-04T09:45:43Z"
   },
   "dhn": {
     "generado": "2026-12-03T14:07:19Z",
@@ -23609,7 +23609,7 @@
         }
       ]
     },
-    "leido": "2026-12-04T05:32:30Z"
+    "leido": "2026-12-04T09:45:44Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23655,7 +23655,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-04T05:32:30Z"
+    "leido": "2026-12-04T09:45:44Z"
   },
   "enfen_docs": {
     "docs": [
