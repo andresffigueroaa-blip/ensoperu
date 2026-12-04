@@ -2,8 +2,8 @@
   "fuentes": {
     "catalogo": {
       "estado": "ok",
-      "corrida": "2026-12-04T20:27:05Z",
-      "actualizado": "2026-12-04T20:27:05Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "regiones": 25,
       "capas_demo": [
         "lluvia",
@@ -22,8 +22,8 @@
       "regiones_con_tsm_costera": 11
     },
     "oisst": {
-      "estado": "sin_cambios",
-      "corrida": "2026-12-04T20:25:28Z",
+      "estado": "fallo",
+      "corrida": "2026-12-04T21:33:12Z",
       "actualizado": "2026-12-04T20:25:28Z",
       "ultimo_dato": "2026-12-03",
       "archivos": {
@@ -42,19 +42,20 @@
         "2024": "Thu, 30 Jan 2025 17:31:52 GMT",
         "2025": "Fri, 30 Jan 2026 17:32:01 GMT"
       },
-      "fuente": "NOAA OISST v2.1 (PSL), anomalía 1991-2020"
+      "fuente": "NOAA OISST v2.1 (PSL), anomalía 1991-2020",
+      "error": "NOAA PSL no responde: HTTPSConnectionPool(host='downloads.psl.noaa.gov', port=443): Max retries exceeded with url: /Datasets/noaa.oisst.v2.highres/sst.day.anom.2025.nc (Caused by ConnectTimeoutError(<HTTPSConnection(host='downloads.psl.noaa.gov', port=443) at 0x71e899a214f0>, 'Connection to downloads.psl.noaa.gov timed out. (connect timeout=60)'))"
     },
     "serie_tsm": {
       "estado": "ok",
-      "corrida": "2026-12-04T20:27:05Z",
-      "actualizado": "2026-12-04T20:27:05Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "ultimo_dato": "2026-12-03",
       "analogos_sin_datos": []
     },
     "estado": {
       "estado": "ok",
-      "corrida": "2026-12-04T21:26:01Z",
-      "actualizado": "2026-12-04T21:26:01Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "comunicado": "N° 21-2026",
       "ultimo_dato": "2026-11-30",
       "aviso": null
@@ -75,14 +76,14 @@
     },
     "mapa_tsm": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-04T20:27:05Z",
-      "actualizado": "2026-12-04T20:27:05Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "ultimo_dato": "2026-12-03"
     },
     "ia": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-04T20:27:08Z",
-      "actualizado": "2026-12-04T20:27:08Z",
+      "corrida": "2026-12-04T21:33:58Z",
+      "actualizado": "2026-12-04T21:33:58Z",
       "modelo": "simulado:openai/gpt-4o-mini",
       "generados": 2,
       "rechazados": 0,
@@ -92,15 +93,15 @@
     },
     "serie_indices": {
       "estado": "ok",
-      "corrida": "2026-12-04T20:27:05Z",
-      "actualizado": "2026-12-04T20:27:05Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "ultimo_dato": "2026-10",
       "meses": 922
     },
     "openmeteo": {
-      "estado": "ok",
-      "corrida": "2026-12-04T20:25:53Z",
-      "actualizado": "2026-12-04T20:25:53Z",
+      "estado": "sin_cambios",
+      "corrida": "2026-12-04T21:33:13Z",
+      "actualizado": "2026-12-04T21:33:13Z",
       "ultimo_dato": "2026-12-04",
       "unidades": 220,
       "emitido": "2026-12-04T20:25:53Z",
@@ -108,8 +109,8 @@
     },
     "firms": {
       "estado": "ok",
-      "corrida": "2026-12-04T20:25:35Z",
-      "actualizado": "2026-12-04T20:25:35Z",
+      "corrida": "2026-12-04T21:33:13Z",
+      "actualizado": "2026-12-04T21:33:13Z",
       "ultimo_dato": "2026-12-04",
       "focos_7d": 196,
       "fuente": "NASA FIRMS, VIIRS NOAA-20"
@@ -141,8 +142,8 @@
     },
     "noticias": {
       "estado": "ok",
-      "corrida": "2026-12-04T21:25:35Z",
-      "actualizado": "2026-12-04T21:25:35Z",
+      "corrida": "2026-12-04T21:33:23Z",
+      "actualizado": "2026-12-04T21:33:23Z",
       "ultimo_dato": "2026-12-04",
       "fuente": "Google Noticias (RSS), titulares"
     },
@@ -179,22 +180,22 @@
     },
     "clima": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-04T20:25:55Z",
-      "actualizado": "2026-12-04T20:25:55Z",
+      "corrida": "2026-12-04T21:33:13Z",
+      "actualizado": "2026-12-04T21:33:13Z",
       "ultimo_dato": "2026-10",
       "fuente": "NASA POWER",
       "mes": "2026-12"
     },
     "panorama": {
       "estado": "ok",
-      "corrida": "2026-12-04T21:26:01Z",
-      "actualizado": "2026-12-04T21:26:01Z",
+      "corrida": "2026-12-04T21:33:58Z",
+      "actualizado": "2026-12-04T21:33:58Z",
       "ultimo_dato": "2026-12-04"
     },
     "peru_oficial": {
       "estado": "ok",
-      "corrida": "2026-12-04T21:25:04Z",
-      "actualizado": "2026-12-04T21:25:04Z",
+      "corrida": "2026-12-04T21:33:53Z",
+      "actualizado": "2026-12-04T21:33:53Z",
       "ultimo_dato": "2026-12-04",
       "aviso": null
     },
@@ -207,10 +208,10 @@
     },
     "rios_monitoreo": {
       "estado": "ok",
-      "corrida": "2026-12-04T21:26:01Z",
-      "actualizado": "2026-12-04T21:26:01Z",
+      "corrida": "2026-12-04T21:33:58Z",
+      "actualizado": "2026-12-04T21:33:58Z",
       "ultimo_dato": "2026-12-04"
     }
   },
-  "generado": "2026-12-04T21:26:01Z"
+  "generado": "2026-12-04T21:33:58Z"
 }

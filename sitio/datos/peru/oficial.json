@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-04T21:24:16Z",
+  "actualizado": "2026-12-04T21:33:23Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -12,11 +12,11 @@
   },
   "coen": {
     "dias": 7,
-    "total": 117,
+    "total": 116,
     "por_peligro": {
       "Lluvias intensas": 42,
       "Vientos fuertes": 13,
-      "Huaico (flujo de detritos)": 13,
+      "Huaico (flujo de detritos)": 12,
       "Incendios urbanos": 9,
       "Inundaciones por desborde ríos (fluvial) ": 8,
       "Incendios forestales": 7,
@@ -38,7 +38,7 @@
       "20": 4,
       "04": 6,
       "09": 13,
-      "02": 20,
+      "02": 19,
       "19": 7,
       "03": 18,
       "14": 1,
@@ -294,6 +294,15 @@
       },
       {
         "fecha": "2026-12-01 17:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "200805",
+        "lugar": "Vice, Sechura, Piura",
+        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas e infraestructura de transporte) en el centro poblado Letira Becará, distrito de Vice, provincia de Sechura",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796256219736.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 17:00",
         "peligro": "A00 tormentas eléctricas",
         "distrito": "090206",
         "lugar": "Paucara, Acobamba, Huancavelica",
@@ -308,15 +317,6 @@
         "lugar": "Salitral, Morropon, Piura",
         "hechos": "Se registraron lluvias intensas que causaron daños materiales (viviendas y servicios básicos) y medios de vida (agricultura y ganadería) en el Centro Poblado Serran, distrito de Salitral, provincia de Morropón.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796301481074.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 17:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "200805",
-        "lugar": "Vice, Sechura, Piura",
-        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas e infraestructura de transporte) en el centro poblado Letira Becará, distrito de Vice, provincia de Sechura",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796256219736.pdf",
         "sinpad": null
       },
       {
@@ -339,20 +339,20 @@
       },
       {
         "fecha": "2026-12-01 13:40",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "080601",
-        "lugar": "Sicuani, Canchis, Cusco",
-        "hechos": "A consecuencia de las lluvias intensas se registró un huaico que causó daños materiales (viviendas e infraestructura de transporte) y medios de vida (agricultura) en la comunidad Chihuaco, distrito de Sicuani, provincia de La Canchis.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796229427975.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 13:40",
         "peligro": "Lluvias intensas",
         "distrito": "080601",
         "lugar": "Sicuani, Canchis, Cusco",
         "hechos": "Se registró lluvias intensas que causaron daños materiales (viviendas, infraestructura educativa, infraestructura de transporte) y medios de vida en el sector de Chilcoma, distrito de Sicuani, provincia de Canchis.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796347474379.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 13:40",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "080601",
+        "lugar": "Sicuani, Canchis, Cusco",
+        "hechos": "A consecuencia de las lluvias intensas se registró un huaico que causó daños materiales (viviendas e infraestructura de transporte) y medios de vida (agricultura) en la comunidad Chihuaco, distrito de Sicuani, provincia de La Canchis.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796229427975.pdf",
         "sinpad": null
       },
       {
@@ -421,13 +421,43 @@
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-04T21:24:21Z"
+    "leido": "2026-12-04T21:33:25Z"
   },
   "indeci_rss": {
     "reportes": [
       {
+        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0143 – 4/12/2026/ COEN – INDECI / 14:12 HORAS (Reporte N.º 2) POR LLUVIAS INTENSAS EN EL DISTRITO DE SOCABAYA – AREQUIPA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0089-26-10-2026-coen-indeci-2350-horas-reporte-n-o-1-por-lluvias-intensas-en-el-distrito-de-socabaya-arequipa/",
+        "fecha": "2026-12-04T21:22"
+      },
+      {
+        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0142 – 4/12/2026/ COEN – INDECI / 13:10 HORAS (Reporte N.º 2) POR LLUVIAS INTENSAS EN EL DISTRITO DE HUANUHUANU – AREQUIPA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0103-2-11-2026-coen-indeci-2300-horas-reporte-n-o-1-por-lluvias-intensas-en-el-distrito-de-huanuhuanu-arequipa/",
+        "fecha": "2026-12-04T21:20"
+      },
+      {
+        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0141 – 4/12/2026/ COEN – INDECI / 12:53 HORAS (Reporte N.º 2) POR LLUVIAS INTENSAS EN EL DISTRITO DE HUANCARQUI – AREQUIPA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0091-28-10-2026-coen-indeci-1705-horas-reporte-n-o-1-por-lluvias-intensas-en-el-distrito-de-huancarqui-arequipa/",
+        "fecha": "2026-12-04T21:16"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 16930 – 4/12/2026 / COEN-INDECI / 15:54 HORAS (Reporte N° 2) GRANIZADA EN EL DISTRITO DE HUAYLLÁN- ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16192-19-11-2026-coen-indeci-2250-horas-reporte-n-1-granizada-en-el-distrito-de-huayllan-ancash/",
+        "fecha": "2026-12-04T21:14"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16929 – 4/12/2026/ COEN – INDECI / 15:40 HORAS (Reporte N.º 3) HUAICO EN EL DISTRITO DE CARHUAZ – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16645-28-11-2026-coen-indeci-2130-horas-reporte-n-o-1-huaico-en-el-distrito-de-carhuaz-ancash/",
+        "fecha": "2026-12-04T21:11"
+      },
+      {
         "titulo": "REPORTE COMPLEMENTARIO N.° 16928 – 4/12/2026 / COEN-INDECI / 15:53 HORAS (Reporte N.° 2) LLUVIAS INTENSAS EN EL DISTRITO DE MATAPALO – TUMBES",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1082-20-10-2026-coen-indeci-2245-horas-lluvias-intensas-en-el-distrito-de-matapalo-tumbes/",
+        "fecha": "2026-12-04T21:05"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 16927 – 4/12/2026 / COEN-INDECI / 15:48 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE AYACUCHO – AYACUCHO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-15890-13-11-2026-coen-indeci-1510-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-ayacucho-ayacucho/",
         "fecha": "2026-12-04T21:05"
       },
       {
@@ -446,6 +476,11 @@
         "fecha": "2026-12-04T20:50"
       },
       {
+        "titulo": "INFORME DE EMERGENCIA N.º 2656 – 4/12/2026/ COEN – INDECI / 15:10 HORAS (Informe N.º 1) VIENTOS FUERTES EN EL DISTRITO DE SAN LUIS – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16433-25-11-2026-coen-indeci-0600-horas-reporte-n-o-1-vientos-fuertes-en-el-distrito-de-san-luis-ancash/",
+        "fecha": "2026-12-04T20:23"
+      },
+      {
         "titulo": "REPORTE PRELIMINAR N.° 1215 – 4/12/2026 / COEN – INDECI / 13:11 HORAS INUNDACIÓN POR SATURACIÓN DE SUELO PARA DRENAJE (PLUVIAL) EN EL DISTRITO DE YUYAPICHIS – HUÁNUCO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1215-4-12-2026-coen-indeci-1311-horas-inundacion-por-saturacion-de-suelo-para-drenaje-pluvial-en-el-distrito-de-yuyapichis-huanuco/",
         "fecha": "2026-12-04T19:44"
@@ -459,45 +494,10 @@
         "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0139 – 4/12/2026/ COEN – INDECI / 13:05 HORAS (Reporte N.º 2) POR LLUVIAS INTENSAS EN EL DISTRITO DE URACA – AREQUIPA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0101-31-10-2026-coen-indeci-0620-horas-reporte-n-o-1-por-lluvias-intensas-en-el-distrito-de-uraca-arequipa/",
         "fecha": "2026-12-04T19:38"
-      },
-      {
-        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0138 – 4/12/2026/ COEN – INDECI / 13:02 HORAS (Reporte N.º 2) POR DERRUMBE DE CERRO EN EL DISTRITO DE APLAO – AREQUIPA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0098-31-10-2026-coen-indeci-0520-horas-reporte-n-o-1-por-derrumbe-de-cerros-en-el-distrito-de-aplao-arequipa/",
-        "fecha": "2026-12-04T19:36"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO DE CORTO PLAZO ANTE LLUVIAS INTENSAS N° 337-2026 DEL 04-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-de-corto-plazo-ante-lluvias-intensas-n-337-2026-del-04-12-2026/",
-        "fecha": "2026-12-04T18:59"
-      },
-      {
-        "titulo": "REPORTE DE PELIGRO INMINENTE N.º 0137 – 4/12/2026/ COEN – INDECI / 13:00 HORAS (Reporte N.º 2) POR INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE SANTA ISABEL DE SIGUAS – AREQUIPA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-de-peligro-inminente-n-o-0120-17-11-2026-coen-indeci-2358-horas-reporte-n-o-1-por-inundacion-por-desbore-de-rio-en-el-distrito-de-santa-isabel-de-siguas-arequipa/",
-        "fecha": "2026-12-04T18:17"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16923 – 4/12/2026 / COEN – INDECI / 12:57 HORAS (Reporte N.º 2) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE NIEVA – AMAZONAS",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16817-2-12-2026-coen-indeci-1550-horas-reporte-n-o-1-inundacion-por-desborde-de-rio-en-el-distrito-de-nieva-amazonas/",
-        "fecha": "2026-12-04T18:12"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16922 – 4/12/2026 / COEN – INDECI / 12:55 HORAS (Reporte N° 2) LLUVIAS INTENSAS EN EL DISTRITO DE CULEBRAS – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16639-28-11-2026-coen-indeci-1915-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-culebras-ancash/",
-        "fecha": "2026-12-04T18:10"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16921 – 4/12/2026 / COEN – INDECI / 12:53 HORAS (Reporte N.º 3) INCENDIO URBANO EN EL DISTRITO DE AGUAS VERDES – TUMBES",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-15833-12-11-2026-coen-indeci-0625-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-aguas-verdes-tumbes/",
-        "fecha": "2026-12-04T18:06"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16920 – 4/12/2026/ COEN – INDECI / 12:51 HORAS (Reporte N° 2) DESLIZAMIENTO EN EL DISTRITO DE CHIQUIAN – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16417-25-11-2026-coen-indeci-0005-horas-reporte-n-1-deslizamiento-en-el-distrito-de-chiquian-ancash/",
-        "fecha": "2026-12-04T18:01"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-04T21:24:22Z"
+    "leido": "2026-12-04T21:33:26Z"
   },
   "escenario": {
     "vigente": true,
@@ -2092,7 +2092,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-04T21:24:26Z"
+    "leido": "2026-12-04T21:33:33Z"
   },
   "quebradas": {
     "fecha": "2026-12-04",
@@ -3804,7 +3804,7 @@
     },
     "sin_cruce": 1,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-04T21:24:38Z"
+    "leido": "2026-12-04T21:33:44Z"
   },
   "hidro": {
     "avisos": [
@@ -3918,7 +3918,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-04T21:24:43Z"
+    "leido": "2026-12-04T21:33:45Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -18558,11 +18558,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-04T21:24:55Z"
+    "leido": "2026-12-04T21:33:46Z"
   },
   "agua": {
-    "total": 65,
-    "conexiones": 3422479608,
+    "total": 66,
+    "conexiones": 3422485508,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -18703,6 +18703,16 @@
         "inicio": "2026-12-03",
         "restablece": "2026-12-04",
         "distrito": "150142"
+      },
+      {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "Tumbes, Tumbes",
+        "conexiones": 5900,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-04",
+        "restablece": "2026-12-07",
+        "distrito": "240101"
       },
       {
         "eps": "SEDAPAL",
@@ -19153,16 +19163,6 @@
         "inicio": "2026-12-01",
         "restablece": "2026-12-15",
         "distrito": "150504"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Santiago, Cusco",
-        "conexiones": 100,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-10",
-        "distrito": "080106"
       }
     ],
     "distritos": {
@@ -19221,6 +19221,10 @@
       "150142": {
         "cortes": 1,
         "conexiones": 6584
+      },
+      "240101": {
+        "cortes": 1,
+        "conexiones": 5900
       },
       "070101": {
         "cortes": 1,
@@ -19428,7 +19432,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-04T21:24:56Z"
+    "leido": "2026-12-04T21:33:49Z"
   },
   "incendios": {
     "total": 9,
@@ -19516,7 +19520,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-04T21:24:56Z"
+    "leido": "2026-12-04T21:33:50Z"
   },
   "phisis": {
     "estaciones": [
@@ -21766,7 +21770,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-04T21:25:00Z"
+    "leido": "2026-12-04T21:33:52Z"
   },
   "dhn": {
     "generado": "2026-12-04T14:27:10Z",
@@ -22278,7 +22282,7 @@
         }
       ]
     },
-    "leido": "2026-12-04T21:25:02Z"
+    "leido": "2026-12-04T21:33:53Z"
   },
   "inaigem": {
     "estaciones": [
@@ -22324,7 +22328,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-04T21:25:03Z"
+    "leido": "2026-12-04T21:33:53Z"
   },
   "enfen_docs": {
     "docs": [
