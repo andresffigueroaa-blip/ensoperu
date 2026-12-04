@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-04T05:23:57Z",
+  "actualizado": "2026-12-04T05:31:50Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -19,24 +19,24 @@
       "Huaico (flujo de detritos)": 13,
       "Vientos fuertes": 11,
       "Incendios urbanos": 9,
+      "Incendios forestales": 7,
       "Granizada": 7,
       "Deslizamiento": 6,
-      "Incendios forestales": 6,
       "Derrumbe de roca": 3,
-      "C00 erosión": 2,
       "Derrumbe de cerro": 2,
       "Inundaciones por desborde de canales o drenes": 1,
       "Reptación": 1,
+      "C00 erosión": 1,
       "A00 tormentas eléctricas": 1,
       "E00 déficit hídrico": 1,
       "Oleaje anomalo": 1
     },
     "por_region": {
       "04": 7,
-      "19": 8,
+      "02": 20,
+      "19": 7,
       "03": 16,
       "14": 1,
-      "02": 19,
       "06": 12,
       "01": 12,
       "12": 3,
@@ -62,6 +62,15 @@
         "lugar": "Cerro Colorado, Arequipa, Arequipa",
         "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en la asociación APIPA sector 14, distrito de Cerro Colorado, provincia de Arequipa",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796342568757.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-03 11:00",
+        "peligro": "Incendios forestales",
+        "distrito": "021807",
+        "lugar": "Samanco, Santa, Ancash",
+        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos (cobertura natural) en el centro poblado y distrito de Samanco, provincia del Santa.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796361911100.pdf",
         "sinpad": null
       },
       {
@@ -219,20 +228,20 @@
       },
       {
         "fecha": "2026-12-01 17:00",
-        "peligro": "A00 tormentas eléctricas",
-        "distrito": "090206",
-        "lugar": "Paucara, Acobamba, Huancavelica",
-        "hechos": "Se registraron tormentas eléctricas que causaron daños a la salud de una persona en la localidad de Paucará, distrito de Pucará, provincia de Acobamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796343176610.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 17:00",
         "peligro": "Lluvias intensas",
         "distrito": "200406",
         "lugar": "Salitral, Morropon, Piura",
         "hechos": "Se registraron lluvias intensas que causaron daños materiales (viviendas y servicios básicos) y medios de vida (agricultura y ganadería) en el Centro Poblado Serran, distrito de Salitral, provincia de Morropón.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796301481074.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 17:00",
+        "peligro": "A00 tormentas eléctricas",
+        "distrito": "090206",
+        "lugar": "Paucara, Acobamba, Huancavelica",
+        "hechos": "Se registraron tormentas eléctricas que causaron daños a la salud de una persona en la localidad de Paucará, distrito de Pucará, provincia de Acobamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796343176610.pdf",
         "sinpad": null
       },
       {
@@ -255,20 +264,20 @@
       },
       {
         "fecha": "2026-12-01 13:40",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "080601",
-        "lugar": "Sicuani, Canchis, Cusco",
-        "hechos": "A consecuencia de las lluvias intensas se registró un huaico que causó daños materiales (viviendas e infraestructura de transporte) y medios de vida (agricultura) en la comunidad Chihuaco, distrito de Sicuani, provincia de La Canchis.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796229427975.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 13:40",
         "peligro": "Lluvias intensas",
         "distrito": "080601",
         "lugar": "Sicuani, Canchis, Cusco",
         "hechos": "Se registró lluvias intensas que causaron daños materiales (viviendas, infraestructura educativa, infraestructura de transporte) y medios de vida en el sector de Chilcoma, distrito de Sicuani, provincia de Canchis.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796347474379.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 13:40",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "080601",
+        "lugar": "Sicuani, Canchis, Cusco",
+        "hechos": "A consecuencia de las lluvias intensas se registró un huaico que causó daños materiales (viviendas e infraestructura de transporte) y medios de vida (agricultura) en la comunidad Chihuaco, distrito de Sicuani, provincia de La Canchis.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796229427975.pdf",
         "sinpad": null
       },
       {
@@ -345,20 +354,20 @@
       },
       {
         "fecha": "2026-12-01 05:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "090717",
-        "lugar": "Surcubamba, Tayacaja, Huancavelica",
-        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas) y a sectores diversos (producción agrícola) en el centro poblado Vista Alegre, distrito de Surcubamba, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796265238375.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-01 05:00",
         "peligro": "Inundaciones por desborde ríos (fluvial) ",
         "distrito": "010607",
         "lugar": "Mariscal Benavides, Rodriguez De Mendoza, Amazonas",
         "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por desborde de rio que ocasionó daños materiales (viviendas), y a la agricultura, en el sector Tingo, distrito de Mariscal Benavides, provincia de Rodríguez de Mendoza.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796273022579.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-01 05:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "090717",
+        "lugar": "Surcubamba, Tayacaja, Huancavelica",
+        "hechos": "A consecuencia de las lluvias intensas se produjeron daños materiales (viviendas) y a sectores diversos (producción agrícola) en el centro poblado Vista Alegre, distrito de Surcubamba, provincia de Tayacaja.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796265238375.pdf",
         "sinpad": null
       },
       {
@@ -405,20 +414,11 @@
         "hechos": "La ocurrencia de precipitaciones pluviales intensas durante la temporada de lluvias 2026-2027 podría ocasionar el incremento del caudal del río Majes y su posterior desborde en el distrito de Uraca, provincia de Castilla, fenómeno que generaría inundaciones, erosión y socavación de sus márgenes, con riesgo de daños a la vida y salud de las personas, daños materiales (viviendas, servicios básicos, ",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/10/1796096727235.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-11-30 20:00",
-        "peligro": "Incendios urbanos",
-        "distrito": "090117",
-        "lugar": "Yauli, Huancavelica, Huancavelica",
-        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en la localidad de Antacancha Castilla en el distrito de Yauli, provincia Huancavelica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796327942267.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-04T05:23:59Z"
+    "leido": "2026-12-04T05:31:53Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -494,7 +494,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-04T05:24:00Z"
+    "leido": "2026-12-04T05:31:54Z"
   },
   "escenario": {
     "vigente": true,
@@ -2089,7 +2089,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-04T05:24:00Z"
+    "leido": "2026-12-04T05:32:01Z"
   },
   "quebradas": {
     "fecha": "2026-12-02",
@@ -5409,7 +5409,7 @@
     },
     "sin_cruce": 89,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-04T05:24:16Z"
+    "leido": "2026-12-04T05:32:21Z"
   },
   "hidro": {
     "avisos": [
@@ -5475,7 +5475,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-04T05:24:17Z"
+    "leido": "2026-12-04T05:32:21Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -20056,7 +20056,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-04T05:24:23Z"
+    "leido": "2026-12-04T05:32:23Z"
   },
   "agua": {
     "total": 54,
@@ -20822,7 +20822,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-04T05:24:24Z"
+    "leido": "2026-12-04T05:32:25Z"
   },
   "incendios": {
     "total": 2,
@@ -20847,7 +20847,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-04T05:24:24Z"
+    "leido": "2026-12-04T05:32:27Z"
   },
   "phisis": {
     "estaciones": [
@@ -23097,7 +23097,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-04T05:24:25Z"
+    "leido": "2026-12-04T05:32:29Z"
   },
   "dhn": {
     "generado": "2026-12-03T14:07:19Z",
@@ -23609,7 +23609,7 @@
         }
       ]
     },
-    "leido": "2026-12-04T05:24:25Z"
+    "leido": "2026-12-04T05:32:30Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23655,7 +23655,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-04T05:24:25Z"
+    "leido": "2026-12-04T05:32:30Z"
   },
   "enfen_docs": {
     "docs": [
