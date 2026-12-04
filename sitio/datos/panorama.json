@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-04T22:25:17Z",
+  "generado": "2026-12-04T22:26:41Z",
   "fecha": "2026-12-04",
   "lectura": [
     {
@@ -24,23 +24,23 @@
     {
       "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 18, entre ellos Piura, Chira, Chicama, Zaña; es orientativo. En la última lectura, 2 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-04T22:25:17Z",
+      "fecha": "2026-12-04T22:26:41Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 56 distritos en riesgo muy alto por lluvia, hasta el 5 de diciembre; en ellos viven 553 314 personas (suma ENSO Perú de los 3 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-04T22:24:02Z",
+      "fecha": "2026-12-04T22:26:15Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
       "t": "El INDECI registró 117 emergencias en 7 días; la más frecuente: lluvias intensas. No todas se deben a El Niño.",
       "fuente": "INDECI, COEN, registro de emergencias",
-      "fecha": "2026-12-04T22:24:00Z",
+      "fecha": "2026-12-04T22:26:07Z",
       "url": "https://coen.indeci.gob.pe/mer/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 196 en 7 días; el mayor número en Coronel Portillo (Ucayali), 18.",
+      "t": "Focos de calor detectados por satélite: 208 en 7 días; el mayor número en Coronel Portillo (Ucayali), 18.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
       "fecha": "2026-12-04",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
@@ -124,8 +124,8 @@
       "aviso_lluvia_desde": null,
       "mar": 4.07,
       "n_mar": "muy alto",
-      "focos": 0,
-      "n_focos": "bajo",
+      "focos": 2,
+      "n_focos": "medio",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
       "lluvia16": 19.2,
@@ -315,7 +315,7 @@
       "aviso_lluvia_desde": null,
       "mar": 7.1,
       "n_mar": "muy alto",
-      "focos": 19,
+      "focos": 28,
       "n_focos": "alto",
       "dias_fuertes": 5,
       "n_lluvia": "alto",
@@ -366,7 +366,7 @@
       "aviso_lluvia_desde": null,
       "mar": 6.68,
       "n_mar": "muy alto",
-      "focos": 6,
+      "focos": 7,
       "n_focos": "medio",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
@@ -1816,6 +1816,13 @@
       "frp": 94.5
     },
     {
+      "id": "1302",
+      "nombre": "Ascope",
+      "region": "La Libertad",
+      "focos": 11,
+      "frp": 81.6
+    },
+    {
       "id": "1102",
       "nombre": "Chincha",
       "region": "Ica",
@@ -1856,13 +1863,6 @@
       "region": "Junin",
       "focos": 7,
       "frp": 96.5
-    },
-    {
-      "id": "1307",
-      "nombre": "Pacasmayo",
-      "region": "La Libertad",
-      "focos": 7,
-      "frp": 36.2
     }
   ],
   "rios_altos": [
@@ -2199,7 +2199,7 @@
     "avisos": 0,
     "rojos": 0,
     "rios_altos": 18,
-    "focos": 196,
+    "focos": 208,
     "distritos_riesgo_alto": 766
   }
 }
