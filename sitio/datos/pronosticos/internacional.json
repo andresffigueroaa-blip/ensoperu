@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-05T10:28:09Z",
+  "actualizado": "2026-12-05T19:20:06Z",
   "fallas": [],
   "cpc": {
     "emitido": "2026-11-12",
@@ -519,18 +519,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-11-30",
-      "pc1": -0.402,
-      "pc2": -0.464,
-      "amplitud": 0.61
+      "fecha": "2026-12-01",
+      "pc1": -0.604,
+      "pc2": -0.455,
+      "amplitud": 0.76
     },
     "serie": [
-      {
-        "fecha": "2026-10-17",
-        "pc1": 0.984,
-        "pc2": 0.14,
-        "amplitud": 0.99
-      },
       {
         "fecha": "2026-10-18",
         "pc1": 0.885,
@@ -773,27 +767,33 @@
       },
       {
         "fecha": "2026-11-27",
-        "pc1": -0.562,
-        "pc2": -0.354,
-        "amplitud": 0.66
+        "pc1": -0.574,
+        "pc2": -0.401,
+        "amplitud": 0.7
       },
       {
         "fecha": "2026-11-28",
-        "pc1": -0.508,
-        "pc2": -0.377,
-        "amplitud": 0.63
+        "pc1": -0.533,
+        "pc2": -0.424,
+        "amplitud": 0.68
       },
       {
         "fecha": "2026-11-29",
-        "pc1": -0.422,
-        "pc2": -0.411,
-        "amplitud": 0.59
+        "pc1": -0.468,
+        "pc2": -0.454,
+        "amplitud": 0.65
       },
       {
         "fecha": "2026-11-30",
-        "pc1": -0.402,
-        "pc2": -0.464,
-        "amplitud": 0.61
+        "pc1": -0.465,
+        "pc2": -0.5,
+        "amplitud": 0.68
+      },
+      {
+        "fecha": "2026-12-01",
+        "pc1": -0.604,
+        "pc2": -0.455,
+        "amplitud": 0.76
       }
     ],
     "activa": false,
@@ -882,10 +882,10 @@
       "id": "seas5",
       "titulo": "Pluma del modelo ECMWF SEAS5, regiones Niño",
       "fuente": "ECMWF",
-      "origen": "https://charts.ecmwf.int/content/20261204010124-4e2d6f96bb075c9430bfaabe6965de6f30992135.png",
-      "huella": "e7d91bde190a",
+      "origen": "https://charts.ecmwf.int/content/20261205120808-5e7d79066223b3af18090cbb779312450ba18bd6.png",
+      "huella": "0a6df3427da5",
       "archivo": "seas5.png",
-      "fecha": "2026-12-04"
+      "fecha": "2026-12-05"
     },
     {
       "id": "iri",
@@ -911,9 +911,9 @@
       "titulo": "Pronóstico de la MJO, ECMWF corregido",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/ECMF_BC.png",
-      "huella": "bde708ea1ff1",
+      "huella": "c49a14b99cbd",
       "archivo": "mjo.png",
-      "fecha": "2026-12-04"
+      "fecha": "2026-12-05"
     },
     {
       "id": "gth",
@@ -929,9 +929,9 @@
       "titulo": "Lluvia pronosticada a 10 días, Sudamérica",
       "fuente": "CIIFEN (CHIRPS-GEFS)",
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
-      "huella": "7c34823984ce",
+      "huella": "483de9d88628",
       "archivo": "chirps10.png",
-      "fecha": "2026-12-04"
+      "fecha": "2026-12-05"
     }
   ]
 }
