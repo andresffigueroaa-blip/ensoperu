@@ -1,10 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-05T19:24:02Z",
-  "fallas": [
-    "agua",
-    "phisis"
-  ],
+  "actualizado": "2026-12-05T19:27:15Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -426,7 +423,7 @@
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-05T19:24:03Z"
+    "leido": "2026-12-05T19:27:17Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -502,7 +499,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-05T19:24:04Z"
+    "leido": "2026-12-05T19:27:18Z"
   },
   "escenario": {
     "vigente": true,
@@ -2097,7 +2094,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-05T19:24:05Z"
+    "leido": "2026-12-05T19:27:22Z"
   },
   "quebradas": {
     "fecha": "2026-12-05",
@@ -4753,7 +4750,7 @@
     },
     "sin_cruce": 5,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-05T19:24:15Z"
+    "leido": "2026-12-05T19:27:33Z"
   },
   "hidro": {
     "avisos": [
@@ -4927,7 +4924,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-05T19:24:15Z"
+    "leido": "2026-12-05T19:27:33Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19343,11 +19340,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-05T19:24:23Z"
+    "leido": "2026-12-05T19:27:34Z"
   },
   "agua": {
-    "total": 58,
-    "conexiones": 3422450816,
+    "total": 59,
+    "conexiones": 3422451227,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19860,6 +19857,16 @@
         "distrito": "180303"
       },
       {
+        "eps": "EPS GRAU S.A.",
+        "lugar": "Lancones, Piura",
+        "conexiones": 411,
+        "tipo": "Imprevista",
+        "motivo": "Linea de conduccion de agua cruda",
+        "inicio": "2026-12-05",
+        "restablece": "2026-12-06",
+        "distrito": "200604"
+      },
+      {
         "eps": "SEDAPAR  S.A.",
         "lugar": "Cayma, Arequipa",
         "conexiones": 354,
@@ -20135,6 +20142,10 @@
         "cortes": 1,
         "conexiones": 497
       },
+      "200604": {
+        "cortes": 1,
+        "conexiones": 411
+      },
       "040103": {
         "cortes": 1,
         "conexiones": 354
@@ -20165,8 +20176,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-05T19:20:00Z",
-    "atrasado": false
+    "leido": "2026-12-05T19:27:36Z"
   },
   "incendios": {
     "total": 7,
@@ -20236,7 +20246,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-05T19:25:53Z"
+    "leido": "2026-12-05T19:27:37Z"
   },
   "phisis": {
     "estaciones": [
@@ -22487,7 +22497,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-05T19:26:16Z"
+    "leido": "2026-12-05T19:27:39Z"
   },
   "dhn": {
     "generado": "2026-12-05T14:09:37Z",
@@ -22999,7 +23009,7 @@
         }
       ]
     },
-    "leido": "2026-12-05T19:26:16Z"
+    "leido": "2026-12-05T19:27:40Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23045,7 +23055,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-05T19:26:17Z"
+    "leido": "2026-12-05T19:27:41Z"
   },
   "enfen_docs": {
     "docs": [
