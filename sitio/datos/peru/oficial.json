@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-05T23:25:30Z",
-  "fallas": [],
+  "actualizado": "2026-12-06T01:44:44Z",
+  "fallas": [
+    "agua"
+  ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -12,17 +14,17 @@
   },
   "coen": {
     "dias": 7,
-    "total": 124,
+    "total": 127,
     "por_peligro": {
-      "Lluvias intensas": 48,
+      "Lluvias intensas": 49,
       "Incendios urbanos": 14,
       "Huaico (flujo de detritos)": 12,
       "Vientos fuertes": 12,
-      "Inundaciones por desborde ríos (fluvial) ": 9,
+      "Inundaciones por desborde ríos (fluvial) ": 10,
       "Deslizamiento": 6,
       "Incendios forestales": 5,
+      "Derrumbe de cerro": 4,
       "Granizada": 4,
-      "Derrumbe de cerro": 3,
       "E00 déficit hídrico": 2,
       "C00 erosión": 2,
       "Derrumbe de roca": 2,
@@ -34,14 +36,14 @@
     },
     "por_region": {
       "17": 3,
-      "25": 5,
+      "02": 18,
+      "25": 6,
       "07": 1,
       "15": 8,
       "13": 2,
       "24": 4,
       "10": 2,
       "16": 2,
-      "02": 16,
       "11": 1,
       "05": 3,
       "08": 8,
@@ -53,8 +55,8 @@
       "23": 4,
       "14": 1,
       "06": 6,
-      "01": 5,
       "12": 3,
+      "01": 5,
       "21": 3,
       "22": 1,
       "18": 1
@@ -70,6 +72,15 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-05 10:00",
+        "peligro": "Derrumbe de cerro",
+        "distrito": "020702",
+        "lugar": "San Nicolas, Carlos Fermin Fitzcarrald, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se registró un derrumbe de cerro que causó daños materiales (infraestructura de transporte) en el caserío de Huagllapuquio, distrito de San Nicolas, provincia de Carlos Fermin Fitzcarrald.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796518770222.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-05 09:05",
         "peligro": "Inundaciones por desborde ríos (fluvial) ",
         "distrito": "250302",
@@ -79,12 +90,30 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-05 09:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "250303",
+        "lugar": "Curimana, Padre Abad, Ucayali",
+        "hechos": "Debido a las lluvias intensas, se produjo el incremento y posterior desborde del río Aguaytía, lo que produjo una inundación que causó daños materiales (viviendas) en los caseríos de Nueva Alianza y Vista Alegre, distrito de Curimaná, provincia de Padre Abad.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796515600800.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-05 04:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "020402",
+        "lugar": "Acochaca, Asuncion, Ancash",
+        "hechos": "Se registró lluvias intensas que causaron daños materiales (infraestructura de riego) en el centro poblado de Acochaca, distrito de Acochaca, provincia de Asunción.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796516542288.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-04 22:29",
         "peligro": "Incendios urbanos",
         "distrito": "070101",
         "lugar": "Callao, Callao, Callao",
         "hechos": "Se registró un incendio urbano que ocasiono daños en una vivienda ubicada en calle Los Geranios Mz O Lt. 8 y Lt. 9 –, distrito y provincia del Callao.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796471186140.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796518265863.pdf",
         "sinpad": null
       },
       {
@@ -350,20 +379,20 @@
       },
       {
         "fecha": "2026-12-02 17:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "010302",
-        "lugar": "Chisquilla, Bongara, Amazonas",
-        "hechos": "A consecuencias de lluvias intensas se registraron derrumbes de cerros, caída de rocas y árboles que ocasionaron daños materiales (infraestructura de trasporte) en el sector Piscuyacu – Llován Grande, distrito de Chisquilla, provincia de Bongará.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796262741056.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-02 17:00",
         "peligro": "Vientos fuertes",
         "distrito": "120121",
         "lugar": "Huayucachi, Huancayo, Junin",
         "hechos": "Se registraron vientos fuertes que causaron daños materiales (viviendas) en la localidad y distrito de Huayucachi, provincia de Huancayo",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796356009462.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-02 17:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "010302",
+        "lugar": "Chisquilla, Bongara, Amazonas",
+        "hechos": "A consecuencias de lluvias intensas se registraron derrumbes de cerros, caída de rocas y árboles que ocasionaron daños materiales (infraestructura de trasporte) en el sector Piscuyacu – Llován Grande, distrito de Chisquilla, provincia de Bongará.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796262741056.pdf",
         "sinpad": null
       },
       {
@@ -392,41 +421,39 @@
         "hechos": "Se registraron vientos fuertes que ocasionaron daños materiales (viviendas) en la comunidad de Huancabamba, distrito de José María Arguedas, provincia de Andahuaylas.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796384027961.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-02 13:15",
-        "peligro": "Lluvias intensas",
-        "distrito": "190105",
-        "lugar": "Ninacaca, Pasco, Pasco",
-        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas) en la localidad matriz de Ninacaca del distrito de Ninacaca, provincia Pasco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796264323176.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-02 10:30",
-        "peligro": "Granizada",
-        "distrito": "211301",
-        "lugar": "Yunguyo, Yunguyo, Puno",
-        "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en el centro poblado Alto Aychuyo, distrito de y provincia de Yunguyo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796445881777.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-02 10:30",
-        "peligro": "Deslizamiento",
-        "distrito": "081106",
-        "lugar": "Kosñipata, Paucartambo, Cusco",
-        "hechos": "Se registró un deslizamiento a consecuencia de las lluvias intensas, que ocasionó daños materiales (infraestructura de transporte) en el sector San Pedro entre el tramo de Chontachaca a San Pedro, distrito de Kosñipata, provincia de Paucartambo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796266225160.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-05T23:25:32Z"
+    "leido": "2026-12-06T01:44:46Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16987 – 5/12/2026 / COEN – INDECI / 19:20 HORAS (Reporte N.º 4) LLUVIAS INTENSAS EN EL DISTRITO DE MARCAVELICA – PIURA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16371-24-11-2026-coen-indeci-0740-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-marcavelica-piura/",
+        "fecha": "2026-12-06T00:44"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16986 – 5/12/2026 / COEN-INDECI / 19:15 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE ACOCHACA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16986-5-12-2026-coen-indeci-1915-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-acochaca-ancash/",
+        "fecha": "2026-12-06T00:43"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16985 – 5/12/2026 / COEN – INDECI / 19:10 HORAS (Reporte N.º 9) INUNDACIÓN POR SATURACIÓN DE SUELO PARA DRENAJE EN EL DISTRITO DE PIURA – PIURA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1181-27-11-2026-coen-indeci-0609-horas-inundacion-por-saturacion-de-suelo-para-drenaje-en-el-distrito-de-piura-piura/",
+        "fecha": "2026-12-06T00:38"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 16984 – 5/12/2026 / COEN – INDECI / 18:50 HORAS (Reporte N.° 1) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE CURIMANÁ – UCAYALI",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16984-5-12-2026-coen-indeci-1850-horas-reporte-n-1-inundacion-por-desborde-de-rio-en-el-distrito-de-curimana-ucayali/",
+        "fecha": "2026-12-06T00:36"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1830-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1830-2026-indeci-coen/",
+        "fecha": "2026-12-05T23:28"
+      },
       {
         "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1829-2026-INDECI/COEN",
         "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1829-2026-indeci-coen/",
@@ -471,35 +498,10 @@
         "titulo": "BOLETÍN INFORMATIVO N°339 MONITOREO DE PELIGROS Y PERSPECTIVAS 05DE DICIEMBRE DE 2026 15:00 h",
         "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-n339-monitoreo-de-peligros-y-perspectivas-05de-diciembre-de-2026-1500-h/",
         "fecha": "2026-12-05T20:56"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16980 – 5/12/2026 /COEN – INDECI / 15:45 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE TAMBOPATA – MADRE DE DIOS",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16980-5-12-2026-coen-indeci-1545-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-tambopata-madre-de-dios/",
-        "fecha": "2026-12-05T20:56"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16978 – 5/12/2026 / COEN – INDECI / 15:20 HORAS (Reporte N.° 3) LLUVIAS INTENSAS EN EL DISTRITO DE SIMÓN BOLÍVAR – PASCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16185-19-11-2026-coen-indeci-2030-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-simon-bolivar-pasco/",
-        "fecha": "2026-12-05T20:49"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 16977 – 5/12/2026 / COEN-INDECI / 15:15 HORAS (Reporte N.° 2) HUAICO EN EL DISTRITO DE YUNGAY – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16952-4-12-2026-coen-indeci-2339-horas-reporte-n-1-huaico-en-el-distrito-de-yungay-ancash/",
-        "fecha": "2026-12-05T20:46"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 16976 – 5/DIC/2026 / COEN – INDECI / 15:00 HORAS (Reporte N.º 2) DESLIZAMIENTO EN EL DISTRITO DE BOQUERÓN – PADRE ABAD – UCAYALI",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16966-5-dic-2026-coen-indeci-0726-horas-reporte-n-o-1-deslizamiento-en-el-distrito-de-boqueron-padre-abad-ucayali/",
-        "fecha": "2026-12-05T20:43"
-      },
-      {
-        "titulo": "INFORME DE EMERGENCIA N.º 2659 – 5/12/2026 / COEN – INDECI / 12:10 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE MAGDALENA – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16051-17-11-2026-coen-indeci-1715-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-magdalena-cajamarca/",
-        "fecha": "2026-12-05T20:38"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-05T23:25:33Z"
+    "leido": "2026-12-06T01:44:47Z"
   },
   "escenario": {
     "vigente": true,
@@ -2094,7 +2096,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-05T23:25:37Z"
+    "leido": "2026-12-06T01:44:51Z"
   },
   "quebradas": {
     "fecha": "2026-12-05",
@@ -4750,7 +4752,7 @@
     },
     "sin_cruce": 5,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-05T23:25:48Z"
+    "leido": "2026-12-06T01:45:08Z"
   },
   "hidro": {
     "avisos": [
@@ -4924,7 +4926,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-05T23:25:49Z"
+    "leido": "2026-12-06T01:45:09Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19388,7 +19390,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-05T23:25:50Z"
+    "leido": "2026-12-06T01:45:10Z"
   },
   "agua": {
     "total": 60,
@@ -20238,7 +20240,8 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-05T23:25:54Z"
+    "leido": "2026-12-05T23:25:54Z",
+    "atrasado": false
   },
   "incendios": {
     "total": 7,
@@ -20308,7 +20311,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-05T23:25:56Z"
+    "leido": "2026-12-06T01:46:12Z"
   },
   "phisis": {
     "estaciones": [
@@ -22558,7 +22561,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-05T23:25:58Z"
+    "leido": "2026-12-06T01:46:14Z"
   },
   "dhn": {
     "generado": "2026-12-05T14:09:37Z",
@@ -23070,7 +23073,7 @@
         }
       ]
     },
-    "leido": "2026-12-05T23:25:59Z"
+    "leido": "2026-12-06T01:46:15Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23116,7 +23119,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-05T23:25:59Z"
+    "leido": "2026-12-06T01:46:15Z"
   },
   "enfen_docs": {
     "docs": [
