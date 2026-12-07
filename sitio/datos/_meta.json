@@ -2,8 +2,8 @@
   "fuentes": {
     "catalogo": {
       "estado": "ok",
-      "corrida": "2026-12-07T17:25:55Z",
-      "actualizado": "2026-12-07T17:25:55Z",
+      "corrida": "2026-12-07T18:28:50Z",
+      "actualizado": "2026-12-07T18:28:50Z",
       "regiones": 25,
       "capas_demo": [
         "lluvia",
@@ -22,12 +22,12 @@
       "regiones_con_tsm_costera": 11
     },
     "oisst": {
-      "estado": "sin_cambios",
-      "corrida": "2026-12-07T17:25:19Z",
-      "actualizado": "2026-12-07T17:25:19Z",
-      "ultimo_dato": "2026-12-03",
+      "estado": "ok",
+      "corrida": "2026-12-07T18:26:23Z",
+      "actualizado": "2026-12-07T18:26:23Z",
+      "ultimo_dato": "2026-12-06",
       "archivos": {
-        "2026": "Fri, 04 Dec 2026 17:30:10 GMT",
+        "2026": "Mon, 07 Dec 2026 17:35:30 GMT",
         "1981": "Tue, 03 Jan 2023 22:24:59 GMT",
         "1982": "Tue, 03 Jan 2023 22:25:10 GMT",
         "1983": "Tue, 03 Jan 2023 22:25:21 GMT",
@@ -46,15 +46,15 @@
     },
     "serie_tsm": {
       "estado": "ok",
-      "corrida": "2026-12-07T17:25:55Z",
-      "actualizado": "2026-12-07T17:25:55Z",
-      "ultimo_dato": "2026-12-03",
+      "corrida": "2026-12-07T18:28:49Z",
+      "actualizado": "2026-12-07T18:28:49Z",
+      "ultimo_dato": "2026-12-06",
       "analogos_sin_datos": []
     },
     "estado": {
       "estado": "ok",
-      "corrida": "2026-12-07T18:25:15Z",
-      "actualizado": "2026-12-07T18:25:15Z",
+      "corrida": "2026-12-07T18:28:50Z",
+      "actualizado": "2026-12-07T18:28:50Z",
       "comunicado": "N° 21-2026",
       "ultimo_dato": "2026-11-30",
       "aviso": null
@@ -74,15 +74,15 @@
       "fuente": "IGP / ENFEN (ICEN, Nota Técnica 2024)"
     },
     "mapa_tsm": {
-      "estado": "sin_cambios",
-      "corrida": "2026-12-07T17:25:55Z",
-      "actualizado": "2026-12-07T17:25:55Z",
-      "ultimo_dato": "2026-12-03"
+      "estado": "ok",
+      "corrida": "2026-12-07T18:28:49Z",
+      "actualizado": "2026-12-07T18:28:49Z",
+      "ultimo_dato": "2026-12-06"
     },
     "ia": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-07T17:25:59Z",
-      "actualizado": "2026-12-07T17:25:59Z",
+      "corrida": "2026-12-07T18:28:52Z",
+      "actualizado": "2026-12-07T18:28:52Z",
       "modelo": "simulado:openai/gpt-4o-mini",
       "generados": 2,
       "rechazados": 0,
@@ -92,15 +92,15 @@
     },
     "serie_indices": {
       "estado": "ok",
-      "corrida": "2026-12-07T17:25:55Z",
-      "actualizado": "2026-12-07T17:25:55Z",
+      "corrida": "2026-12-07T18:28:49Z",
+      "actualizado": "2026-12-07T18:28:49Z",
       "ultimo_dato": "2026-10",
       "meses": 922
     },
     "openmeteo": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-07T17:25:23Z",
-      "actualizado": "2026-12-07T17:25:23Z",
+      "corrida": "2026-12-07T18:26:23Z",
+      "actualizado": "2026-12-07T18:26:23Z",
       "ultimo_dato": "2026-12-07",
       "unidades": 220,
       "emitido": "2026-12-07T16:29:47Z",
@@ -108,8 +108,8 @@
     },
     "firms": {
       "estado": "ok",
-      "corrida": "2026-12-07T17:25:23Z",
-      "actualizado": "2026-12-07T17:25:23Z",
+      "corrida": "2026-12-07T18:26:23Z",
+      "actualizado": "2026-12-07T18:26:23Z",
       "ultimo_dato": "2026-12-07",
       "focos_7d": 156,
       "fuente": "NASA FIRMS, VIIRS NOAA-20"
@@ -134,17 +134,18 @@
     },
     "oleaje": {
       "estado": "ok",
-      "corrida": "2026-12-07T11:42:05Z",
-      "actualizado": "2026-12-07T11:42:05Z",
+      "corrida": "2026-12-07T18:26:24Z",
+      "actualizado": "2026-12-07T18:26:24Z",
       "ultimo_dato": "2026-12-07",
       "fuente": "Open-Meteo Marine"
     },
     "noticias": {
-      "estado": "ok",
-      "corrida": "2026-12-07T18:25:00Z",
+      "estado": "fallo",
+      "corrida": "2026-12-07T18:27:58Z",
       "actualizado": "2026-12-07T18:25:00Z",
       "ultimo_dato": "2026-12-07",
-      "fuente": "Google Noticias (RSS), titulares"
+      "fuente": "Google Noticias (RSS), titulares",
+      "error": "Google Noticias no respondió a ninguna consulta"
     },
     "oceano_atm": {
       "estado": "ok",
@@ -159,13 +160,13 @@
     },
     "rios": {
       "estado": "ok",
-      "corrida": "2026-12-07T11:42:04Z",
-      "actualizado": "2026-12-07T11:42:04Z",
+      "corrida": "2026-12-07T18:26:24Z",
+      "actualizado": "2026-12-07T18:26:24Z",
       "ultimo_dato": "2026-12-07",
       "niveles": {
         "normal": 13,
-        "elevado": 6,
-        "muy alto": 11
+        "elevado": 5,
+        "muy alto": 12
       },
       "fuente": "GloFAS vía Open-Meteo"
     },
@@ -179,38 +180,38 @@
     },
     "clima": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-07T17:25:23Z",
-      "actualizado": "2026-12-07T17:25:23Z",
+      "corrida": "2026-12-07T18:26:24Z",
+      "actualizado": "2026-12-07T18:26:24Z",
       "ultimo_dato": "2026-10",
       "fuente": "NASA POWER",
       "mes": "2026-12"
     },
     "panorama": {
       "estado": "ok",
-      "corrida": "2026-12-07T18:25:15Z",
-      "actualizado": "2026-12-07T18:25:15Z",
+      "corrida": "2026-12-07T18:28:52Z",
+      "actualizado": "2026-12-07T18:28:52Z",
       "ultimo_dato": "2026-12-07"
     },
     "peru_oficial": {
       "estado": "ok",
-      "corrida": "2026-12-07T18:24:36Z",
-      "actualizado": "2026-12-07T18:24:36Z",
+      "corrida": "2026-12-07T18:28:26Z",
+      "actualizado": "2026-12-07T18:28:26Z",
       "ultimo_dato": "2026-12-07",
       "aviso": null
     },
     "internacional": {
       "estado": "ok",
-      "corrida": "2026-12-07T11:43:03Z",
-      "actualizado": "2026-12-07T11:43:03Z",
+      "corrida": "2026-12-07T18:28:47Z",
+      "actualizado": "2026-12-07T18:28:47Z",
       "ultimo_dato": "2026-11-12",
       "aviso": null
     },
     "rios_monitoreo": {
       "estado": "ok",
-      "corrida": "2026-12-07T18:25:15Z",
-      "actualizado": "2026-12-07T18:25:15Z",
+      "corrida": "2026-12-07T18:28:52Z",
+      "actualizado": "2026-12-07T18:28:52Z",
       "ultimo_dato": "2026-12-07"
     }
   },
-  "generado": "2026-12-07T18:25:15Z"
+  "generado": "2026-12-07T18:28:52Z"
 }
