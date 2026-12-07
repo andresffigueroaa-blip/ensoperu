@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-07T22:25:50Z",
+  "generado": "2026-12-07T22:26:48Z",
   "fecha": "2026-12-07",
   "lectura": [
     {
@@ -24,23 +24,23 @@
     {
       "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 17, entre ellos Piura, La Leche, Tumbes, Zaña; es orientativo. En la última lectura, 2 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-07T22:25:49Z",
+      "fecha": "2026-12-07T22:26:48Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 140 distritos en riesgo muy alto por lluvia, hasta el 8 de diciembre; en ellos viven 1 119 536 personas (suma ENSO Perú del escenario, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-07T22:24:03Z",
+      "fecha": "2026-12-07T22:26:14Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
       "t": "El INDECI registró 112 emergencias en 7 días; la más frecuente: lluvias intensas. No todas se deben a El Niño.",
       "fuente": "INDECI, COEN, registro de emergencias",
-      "fecha": "2026-12-07T22:24:01Z",
+      "fecha": "2026-12-07T22:26:04Z",
       "url": "https://coen.indeci.gob.pe/mer/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 156 en 7 días; el mayor número en Pisco (Ica), 11.",
+      "t": "Focos de calor detectados por satélite: 171 en 7 días; el mayor número en Utcubamba (Amazonas), 13.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
       "fecha": "2026-12-07",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
@@ -59,7 +59,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 12,
+      "focos": 14,
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -124,8 +124,8 @@
       "aviso_lluvia_desde": null,
       "mar": 4.13,
       "n_mar": "muy alto",
-      "focos": 6,
-      "n_focos": "medio",
+      "focos": 10,
+      "n_focos": "alto",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
       "lluvia16": 29.4,
@@ -145,7 +145,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 5,
+      "focos": 7,
       "n_focos": "medio",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -391,7 +391,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 3,
+      "focos": 5,
       "n_focos": "medio",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -501,7 +501,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 2,
+      "focos": 3,
       "n_focos": "medio",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -522,7 +522,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 8,
+      "focos": 9,
       "n_focos": "medio",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
@@ -587,8 +587,8 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 9,
-      "n_focos": "medio",
+      "focos": 12,
+      "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
       "lluvia16": 81.7,
@@ -1793,18 +1793,18 @@
   ],
   "top_focos": [
     {
+      "id": "0107",
+      "nombre": "Utcubamba",
+      "region": "Amazonas",
+      "focos": 13,
+      "frp": 91.8
+    },
+    {
       "id": "1105",
       "nombre": "Pisco",
       "region": "Ica",
       "focos": 11,
       "frp": 83.5
-    },
-    {
-      "id": "0107",
-      "nombre": "Utcubamba",
-      "region": "Amazonas",
-      "focos": 11,
-      "frp": 73.8
     },
     {
       "id": "1302",
@@ -1814,18 +1814,18 @@
       "frp": 77.2
     },
     {
+      "id": "2501",
+      "nombre": "Coronel Portillo",
+      "region": "Ucayali",
+      "focos": 10,
+      "frp": 78.5
+    },
+    {
       "id": "1304",
       "nombre": "Chepen",
       "region": "La Libertad",
       "focos": 9,
       "frp": 55.9
-    },
-    {
-      "id": "2501",
-      "nombre": "Coronel Portillo",
-      "region": "Ucayali",
-      "focos": 9,
-      "frp": 73.2
     },
     {
       "id": "0906",
@@ -2185,7 +2185,7 @@
     "avisos": 0,
     "rojos": 0,
     "rios_altos": 17,
-    "focos": 156,
+    "focos": 171,
     "distritos_riesgo_alto": 766
   }
 }
