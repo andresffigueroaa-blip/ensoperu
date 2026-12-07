@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-07T16:24:22Z",
-  "fallas": [
-    "agua"
-  ],
+  "actualizado": "2026-12-07T16:29:59Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -14,15 +12,15 @@
   },
   "coen": {
     "dias": 7,
-    "total": 115,
+    "total": 113,
     "por_peligro": {
       "Lluvias intensas": 36,
       "Incendios urbanos": 16,
       "Huaico (flujo de detritos)": 15,
       "Inundaciones por desborde ríos (fluvial) ": 11,
-      "Deslizamiento": 7,
       "Vientos fuertes": 6,
       "Derrumbe de cerro": 5,
+      "Deslizamiento": 5,
       "Granizada": 4,
       "Derrumbe de roca": 3,
       "E00 déficit hídrico": 2,
@@ -54,12 +52,12 @@
       "05": 1,
       "19": 6,
       "04": 7,
-      "09": 8,
+      "09": 6,
       "21": 3,
       "23": 4,
       "14": 2,
-      "01": 5,
-      "12": 3
+      "12": 3,
+      "01": 5
     },
     "ultimas": [
       {
@@ -425,7 +423,7 @@
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-07T16:24:24Z"
+    "leido": "2026-12-07T16:30:02Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -501,7 +499,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-07T16:24:25Z"
+    "leido": "2026-12-07T16:30:03Z"
   },
   "escenario": {
     "vigente": true,
@@ -1998,7 +1996,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-07T16:24:26Z"
+    "leido": "2026-12-07T16:30:05Z"
   },
   "quebradas": {
     "fecha": "2026-12-06",
@@ -4590,7 +4588,7 @@
     },
     "sin_cruce": 1,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-07T16:24:44Z"
+    "leido": "2026-12-07T16:30:16Z"
   },
   "hidro": {
     "avisos": [
@@ -4692,7 +4690,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-07T16:24:44Z"
+    "leido": "2026-12-07T16:30:17Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19220,11 +19218,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-07T16:24:52Z"
+    "leido": "2026-12-07T16:30:18Z"
   },
   "agua": {
-    "total": 61,
-    "conexiones": 3422504669,
+    "total": 70,
+    "conexiones": 3422539766,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19298,6 +19296,16 @@
       },
       {
         "eps": "EPS TACNA S.A.",
+        "lugar": "Ciudad Nueva, Tacna",
+        "conexiones": 11500,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-11",
+        "distrito": "230104"
+      },
+      {
+        "eps": "EPS TACNA S.A.",
         "lugar": "Tacna, Tacna",
         "conexiones": 9000,
         "tipo": "Programada",
@@ -19305,6 +19313,16 @@
         "inicio": "2026-12-08",
         "restablece": "2026-12-08",
         "distrito": "230101"
+      },
+      {
+        "eps": "EPS TACNA S.A.",
+        "lugar": "Alto De La Alianza, Tacna",
+        "conexiones": 9000,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-11",
+        "distrito": "230102"
       },
       {
         "eps": "EPS SEDALORETO S.A.",
@@ -19337,24 +19355,14 @@
         "distrito": "140201"
       },
       {
-        "eps": "EPS ILO S.A.",
-        "lugar": "Ilo, Moquegua",
-        "conexiones": 7429,
+        "eps": "EPS TACNA S.A.",
+        "lugar": "Pocollay, Tacna",
+        "conexiones": 8000,
         "tipo": "Programada",
         "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "180301"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Mariano Melgar, Arequipa",
-        "conexiones": 7382,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-17",
-        "restablece": "2026-12-18",
-        "distrito": "040109"
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-11",
+        "distrito": "230108"
       },
       {
         "eps": "SEDAPAL",
@@ -19428,6 +19436,16 @@
       },
       {
         "eps": "SEDAPAR  S.A.",
+        "lugar": "Cayma, Arequipa",
+        "conexiones": 5497,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-16",
+        "restablece": "2026-12-17",
+        "distrito": "040103"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
         "lugar": "Nicolas De Pierola, Arequipa",
         "conexiones": 5489,
         "tipo": "Programada",
@@ -19457,6 +19475,26 @@
         "distrito": "150133"
       },
       {
+        "eps": "EPS GRAU S.A.",
+        "lugar": "Catacaos, Piura",
+        "conexiones": 5182,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-11",
+        "restablece": "2026-12-11",
+        "distrito": "200105"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Mariano Melgar, Arequipa",
+        "conexiones": 4924,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-18",
+        "distrito": "040109"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Villa El Salvador, Lima",
         "conexiones": 4605,
@@ -19467,16 +19505,6 @@
         "distrito": "150142"
       },
       {
-        "eps": "EPS EMAPICA S.A.",
-        "lugar": "Parcona, Ica",
-        "conexiones": 3981,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-16",
-        "distrito": "110106"
-      },
-      {
         "eps": "SEDAPAL",
         "lugar": "Chorrillos, Lima",
         "conexiones": 3897,
@@ -19485,6 +19513,26 @@
         "inicio": "2026-12-07",
         "restablece": "2026-12-08",
         "distrito": "150108"
+      },
+      {
+        "eps": "EPS GRAU S.A.",
+        "lugar": "Piura, Piura",
+        "conexiones": 3842,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-08",
+        "restablece": "2026-12-08",
+        "distrito": "200101"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Alto Selva Alegre, Arequipa",
+        "conexiones": 3747,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "040102"
       },
       {
         "eps": "SEDAPAL",
@@ -19578,23 +19626,13 @@
       },
       {
         "eps": "EPS GRAU S.A.",
-        "lugar": "Piura, Piura",
-        "conexiones": 2640,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-04",
-        "restablece": "2026-12-16",
-        "distrito": "200101"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Alto Selva Alegre, Arequipa",
-        "conexiones": 2434,
+        "lugar": "Castilla, Piura",
+        "conexiones": 2457,
         "tipo": "Programada",
         "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-16",
-        "distrito": "040102"
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-10",
+        "distrito": "200104"
       },
       {
         "eps": "SEDAPAL",
@@ -19627,6 +19665,16 @@
         "distrito": "080105"
       },
       {
+        "eps": "EPS GRAU S.A.",
+        "lugar": "Las Lomas, Piura",
+        "conexiones": 1998,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-12",
+        "restablece": "2026-12-12",
+        "distrito": "200111"
+      },
+      {
         "eps": "EPS SEDA HUANUCO S.A.",
         "lugar": "Jose Crespo Y Castillo, Huanuco",
         "conexiones": 1900,
@@ -19647,14 +19695,14 @@
         "distrito": "140304"
       },
       {
-        "eps": "EPS SEMAPACH S.A",
-        "lugar": "Chincha Baja, Ica",
-        "conexiones": 1542,
+        "eps": "EPS EMAPICA S.A.",
+        "lugar": "Parcona, Ica",
+        "conexiones": 1333,
         "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-17",
-        "distrito": "110204"
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-15",
+        "distrito": "110106"
       },
       {
         "eps": "SEDAPAL",
@@ -19688,6 +19736,26 @@
       },
       {
         "eps": "SEDAPAL",
+        "lugar": "Santiago De Surco, Lima",
+        "conexiones": 1185,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-07",
+        "restablece": "2026-12-07",
+        "distrito": "150140"
+      },
+      {
+        "eps": "EPS ILO S.A.",
+        "lugar": "Ilo, Moquegua",
+        "conexiones": 1175,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "180301"
+      },
+      {
+        "eps": "SEDAPAL",
         "lugar": "La Molina, Lima",
         "conexiones": 1123,
         "tipo": "Programada",
@@ -19698,13 +19766,13 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Santiago De Surco, Lima",
-        "conexiones": 947,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-17",
-        "restablece": "2026-12-18",
-        "distrito": "150140"
+        "lugar": "Rimac, Lima",
+        "conexiones": 1087,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería por tercero",
+        "inicio": "2026-12-07",
+        "restablece": "2026-12-07",
+        "distrito": "150128"
       },
       {
         "eps": "EPSEL S.A.",
@@ -19715,16 +19783,6 @@
         "inicio": "2026-12-11",
         "restablece": "2026-12-12",
         "distrito": "140305"
-      },
-      {
-        "eps": "EPS SEMAPACH S.A",
-        "lugar": "Alto Laran, Ica",
-        "conexiones": 800,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-06",
-        "restablece": "2026-12-07",
-        "distrito": "110202"
       },
       {
         "eps": "SEDAPAL",
@@ -19765,66 +19823,6 @@
         "inicio": "2026-12-06",
         "restablece": "2026-12-08",
         "distrito": "240203"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Cayma, Arequipa",
-        "conexiones": 354,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "040103"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Cerro Azul, Lima",
-        "conexiones": 215,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-01",
-        "restablece": "2026-12-15",
-        "distrito": "150504"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Santiago, Cusco",
-        "conexiones": 100,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-10",
-        "distrito": "080106"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Poroy, Cusco",
-        "conexiones": 50,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-15",
-        "distrito": "080103"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Jose Luis Bustamante Y Rivero, Arequipa",
-        "conexiones": 40,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2026-12-11",
-        "restablece": "2026-12-11",
-        "distrito": "040129"
-      },
-      {
-        "eps": "EPS MUNICIPAL MANTARO S.A.",
-        "lugar": "Yauyos, Junin",
-        "conexiones": 20,
-        "tipo": "Imprevista",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "120434"
       }
     ],
     "distritos": {
@@ -19856,7 +19854,15 @@
         "cortes": 1,
         "conexiones": 14374
       },
+      "230104": {
+        "cortes": 1,
+        "conexiones": 11500
+      },
       "230101": {
+        "cortes": 1,
+        "conexiones": 9000
+      },
+      "230102": {
         "cortes": 1,
         "conexiones": 9000
       },
@@ -19872,13 +19878,9 @@
         "cortes": 1,
         "conexiones": 8000
       },
-      "180301": {
+      "230108": {
         "cortes": 1,
-        "conexiones": 7429
-      },
-      "040109": {
-        "cortes": 1,
-        "conexiones": 7382
+        "conexiones": 8000
       },
       "070102": {
         "cortes": 1,
@@ -19908,6 +19910,10 @@
         "cortes": 1,
         "conexiones": 5574
       },
+      "040103": {
+        "cortes": 1,
+        "conexiones": 5497
+      },
       "040205": {
         "cortes": 1,
         "conexiones": 5489
@@ -19920,17 +19926,29 @@
         "cortes": 1,
         "conexiones": 5208
       },
+      "200105": {
+        "cortes": 1,
+        "conexiones": 5182
+      },
+      "040109": {
+        "cortes": 1,
+        "conexiones": 4924
+      },
       "150142": {
         "cortes": 1,
         "conexiones": 4605
       },
-      "110106": {
-        "cortes": 1,
-        "conexiones": 3981
-      },
       "150108": {
         "cortes": 1,
         "conexiones": 3897
+      },
+      "200101": {
+        "cortes": 1,
+        "conexiones": 3842
+      },
+      "040102": {
+        "cortes": 1,
+        "conexiones": 3747
       },
       "150101": {
         "cortes": 1,
@@ -19968,13 +19986,9 @@
         "cortes": 1,
         "conexiones": 2652
       },
-      "200101": {
+      "200104": {
         "cortes": 1,
-        "conexiones": 2640
-      },
-      "040102": {
-        "cortes": 1,
-        "conexiones": 2434
+        "conexiones": 2457
       },
       "150102": {
         "cortes": 1,
@@ -19988,6 +20002,10 @@
         "cortes": 1,
         "conexiones": 2000
       },
+      "200111": {
+        "cortes": 1,
+        "conexiones": 1998
+      },
       "100604": {
         "cortes": 1,
         "conexiones": 1900
@@ -19996,9 +20014,9 @@
         "cortes": 1,
         "conexiones": 1900
       },
-      "110204": {
+      "110106": {
         "cortes": 1,
-        "conexiones": 1542
+        "conexiones": 1333
       },
       "150118": {
         "cortes": 1,
@@ -20012,21 +20030,25 @@
         "cortes": 1,
         "conexiones": 1200
       },
+      "150140": {
+        "cortes": 1,
+        "conexiones": 1185
+      },
+      "180301": {
+        "cortes": 1,
+        "conexiones": 1175
+      },
       "150114": {
         "cortes": 1,
         "conexiones": 1123
       },
-      "150140": {
+      "150128": {
         "cortes": 1,
-        "conexiones": 947
+        "conexiones": 1087
       },
       "140305": {
         "cortes": 1,
         "conexiones": 860
-      },
-      "110202": {
-        "cortes": 1,
-        "conexiones": 800
       },
       "150131": {
         "cortes": 1,
@@ -20044,9 +20066,25 @@
         "cortes": 1,
         "conexiones": 500
       },
-      "040103": {
+      "040706": {
         "cortes": 1,
-        "conexiones": 354
+        "conexiones": 436
+      },
+      "150509": {
+        "cortes": 1,
+        "conexiones": 329
+      },
+      "040129": {
+        "cortes": 1,
+        "conexiones": 322
+      },
+      "040112": {
+        "cortes": 1,
+        "conexiones": 299
+      },
+      "110204": {
+        "cortes": 1,
+        "conexiones": 238
       },
       "150504": {
         "cortes": 1,
@@ -20056,26 +20094,21 @@
         "cortes": 1,
         "conexiones": 100
       },
+      "080108": {
+        "cortes": 1,
+        "conexiones": 100
+      },
       "080103": {
         "cortes": 1,
         "conexiones": 50
       },
-      "040129": {
-        "cortes": 1,
-        "conexiones": 40
-      },
       "120434": {
         "cortes": 1,
         "conexiones": 20
-      },
-      "080108": {
-        "cortes": 1,
-        "conexiones": 5
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-07T11:42:33Z",
-    "atrasado": true
+    "leido": "2026-12-07T16:30:21Z"
   },
   "incendios": {
     "total": 34,
@@ -20388,7 +20421,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-07T16:26:22Z"
+    "leido": "2026-12-07T16:30:22Z"
   },
   "phisis": {
     "estaciones": [
@@ -22638,7 +22671,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-07T16:26:27Z"
+    "leido": "2026-12-07T16:30:24Z"
   },
   "dhn": {
     "generado": "2026-12-07T14:15:25Z",
@@ -23150,7 +23183,7 @@
         }
       ]
     },
-    "leido": "2026-12-07T16:26:27Z"
+    "leido": "2026-12-07T16:30:26Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23196,7 +23229,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-07T16:26:28Z"
+    "leido": "2026-12-07T16:30:26Z"
   },
   "enfen_docs": {
     "docs": [
