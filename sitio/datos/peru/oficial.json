@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-07T23:23:57Z",
+  "actualizado": "2026-12-07T23:28:11Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -12,9 +12,9 @@
   },
   "coen": {
     "dias": 7,
-    "total": 113,
+    "total": 114,
     "por_peligro": {
-      "Lluvias intensas": 38,
+      "Lluvias intensas": 39,
       "Incendios urbanos": 15,
       "Huaico (flujo de detritos)": 13,
       "Inundaciones por desborde ríos (fluvial) ": 10,
@@ -46,7 +46,7 @@
       "07": 2,
       "25": 7,
       "17": 2,
-      "22": 2,
+      "22": 3,
       "10": 4,
       "24": 1,
       "16": 2,
@@ -57,8 +57,8 @@
       "09": 5,
       "21": 2,
       "23": 3,
-      "01": 5,
-      "12": 3
+      "12": 3,
+      "01": 5
     },
     "ultimas": [
       {
@@ -162,15 +162,6 @@
       },
       {
         "fecha": "2026-12-06 16:00",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "020110",
-        "lugar": "Pariacoto, Huaraz, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en el sector de Rurashca, distrito de Pariacoto, provincia de Huaraz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796638669553.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-06 16:00",
         "peligro": "Granizada",
         "distrito": "080705",
         "lugar": "Livitaca, Chumbivilcas, Cusco",
@@ -185,6 +176,15 @@
         "lugar": "San Pedro De Chana, Huari, Ancash",
         "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en el sector Potrero del centro poblado Callo, distrito de San Pedro de Chaná, provincia de Huari.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796612801948.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-06 16:00",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "020110",
+        "lugar": "Pariacoto, Huaraz, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en el sector de Rurashca, distrito de Pariacoto, provincia de Huaraz.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796638669553.pdf",
         "sinpad": null
       },
       {
@@ -315,20 +315,20 @@
       },
       {
         "fecha": "2026-12-05 18:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "200114",
-        "lugar": "Tambo Grande, Piura, Piura",
-        "hechos": "6/12/2026 20:00 horas A consecuencia de las lluvias intensas, se produjo el aumento del caudal del Río Piura ocasionado la erosión y el colapso del talud de la margen izquierda en el sector La Greda, que causó daños a la infraestructura de transporte (vía Locuto – La Greda – El Papayo), en el distrito de Tambogrande, provincia de Piura. 5/12/2026 18:00 horas Se registraron lluvias intensas que oca",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796672541700.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 18:00",
         "peligro": "Granizada",
         "distrito": "030607",
         "lugar": "Uranmarca, Chincheros, Apurimac",
         "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en el centro poblado de Colluni Izquierdo, en el distrito de Uranmarca, de la provincia de Chincheros.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796607415348.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-05 18:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "200114",
+        "lugar": "Tambo Grande, Piura, Piura",
+        "hechos": "6/12/2026 20:00 horas A consecuencia de las lluvias intensas, se produjo el aumento del caudal del Río Piura ocasionado la erosión y el colapso del talud de la margen izquierda en el sector La Greda, que causó daños a la infraestructura de transporte (vía Locuto – La Greda – El Papayo), en el distrito de Tambogrande, provincia de Piura. 5/12/2026 18:00 horas Se registraron lluvias intensas que oca",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796672541700.pdf",
         "sinpad": null
       },
       {
@@ -424,10 +424,20 @@
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-07T23:23:59Z"
+    "leido": "2026-12-07T23:28:13Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17076 – 7/12/2026 / COEN – INDECI / 18:15 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE UCHIZA – SAN MARTÍN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17076-7-12-2026-coen-indeci-1815-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-uchiza-san-martin/",
+        "fecha": "2026-12-07T23:27"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17075 – 7/12/2026 / COEN – INDECI / 18:05 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE PUQUINA – MOQUEGUA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17075-7-12-2026-coen-indeci-1805-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-puquina-moquegua/",
+        "fecha": "2026-12-07T23:24"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.º 17074 – 7/12/2026 / COEN – INDECI / 17:40 HORAS (Reporte N.° 1) INUNDACIÓN POR SATURACIÓN DEL SUELO PARA DRENAJE PLUVIAL EN EL DISTRITO DE ANDAHUAYLAS – APURÍMAC",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17074-7-12-2026-coen-indeci-1740-horas-reporte-n-1-inundacion-por-saturacion-del-suelo-para-drenaje-pluvial-en-el-distrito-de-andahuaylas-apurimac/",
@@ -487,20 +497,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.° 17064 – 7/12/2026 / COEN-INDECI / 16:25 HORAS (Reporte N.º 6) LLUVIAS INTENSAS EN EL DISTRITO DE PALCA – HUANCAVELICA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16024-17-11-2026-coen-indeci-0635-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-palca-huancavelica/",
         "fecha": "2026-12-07T22:44"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO N°341 MONITOREO DE PELIGROS Y PERSPECTIVAS 07 DE DICIEMBRE DE 2026 15:00 h",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-n341-monitoreo-de-peligros-y-perspectivas-07-de-diciembre-de-2026-1500-h/",
-        "fecha": "2026-12-07T21:38"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1850-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1850-2026-indeci-coen/",
-        "fecha": "2026-12-07T21:34"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-07T23:24:00Z"
+    "leido": "2026-12-07T23:28:14Z"
   },
   "escenario": {
     "vigente": true,
@@ -1997,7 +1997,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-07T23:24:01Z"
+    "leido": "2026-12-07T23:28:16Z"
   },
   "quebradas": {
     "fecha": "2026-12-07",
@@ -4577,7 +4577,7 @@
     },
     "sin_cruce": 28,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-07T23:24:30Z"
+    "leido": "2026-12-07T23:28:25Z"
   },
   "hidro": {
     "avisos": [
@@ -4631,7 +4631,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-07T23:24:34Z"
+    "leido": "2026-12-07T23:28:26Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19303,7 +19303,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-07T23:24:42Z"
+    "leido": "2026-12-07T23:28:27Z"
   },
   "agua": {
     "total": 74,
@@ -20209,7 +20209,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-07T23:24:43Z"
+    "leido": "2026-12-07T23:28:30Z"
   },
   "incendios": {
     "total": 48,
@@ -20648,7 +20648,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-07T23:24:43Z"
+    "leido": "2026-12-07T23:28:31Z"
   },
   "phisis": {
     "estaciones": [
@@ -22898,7 +22898,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-07T23:24:47Z"
+    "leido": "2026-12-07T23:28:32Z"
   },
   "dhn": {
     "generado": "2026-12-07T14:15:25Z",
@@ -23410,7 +23410,7 @@
         }
       ]
     },
-    "leido": "2026-12-07T23:24:47Z"
+    "leido": "2026-12-07T23:28:33Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23456,7 +23456,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-07T23:24:48Z"
+    "leido": "2026-12-07T23:28:34Z"
   },
   "enfen_docs": {
     "docs": [
