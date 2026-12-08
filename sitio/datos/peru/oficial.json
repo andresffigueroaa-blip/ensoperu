@@ -1,7 +1,10 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-07T23:28:11Z",
-  "fallas": [],
+  "actualizado": "2026-12-08T02:08:27Z",
+  "fallas": [
+    "quebradas",
+    "hidro"
+  ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -12,14 +15,14 @@
   },
   "coen": {
     "dias": 7,
-    "total": 114,
+    "total": 117,
     "por_peligro": {
       "Lluvias intensas": 39,
       "Incendios urbanos": 15,
       "Huaico (flujo de detritos)": 13,
-      "Inundaciones por desborde ríos (fluvial) ": 10,
+      "Inundaciones por desborde ríos (fluvial) ": 12,
+      "Deslizamiento": 7,
       "Derrumbe de cerro": 6,
-      "Deslizamiento": 6,
       "Granizada": 5,
       "Vientos fuertes": 5,
       "Incendios forestales": 4,
@@ -36,29 +39,29 @@
     "por_region": {
       "03": 10,
       "18": 2,
-      "14": 7,
+      "14": 8,
       "06": 3,
       "13": 4,
       "02": 14,
       "15": 8,
-      "08": 9,
+      "22": 4,
+      "08": 11,
       "20": 6,
       "07": 2,
       "25": 7,
       "17": 2,
-      "22": 3,
+      "16": 3,
       "10": 4,
       "24": 1,
-      "16": 2,
       "11": 1,
       "05": 1,
       "19": 6,
-      "04": 3,
+      "04": 2,
       "09": 5,
       "21": 2,
       "23": 3,
-      "12": 3,
-      "01": 5
+      "01": 5,
+      "12": 2
     },
     "ultimas": [
       {
@@ -80,6 +83,15 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-07 09:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "140301",
+        "lugar": "Lambayeque, Lambayeque, Lambayeque",
+        "hechos": "Se registraron lluvias intensas que causaron daños materiales (infraestructura de transporte) en diversos sectores del centro poblado de Mocce, distrito y provincia de Lambayeque.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796691856935.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-07 06:00",
         "peligro": "Incendios urbanos",
         "distrito": "140112",
@@ -94,7 +106,7 @@
         "distrito": "061303",
         "lugar": "Catache, Santa Cruz, Cajamarca",
         "hechos": "A consecuencia de lluvias intensas se produjo un derrumbe de cerro, el cual causó daños materiales (infraestructura de transporte) Red Vial Nacional PE – 1NI , Tramo Oyotún – La Florida, Sector: Ajosmayo Km 74+560 - Km 74+610, distrito de Catache, provincia de Santa Cruz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796683229890.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796687949372.pdf",
         "sinpad": null
       },
       {
@@ -161,12 +173,12 @@
         "sinpad": null
       },
       {
-        "fecha": "2026-12-06 16:00",
-        "peligro": "Granizada",
-        "distrito": "080705",
-        "lugar": "Livitaca, Chumbivilcas, Cusco",
-        "hechos": "A consecuencia de una granizada se produjo daños a sectores diversos (producción agrícola) en los sectores de Parcco y Llaullipata, comunidad de Unión Kora, distrito de Livitaca, provincia de Chumbivilcas",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796680744399.pdf",
+        "fecha": "2026-12-06 17:00",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "220705",
+        "lugar": "Pucacaca, Picota, San Martin",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por el desborde del río Huallaga, que causó daños materiales (viviendas) en el caserío Nuevo Codo, distrito de Pucacaca, provincia de Picota",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796688933456.pdf",
         "sinpad": null
       },
       {
@@ -176,6 +188,15 @@
         "lugar": "San Pedro De Chana, Huari, Ancash",
         "hechos": "A consecuencia de las lluvias intensas, se produjo un huaico que causó daños materiales (infraestructura de transporte), en el sector Potrero del centro poblado Callo, distrito de San Pedro de Chaná, provincia de Huari.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796612801948.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-06 16:00",
+        "peligro": "Granizada",
+        "distrito": "080705",
+        "lugar": "Livitaca, Chumbivilcas, Cusco",
+        "hechos": "A consecuencia de una granizada se produjo daños a sectores diversos (producción agrícola) en los sectores de Parcco y Llaullipata, comunidad de Unión Kora, distrito de Livitaca, provincia de Chumbivilcas",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796680744399.pdf",
         "sinpad": null
       },
       {
@@ -234,15 +255,6 @@
       },
       {
         "fecha": "2026-12-06 11:00",
-        "peligro": "Deslizamiento",
-        "distrito": "150132",
-        "lugar": "San Juan De Lurigancho, Lima, Lima",
-        "hechos": "Se registró un deslizamiento de pirca que causó daños materiales (vivienda) ubicado en la Mz C Lt 12 del Asentamiento Humano El Trebol, distrito de San Juan de Lurigancho, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796647323889.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-06 11:00",
         "peligro": "Incendios forestales",
         "distrito": "180208",
         "lugar": "Puquina, General Sanchez Cerro, Moquegua",
@@ -251,12 +263,30 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-06 11:00",
+        "peligro": "Deslizamiento",
+        "distrito": "150132",
+        "lugar": "San Juan De Lurigancho, Lima, Lima",
+        "hechos": "Se registró un deslizamiento de pirca que causó daños materiales (vivienda) ubicado en la Mz C Lt 12 del Asentamiento Humano El Trebol, distrito de San Juan de Lurigancho, provincia de Lima.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796647323889.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-06 10:50",
+        "peligro": "Deslizamiento",
+        "distrito": "080905",
+        "lugar": "Ocobamba, La Convencion, Cusco",
+        "hechos": "A consecuencia de lluvias intensas, se registró un deslizamiento que ocasionó daños materiales infraestructura de transporte (vía vecinal) en el sector Masuchaca, distrito de Ocobamba, provincia de La Convención.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796687038166.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-06 08:00",
         "peligro": "Derrumbe de roca",
         "distrito": "081304",
         "lugar": "Machupicchu, Urubamba, Cusco",
         "hechos": "A consecuencia de las lluvias intensas, se registró un derrumbe de rocas que causó daños materiales (infraestructura de transportes) en el Km 111+800 ruta Machupicchu Hidroeléctrica, distrito de Machupicchu, provincia de Urubamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796572629790.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796688341365.pdf",
         "sinpad": null
       },
       {
@@ -288,20 +318,20 @@
       },
       {
         "fecha": "2026-12-05 20:30",
-        "peligro": "Granizada",
-        "distrito": "030215",
-        "lugar": "Santa Maria De Chicmo, Andahuaylas, Apurimac",
-        "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en el sector Rebelde Huayrana, Cascabamba y Lamay Santa Rosa, en el distrito de Santa Maria de Chicmo, de la provincia de Andahuaylas .",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796586675952.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 20:30",
         "peligro": "Huaico (flujo de detritos)",
         "distrito": "080307",
         "lugar": "Mollepata, Anta, Cusco",
         "hechos": "A consecuencia de las lluvias intensas se produjo la activación y desborde de la quebrada Ñañuhuaycco, causando daños materiales (vivienda y módulos turísticos) y se interrumpió el paso de los turistas hacia la laguna Huamantay y hacia Machupicchu, en el sector Soray, distrito de Mollepata, provincia de Anta.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796672931862.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-05 20:30",
+        "peligro": "Granizada",
+        "distrito": "030215",
+        "lugar": "Santa Maria De Chicmo, Andahuaylas, Apurimac",
+        "hechos": "Se registró granizada que causó daños a sectores diversos (producción agrícola) en el sector Rebelde Huayrana, Cascabamba y Lamay Santa Rosa, en el distrito de Santa Maria de Chicmo, de la provincia de Andahuaylas .",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796586675952.pdf",
         "sinpad": null
       },
       {
@@ -329,6 +359,15 @@
         "lugar": "Tambo Grande, Piura, Piura",
         "hechos": "6/12/2026 20:00 horas A consecuencia de las lluvias intensas, se produjo el aumento del caudal del Río Piura ocasionado la erosión y el colapso del talud de la margen izquierda en el sector La Greda, que causó daños a la infraestructura de transporte (vía Locuto – La Greda – El Papayo), en el distrito de Tambogrande, provincia de Piura. 5/12/2026 18:00 horas Se registraron lluvias intensas que oca",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796672541700.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-05 17:30",
+        "peligro": "Lluvias intensas",
+        "distrito": "080101",
+        "lugar": "Cusco, Cusco, Cusco",
+        "hechos": "Se registraron lluvias intensas que causaron daños materiales (infraestructura de salud) en el Centro de Salud Mental Comunitario de Anta, distrito de Anta, provincia de Anta.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796692450955.pdf",
         "sinpad": null
       },
       {
@@ -368,6 +407,15 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-05 09:05",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "160601",
+        "lugar": "Contamana, Ucayali, Loreto",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo el incremento del caudal y posterior desborde del Río Ucayali, ocasionando daños materiales (infraestructura de salud) en la comunidad nativa La Cumbre, distrito de Contamana, provincia de Ucayali",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796695330393.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-05 09:00",
         "peligro": "Inundaciones por desborde ríos (fluvial) ",
         "distrito": "250303",
@@ -375,59 +423,74 @@
         "hechos": "Debido a las lluvias intensas, se produjo el incremento y posterior desborde del río Aguaytía, lo que produjo una inundación que causó daños materiales (viviendas) en los caseríos de Nueva Alianza y Vista Alegre, distrito de Curimaná, provincia de Padre Abad.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796515600800.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 07:30",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "220601",
-        "lugar": "Juanjui, Mariscal Caceres, San Martin",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por el desborde de los río Huallaga y Huayabamba, que causó daños materiales (viviendas, infraestructura de transporte) y a medios de vida (producción agrícola) en el distrito Juanjuí, provincia Mariscal Cáceres.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796560011860.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 04:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "020402",
-        "lugar": "Acochaca, Asuncion, Ancash",
-        "hechos": "Se registró lluvias intensas que causaron daños materiales (infraestructura de riego) en el centro poblado de Acochaca, distrito de Acochaca, provincia de Asunción.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796516542288.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 04:00",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "220604",
-        "lugar": "Pachiza, Mariscal Caceres, San Martin",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por el desborde del río Huayabamba, que causó daños materiales (viviendas) en la calle prolongación Huánuco, distrito Pachiza, provincia Mariscal Cáceres.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796553001034.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-05 02:00",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "100904",
-        "lugar": "Tournavista, Puerto Inca, Huanuco",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo el incremento y posterior desborde del río Pachitea que causó daños materiales (viviendas) del centro poblado y distrito de Tournavista, provincia de Puerto Inca",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796592933885.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-04 22:29",
-        "peligro": "Incendios urbanos",
-        "distrito": "070101",
-        "lugar": "Callao, Callao, Callao",
-        "hechos": "Se registró un incendio urbano que ocasiono daños en una vivienda ubicada en calle Los Geranios Mz O Lt. 8 y Lt. 9 –, distrito y provincia del Callao.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796518265863.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-07T23:28:13Z"
+    "leido": "2026-12-08T02:08:28Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17084 – 7/12/2026 / COEN-INDECI / 20:50 HORAS (Reporte N.° 1) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE CONTAMANA – LORETO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17084-7-12-2026-coen-indeci-2050-horas-reporte-n-1-inundacion-por-desborde-de-rio-en-el-distrito-de-contamana-loreto/",
+        "fecha": "2026-12-08T02:06"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17083 – 7/12/2026 / COEN – INDECI / 20:15 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE LIRCAY – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16938-4-12-2026-coen-indeci-1715-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-lircay-huancavelica/",
+        "fecha": "2026-12-08T01:50"
+      },
+      {
+        "titulo": "INFORME DE EMERGENCIA N.º 2666 – 7/12/2026 / COEN-INDECI / 20:00 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE TAMBOBAMBA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-15553-5-11-2026-coen-indeci-2240-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-tambobamba-apurimac/",
+        "fecha": "2026-12-08T01:26"
+      },
+      {
+        "titulo": "REPORTE PRELIMINIAR N.° 1225 – 7/12/2026 / COEN – INDECI / 19:55 HORAS LLUVIAS INTENSAS EN EL DISTRITO DE LAMBAYEQUE – LAMBAYEQUE",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminiar-n-1225-7-12-2026-coen-indeci-1955-horas-lluvias-intensas-en-el-distrito-de-lambayeque-lambayeque/",
+        "fecha": "2026-12-08T01:23"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17082 – 7/12/2026 / COEN – INDECI / 20:10 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE ANTA – CUSCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17082-7-12-2026-coen-indeci-2010-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-anta-cusco/",
+        "fecha": "2026-12-08T01:21"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17081 – 7/12/2026 / COEN – INDECI / 19:35 HORAS (Reporte N.° 4) GRANIZADA EN EL DISTRITO DE LIRCAY – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1170-25-11-2026-coen-indeci-1140-horas-granizada-en-el-distrito-de-lircay-huancavelica/",
+        "fecha": "2026-12-08T01:17"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N° 506-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n-506-2026-indeci-coen/",
+        "fecha": "2026-12-08T00:42"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17080 – 7/12/2026 / COEN – INDECI / 19:05 HORAS (Reporte N.° 1) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE UCHIZA – SAN MARTÍN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17080-7-12-2026-coen-indeci-1905-horas-reporte-n-1-inundacion-por-desborde-de-rio-en-el-distrito-de-uchiza-san-martin/",
+        "fecha": "2026-12-08T00:20"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17079 – 7/12/2026 / COEN – INDECI / 18:40 HORAS (Reporte N.° 2) DERRUMBE DE ROCAS EN EL DISTRITO DE MACHUPICCHU – CUSCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17006-6-12-2026-coen-indeci-1012-horas-reporte-n-1-derrumbe-de-rocas-en-el-distrito-de-machupicchu-cusco/",
+        "fecha": "2026-12-08T00:17"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONALN° 852-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacionaln-852-2026-indeci-coen/",
+        "fecha": "2026-12-08T00:16"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17078 – 7/12/2026 / COEN-INDECI / 18:40 HORAS (Reporte N.° 2) VIENTOS FUERTES EN EL DISTRITO DE SAN MIGUEL DE CHACCRAMPA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16911-4-12-2026-coen-indeci-0605-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-san-miguel-de-chaccrampa-apurimac/",
+        "fecha": "2026-12-07T23:51"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17077 – 7/12/2026 / COEN – INDECI / 18:30 HORAS (Reporte N.º 1) DESLIZAMIENTO EN EL DISTRITO DE OCOBAMBA – CUSCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17077-7-12-2026-coen-indeci-1830-horas-reporte-n-o-1-deslizamiento-en-el-distrito-de-ocobamba-cusco/",
+        "fecha": "2026-12-07T23:48"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.° 17076 – 7/12/2026 / COEN – INDECI / 18:15 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE UCHIZA – SAN MARTÍN",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17076-7-12-2026-coen-indeci-1815-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-uchiza-san-martin/",
@@ -437,70 +500,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.º 17075 – 7/12/2026 / COEN – INDECI / 18:05 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE PUQUINA – MOQUEGUA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17075-7-12-2026-coen-indeci-1805-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-puquina-moquegua/",
         "fecha": "2026-12-07T23:24"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17074 – 7/12/2026 / COEN – INDECI / 17:40 HORAS (Reporte N.° 1) INUNDACIÓN POR SATURACIÓN DEL SUELO PARA DRENAJE PLUVIAL EN EL DISTRITO DE ANDAHUAYLAS – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17074-7-12-2026-coen-indeci-1740-horas-reporte-n-1-inundacion-por-saturacion-del-suelo-para-drenaje-pluvial-en-el-distrito-de-andahuaylas-apurimac/",
-        "fecha": "2026-12-07T23:21"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17073 – 7/12/2026 / COEN – INDECI / 17:35 HORAS (Reporte N.° 2) HUAICO EN EL DISTRITO DE TORATA – MOQUEGUA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1137-15-11-2026-coen-indeci-1630-horas-huaico-en-el-distrito-de-torata-moquegua/",
-        "fecha": "2026-12-07T23:18"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17072 – 7/12/2026 / COEN-INDECI / 17:30 HORAS (Reporte N.° 1) DERRUMBE DE CERRO EN EL DISTRITO DE CATACHE – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17072-7-12-2026-coen-indeci-1730-horas-reporte-n-1-derrumbe-de-cerro-en-el-distrito-de-catache-cajamarca/",
-        "fecha": "2026-12-07T23:15"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17071 – 7/12/2026 / COEN – INDECI / 17:25 HORAS (Reporte N.º 10) INUNDACIÓN POR SATURACIÓN DE SUELO PARA DRENAJE EN EL DISTRITO DE PIURA – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1181-27-11-2026-coen-indeci-0609-horas-inundacion-por-saturacion-de-suelo-para-drenaje-en-el-distrito-de-piura-piura/",
-        "fecha": "2026-12-07T23:12"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17070 – 7/12/2026 / COEN-INDECI / 17:20 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE CHICLAYO – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1224-7-12-2026-coen-indeci-1640-horas-lluvias-intensas-en-el-distrito-de-chiclayo-lambayeque/",
-        "fecha": "2026-12-07T23:09"
-      },
-      {
-        "titulo": "REPORTE PRELIMINAR N.° 1223 – 7/12/2026 / COEN-INDECI / 13:35 HORAS LLUVIAS INTENSAS EN EL DISTRITO DE PÍTIPO – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1223-7-12-2026-coen-indeci-1335-horas-lluvias-intensas-en-el-distrito-de-pitipo-lambayeque/",
-        "fecha": "2026-12-07T23:05"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17069 – 7/12/2026 / COEN – INDECI / 17:15 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE OMATE – MOQUEGUA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17069-7-12-2026-coen-indeci-1715-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-omate-moquegua/",
-        "fecha": "2026-12-07T22:59"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17068 – 7/12/2026 / COEN – INDECI / 17:10 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE PIMENTEL – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17068-7-12-2026-coen-indeci-1710-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-pimentel-lambayeque/",
-        "fecha": "2026-12-07T22:56"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17067 – 7/12/2026/ COEN – INDECI / 16:50 HORAS (Reporte N.º 1) HUAICO EN EL DISTRITO JESÚS – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1221-7-12-2026-coen-indeci-0730-horas-huaico-en-el-distrito-de-jesus-cajamarca/",
-        "fecha": "2026-12-07T22:53"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17066 – 7/12/2026 / COEN – INDECI / 16:35 HORAS (Reporte N.º 1) GRANIZADA EN EL DISTRITO DE LIVITACA – CUSCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17066-7-12-2026-coen-indeci-1635-horas-reporte-n-o-1-granizada-en-el-distrito-de-livitaca-cusco/",
-        "fecha": "2026-12-07T22:51"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17065 – 7/12/2026 / COEN-INDECI / 16:30 HORAS (Reporte N° 4) LLUVIAS INTENSAS EN EL DISTRITO DE CHONGOYAPE – LAMBAYEQUE",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16698-30-11-2026-coen-indeci-1427-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-chongoyape-lambayeque/",
-        "fecha": "2026-12-07T22:47"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17064 – 7/12/2026 / COEN-INDECI / 16:25 HORAS (Reporte N.º 6) LLUVIAS INTENSAS EN EL DISTRITO DE PALCA – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16024-17-11-2026-coen-indeci-0635-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-palca-huancavelica/",
-        "fecha": "2026-12-07T22:44"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-07T23:28:14Z"
+    "leido": "2026-12-08T02:08:29Z"
   },
   "escenario": {
     "vigente": true,
@@ -1997,7 +2000,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-07T23:28:16Z"
+    "leido": "2026-12-08T02:08:33Z"
   },
   "quebradas": {
     "fecha": "2026-12-07",
@@ -4577,7 +4580,8 @@
     },
     "sin_cruce": 28,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-07T23:28:25Z"
+    "leido": "2026-12-07T23:28:25Z",
+    "atrasado": false
   },
   "hidro": {
     "avisos": [
@@ -4631,7 +4635,8 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-07T23:28:26Z"
+    "leido": "2026-12-07T23:28:26Z",
+    "atrasado": false
   },
   "ana_rios": {
     "estaciones": [
@@ -19303,11 +19308,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-07T23:28:27Z"
+    "leido": "2026-12-08T02:10:36Z"
   },
   "agua": {
-    "total": 74,
-    "conexiones": 3422548117,
+    "total": 67,
+    "conexiones": 3422514611,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19332,11 +19337,11 @@
       {
         "eps": "SEDAPAL",
         "lugar": "Villa Maria Del Triunfo, Lima",
-        "conexiones": 32386,
+        "conexiones": 22419,
         "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
+        "motivo": "Otros",
         "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
+        "restablece": "2026-12-08",
         "distrito": "150143"
       },
       {
@@ -19390,16 +19395,6 @@
         "distrito": "150132"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Villa El Salvador, Lima",
-        "conexiones": 11744,
-        "tipo": "Imprevista",
-        "motivo": "Fuga en conexión",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "150142"
-      },
-      {
         "eps": "EPS TACNA S.A.",
         "lugar": "Ciudad Nueva, Tacna",
         "conexiones": 11500,
@@ -19408,6 +19403,16 @@
         "inicio": "2026-12-10",
         "restablece": "2026-12-11",
         "distrito": "230104"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Callao, Callao",
+        "conexiones": 10768,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería por tercero",
+        "inicio": "2026-12-07",
+        "restablece": "2026-12-08",
+        "distrito": "070101"
       },
       {
         "eps": "EPS TACNA S.A.",
@@ -19438,16 +19443,6 @@
         "inicio": "2026-12-12",
         "restablece": "2026-12-12",
         "distrito": "160101"
-      },
-      {
-        "eps": "EPS MOQUEGUA S.A.",
-        "lugar": "Moquegua, Moquegua",
-        "conexiones": 8445,
-        "tipo": "Programada",
-        "motivo": "Otros",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "180101"
       },
       {
         "eps": "EPS TACNA S.A.",
@@ -19481,16 +19476,6 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Puente Piedra, Lima",
-        "conexiones": 7199,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-06",
-        "restablece": "2026-12-07",
-        "distrito": "150125"
-      },
-      {
-        "eps": "SEDAPAL",
         "lugar": "La Perla, Callao",
         "conexiones": 6887,
         "tipo": "Programada",
@@ -19510,24 +19495,14 @@
         "distrito": "170101"
       },
       {
-        "eps": "EPS GRAU S.A.",
-        "lugar": "Pariñas, Piura",
-        "conexiones": 6050,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-04",
-        "restablece": "2026-12-07",
-        "distrito": "200701"
-      },
-      {
-        "eps": "UE AGUA TUMBES",
-        "lugar": "Tumbes, Tumbes",
-        "conexiones": 5900,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-04",
-        "restablece": "2026-12-07",
-        "distrito": "240101"
+        "eps": "EPS TACNA S.A.",
+        "lugar": "Pachia, Tacna",
+        "conexiones": 6000,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "230106"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -19580,16 +19555,6 @@
         "distrito": "150135"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "San Juan De Miraflores, Lima",
-        "conexiones": 5208,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-06",
-        "restablece": "2026-12-07",
-        "distrito": "150133"
-      },
-      {
         "eps": "EPS GRAU S.A.",
         "lugar": "Catacaos, Piura",
         "conexiones": 5182,
@@ -19608,6 +19573,36 @@
         "inicio": "2026-12-17",
         "restablece": "2026-12-18",
         "distrito": "040109"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Los Olivos, Lima",
+        "conexiones": 4811,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-18",
+        "restablece": "2026-12-19",
+        "distrito": "150117"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa El Salvador, Lima",
+        "conexiones": 4605,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-11",
+        "distrito": "150142"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Puente Piedra, Lima",
+        "conexiones": 4585,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150125"
       },
       {
         "eps": "SEDAPAL",
@@ -19680,26 +19675,6 @@
         "distrito": "150123"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Los Olivos, Lima",
-        "conexiones": 2791,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-11",
-        "distrito": "150117"
-      },
-      {
-        "eps": "EPS EMSAPA CALCA S.A.",
-        "lugar": "Calca, Cusco",
-        "conexiones": 2750,
-        "tipo": "Imprevista",
-        "motivo": "Linea de conduccion de agua tratada",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "080401"
-      },
-      {
         "eps": "EPS EMAPAT S.A._",
         "lugar": "Las Piedras, Madre De Dios",
         "conexiones": 2715,
@@ -19768,16 +19743,6 @@
         "inicio": "2026-12-15",
         "restablece": "2026-12-16",
         "distrito": "040208"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "San Sebastian, Cusco",
-        "conexiones": 2000,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "080105"
       },
       {
         "eps": "EPS GRAU S.A.",
@@ -19850,16 +19815,6 @@
         "distrito": "020105"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Santiago De Surco, Lima",
-        "conexiones": 1185,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "150140"
-      },
-      {
         "eps": "EPS ILO S.A.",
         "lugar": "Ilo, Moquegua",
         "conexiones": 1175,
@@ -19881,13 +19836,13 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Rimac, Lima",
-        "conexiones": 1087,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería por tercero",
-        "inicio": "2026-12-07",
-        "restablece": "2026-12-07",
-        "distrito": "150128"
+        "lugar": "Santiago De Surco, Lima",
+        "conexiones": 947,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-18",
+        "distrito": "150140"
       },
       {
         "eps": "EPSEL S.A.",
@@ -19908,6 +19863,56 @@
         "inicio": "2026-12-11",
         "restablece": "2026-12-12",
         "distrito": "150131"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Punta De Bombon, Arequipa",
+        "conexiones": 436,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-07",
+        "restablece": "2026-12-08",
+        "distrito": "040706"
+      },
+      {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "San Jacinto, Tumbes",
+        "conexiones": 400,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-06",
+        "restablece": "2026-12-08",
+        "distrito": "240105"
+      },
+      {
+        "eps": "EPS EMAPA CAÑETE S.A",
+        "lugar": "Mala, Lima",
+        "conexiones": 329,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-07",
+        "restablece": "2026-12-09",
+        "distrito": "150509"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Jose Luis Bustamante Y Rivero, Arequipa",
+        "conexiones": 322,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "040129"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Paucarpata, Arequipa",
+        "conexiones": 299,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "040112"
       }
     ],
     "distritos": {
@@ -19921,7 +19926,7 @@
       },
       "150143": {
         "cortes": 1,
-        "conexiones": 32386
+        "conexiones": 22419
       },
       "140101": {
         "cortes": 1,
@@ -19943,13 +19948,13 @@
         "cortes": 1,
         "conexiones": 14374
       },
-      "150142": {
-        "cortes": 1,
-        "conexiones": 11744
-      },
       "230104": {
         "cortes": 1,
         "conexiones": 11500
+      },
+      "070101": {
+        "cortes": 1,
+        "conexiones": 10768
       },
       "230101": {
         "cortes": 1,
@@ -19963,10 +19968,6 @@
         "cortes": 1,
         "conexiones": 8799
       },
-      "180101": {
-        "cortes": 1,
-        "conexiones": 8445
-      },
       "230108": {
         "cortes": 1,
         "conexiones": 8000
@@ -19979,10 +19980,6 @@
         "cortes": 1,
         "conexiones": 7301
       },
-      "150125": {
-        "cortes": 1,
-        "conexiones": 7199
-      },
       "070104": {
         "cortes": 1,
         "conexiones": 6887
@@ -19991,13 +19988,9 @@
         "cortes": 1,
         "conexiones": 6450
       },
-      "200701": {
+      "230106": {
         "cortes": 1,
-        "conexiones": 6050
-      },
-      "240101": {
-        "cortes": 1,
-        "conexiones": 5900
+        "conexiones": 6000
       },
       "040104": {
         "cortes": 1,
@@ -20019,10 +20012,6 @@
         "cortes": 1,
         "conexiones": 5383
       },
-      "150133": {
-        "cortes": 1,
-        "conexiones": 5208
-      },
       "200105": {
         "cortes": 1,
         "conexiones": 5182
@@ -20030,6 +20019,18 @@
       "040109": {
         "cortes": 1,
         "conexiones": 4924
+      },
+      "150117": {
+        "cortes": 1,
+        "conexiones": 4811
+      },
+      "150142": {
+        "cortes": 1,
+        "conexiones": 4605
+      },
+      "150125": {
+        "cortes": 1,
+        "conexiones": 4585
       },
       "150108": {
         "cortes": 1,
@@ -20059,14 +20060,6 @@
         "cortes": 1,
         "conexiones": 3430
       },
-      "150117": {
-        "cortes": 1,
-        "conexiones": 2791
-      },
-      "080401": {
-        "cortes": 1,
-        "conexiones": 2750
-      },
       "170103": {
         "cortes": 1,
         "conexiones": 2715
@@ -20094,10 +20087,6 @@
       "040208": {
         "cortes": 1,
         "conexiones": 2143
-      },
-      "080105": {
-        "cortes": 1,
-        "conexiones": 2000
       },
       "200111": {
         "cortes": 1,
@@ -20127,10 +20116,6 @@
         "cortes": 1,
         "conexiones": 1297
       },
-      "150140": {
-        "cortes": 1,
-        "conexiones": 1185
-      },
       "180301": {
         "cortes": 1,
         "conexiones": 1175
@@ -20139,9 +20124,9 @@
         "cortes": 1,
         "conexiones": 1123
       },
-      "150128": {
+      "150140": {
         "cortes": 1,
-        "conexiones": 1087
+        "conexiones": 947
       },
       "140305": {
         "cortes": 1,
@@ -20151,10 +20136,6 @@
         "cortes": 1,
         "conexiones": 726
       },
-      "190101": {
-        "cortes": 1,
-        "conexiones": 582
-      },
       "040706": {
         "cortes": 1,
         "conexiones": 436
@@ -20162,10 +20143,6 @@
       "240105": {
         "cortes": 1,
         "conexiones": 400
-      },
-      "150505": {
-        "cortes": 1,
-        "conexiones": 354
       },
       "150509": {
         "cortes": 1,
@@ -20199,20 +20176,20 @@
         "cortes": 1,
         "conexiones": 100
       },
+      "150515": {
+        "cortes": 1,
+        "conexiones": 60
+      },
       "080103": {
         "cortes": 1,
         "conexiones": 50
-      },
-      "120434": {
-        "cortes": 1,
-        "conexiones": 20
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-07T23:28:30Z"
+    "leido": "2026-12-08T02:10:39Z"
   },
   "incendios": {
-    "total": 48,
+    "total": 49,
     "lista": [
       {
         "fecha": "2026-12-07",
@@ -20348,6 +20325,15 @@
         "cobertura": "Cobertura Forestal",
         "lat": -15.19051,
         "lon": -73.7966
+      },
+      {
+        "fecha": "2026-12-07",
+        "hora": "12:30",
+        "lugar": "Colcha, Cusco",
+        "distrito": "081004",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.85992,
+        "lon": -71.80868
       },
       {
         "fecha": "2026-12-07",
@@ -20648,7 +20634,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-07T23:28:31Z"
+    "leido": "2026-12-08T02:10:40Z"
   },
   "phisis": {
     "estaciones": [
@@ -22898,7 +22884,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-07T23:28:32Z"
+    "leido": "2026-12-08T02:10:41Z"
   },
   "dhn": {
     "generado": "2026-12-07T14:15:25Z",
@@ -23410,7 +23396,7 @@
         }
       ]
     },
-    "leido": "2026-12-07T23:28:33Z"
+    "leido": "2026-12-08T02:10:43Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23456,7 +23442,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-07T23:28:34Z"
+    "leido": "2026-12-08T02:10:43Z"
   },
   "enfen_docs": {
     "docs": [
