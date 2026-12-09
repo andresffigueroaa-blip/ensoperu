@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-08T13:29:46Z",
+  "actualizado": "2026-12-09T00:29:34Z",
   "fallas": [],
   "cpc": {
     "emitido": "2026-11-12",
@@ -519,30 +519,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-01",
-      "pc1": -0.604,
-      "pc2": -0.455,
-      "amplitud": 0.76
+      "fecha": "2026-12-04",
+      "pc1": -0.734,
+      "pc2": -0.632,
+      "amplitud": 0.97
     },
     "serie": [
-      {
-        "fecha": "2026-10-18",
-        "pc1": 0.885,
-        "pc2": 0.182,
-        "amplitud": 0.9
-      },
-      {
-        "fecha": "2026-10-19",
-        "pc1": 0.775,
-        "pc2": 0.338,
-        "amplitud": 0.85
-      },
-      {
-        "fecha": "2026-10-20",
-        "pc1": 0.687,
-        "pc2": 0.592,
-        "amplitud": 0.91
-      },
       {
         "fecha": "2026-10-21",
         "pc1": 0.594,
@@ -773,27 +755,45 @@
       },
       {
         "fecha": "2026-11-28",
-        "pc1": -0.533,
-        "pc2": -0.424,
-        "amplitud": 0.68
+        "pc1": -0.55,
+        "pc2": -0.45,
+        "amplitud": 0.71
       },
       {
         "fecha": "2026-11-29",
-        "pc1": -0.468,
-        "pc2": -0.454,
-        "amplitud": 0.65
+        "pc1": -0.523,
+        "pc2": -0.528,
+        "amplitud": 0.74
       },
       {
         "fecha": "2026-11-30",
-        "pc1": -0.465,
-        "pc2": -0.5,
-        "amplitud": 0.68
+        "pc1": -0.472,
+        "pc2": -0.586,
+        "amplitud": 0.75
       },
       {
         "fecha": "2026-12-01",
-        "pc1": -0.604,
-        "pc2": -0.455,
-        "amplitud": 0.76
+        "pc1": -0.576,
+        "pc2": -0.562,
+        "amplitud": 0.8
+      },
+      {
+        "fecha": "2026-12-02",
+        "pc1": -0.682,
+        "pc2": -0.553,
+        "amplitud": 0.88
+      },
+      {
+        "fecha": "2026-12-03",
+        "pc1": -0.731,
+        "pc2": -0.555,
+        "amplitud": 0.92
+      },
+      {
+        "fecha": "2026-12-04",
+        "pc1": -0.734,
+        "pc2": -0.632,
+        "amplitud": 0.97
       }
     ],
     "activa": false,
@@ -808,29 +808,30 @@
           {
             "tipo": "WET",
             "ciudades": [
-              "Iquitos",
-              "Tarapoto",
+              "Cajamarca",
+              "Chiclayo",
+              "Piura",
+              "Trujillo",
               "Tumbes"
             ]
           }
         ],
-        "emitido": "2026-12-01",
-        "desde": "2026-12-09",
-        "hasta": "2026-12-15"
+        "emitido": "2026-12-08",
+        "desde": "2026-12-16",
+        "hasta": "2026-12-22"
       },
       "W3": {
         "zonas": [
           {
             "tipo": "WET",
             "ciudades": [
-              "Piura",
               "Tumbes"
             ]
           }
         ],
-        "emitido": "2026-12-01",
-        "desde": "2026-12-16",
-        "hasta": "2026-12-22"
+        "emitido": "2026-12-08",
+        "desde": "2026-12-23",
+        "hasta": "2026-12-29"
       }
     }
   },
@@ -882,10 +883,10 @@
       "id": "seas5",
       "titulo": "Pluma del modelo ECMWF SEAS5, regiones Niño",
       "fuente": "ECMWF",
-      "origen": "https://charts.ecmwf.int/content/20261207010102-6a37a8d6ac903d7d529a6a10e1ac4a058345ae5e.png",
-      "huella": "8b8503b42d89",
+      "origen": "https://charts.ecmwf.int/content/20261208212224-3ea0466f8d27bc66133a4ee2768664c62d07806e.png",
+      "huella": "67ea202dff67",
       "archivo": "seas5.png",
-      "fecha": "2026-12-07"
+      "fecha": "2026-12-08"
     },
     {
       "id": "iri",
@@ -902,9 +903,9 @@
       "titulo": "Media de los modelos NMME, Niño 3.4",
       "fuente": "NOAA CPC, NMME",
       "origen": "https://www.cpc.ncep.noaa.gov/products/NMME/current/images/nino34.rescaling.ENSMEAN.png",
-      "huella": "c2793a8ab4dc",
+      "huella": "ef5a6ac9766c",
       "archivo": "nmme.png",
-      "fecha": "2026-12-07"
+      "fecha": "2026-12-08"
     },
     {
       "id": "mjo",
@@ -920,9 +921,9 @@
       "titulo": "Zonas de riesgo tropical, semanas 2 y 3",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghaz/gth_full.png",
-      "huella": "0e6851be914e",
+      "huella": "a07db973b343",
       "archivo": "gth.png",
-      "fecha": "2026-12-01"
+      "fecha": "2026-12-08"
     },
     {
       "id": "chirps10",
