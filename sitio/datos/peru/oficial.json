@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T19:45:31Z",
+  "actualizado": "2026-12-10T20:15:26Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -417,7 +417,7 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T19:45:32Z"
+    "leido": "2026-12-10T20:15:27Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -493,7 +493,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T19:45:33Z"
+    "leido": "2026-12-10T20:15:28Z"
   },
   "escenario": {
     "vigente": true,
@@ -2897,7 +2897,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T19:45:39Z"
+    "leido": "2026-12-10T20:15:31Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4569,7 +4569,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T19:45:45Z"
+    "leido": "2026-12-10T20:15:35Z"
   },
   "hidro": {
     "avisos": [
@@ -4671,7 +4671,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T19:45:45Z"
+    "leido": "2026-12-10T20:15:36Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19300,11 +19300,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T19:45:46Z"
+    "leido": "2026-12-10T20:15:37Z"
   },
   "agua": {
     "total": 68,
-    "conexiones": 3422582735,
+    "conexiones": 3422528735,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19315,16 +19315,6 @@
         "inicio": "2026-12-10",
         "restablece": "2026-12-11",
         "distrito": "150103"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Cusco, Cusco",
-        "conexiones": 70000,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2026-12-17",
-        "restablece": "2026-12-18",
-        "distrito": "080101"
       },
       {
         "eps": "SEDAPAL",
@@ -19365,6 +19355,16 @@
         "inicio": "2026-12-13",
         "restablece": "2026-12-14",
         "distrito": "110101"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "Cusco, Cusco",
+        "conexiones": 16000,
+        "tipo": "Programada",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-11",
+        "distrito": "080101"
       },
       {
         "eps": "SEDAPAL",
@@ -19912,10 +19912,6 @@
         "cortes": 1,
         "conexiones": 3422159152
       },
-      "080101": {
-        "cortes": 1,
-        "conexiones": 70000
-      },
       "070106": {
         "cortes": 1,
         "conexiones": 44617
@@ -19931,6 +19927,10 @@
       "110101": {
         "cortes": 1,
         "conexiones": 17562
+      },
+      "080101": {
+        "cortes": 1,
+        "conexiones": 16000
       },
       "150111": {
         "cortes": 1,
@@ -20182,7 +20182,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T19:45:49Z"
+    "leido": "2026-12-10T20:15:39Z"
   },
   "incendios": {
     "total": 60,
@@ -20729,7 +20729,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T19:45:51Z"
+    "leido": "2026-12-10T20:15:40Z"
   },
   "phisis": {
     "estaciones": [
@@ -22990,7 +22990,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T19:45:53Z"
+    "leido": "2026-12-10T20:15:42Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23502,7 +23502,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T19:45:54Z"
+    "leido": "2026-12-10T20:15:43Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23548,7 +23548,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T19:45:54Z"
+    "leido": "2026-12-10T20:15:43Z"
   },
   "enfen_docs": {
     "docs": [
