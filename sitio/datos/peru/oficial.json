@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T11:24:08Z",
-  "fallas": [
-    "coen"
-  ],
+  "actualizado": "2026-12-10T11:25:47Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -14,14 +12,14 @@
   },
   "coen": {
     "dias": 7,
-    "total": 102,
+    "total": 101,
     "por_peligro": {
       "Lluvias intensas": 23,
       "Incendios urbanos": 18,
       "Huaico (flujo de detritos)": 12,
       "Granizada": 10,
       "Inundaciones por desborde ríos (fluvial) ": 10,
-      "Incendios forestales": 8,
+      "Incendios forestales": 7,
       "Deslizamiento": 6,
       "Derrumbe de cerro": 5,
       "Vientos fuertes": 3,
@@ -36,7 +34,7 @@
       "18": 3,
       "07": 3,
       "04": 2,
-      "02": 16,
+      "02": 15,
       "03": 7,
       "19": 4,
       "11": 2,
@@ -409,18 +407,17 @@
       },
       {
         "fecha": "2026-12-06 17:00",
-        "peligro": "Granizada",
-        "distrito": "030415",
-        "lugar": "Tintay, Aymaraes, Apurimac",
-        "hechos": "Se registró una granizada que ocasionó daños a sectores diversos (agricultura) en la comunidad de Taquebamba, distrito de Tintay, provincia de Aymaraes.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796674188862.pdf",
+        "peligro": "Inundaciones por desborde ríos (fluvial) ",
+        "distrito": "220705",
+        "lugar": "Pucacaca, Picota, San Martin",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo una inundación por el desborde del río Huallaga, que causó daños materiales (viviendas) en el caserío Nuevo Codo, distrito de Pucacaca, provincia de Picota",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796733369609.pdf",
         "sinpad": null
       }
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T10:24:08Z",
-    "atrasado": false
+    "leido": "2026-12-10T11:25:48Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -496,7 +493,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T11:24:08Z"
+    "leido": "2026-12-10T11:25:49Z"
   },
   "escenario": {
     "vigente": true,
@@ -2900,7 +2897,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T11:24:09Z"
+    "leido": "2026-12-10T11:25:52Z"
   },
   "quebradas": {
     "fecha": "2026-12-09",
@@ -5056,7 +5053,7 @@
     },
     "sin_cruce": 6,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T11:24:16Z"
+    "leido": "2026-12-10T11:25:59Z"
   },
   "hidro": {
     "avisos": [
@@ -5122,7 +5119,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T11:24:16Z"
+    "leido": "2026-12-10T11:25:59Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -18935,7 +18932,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T11:24:24Z"
+    "leido": "2026-12-10T11:26:00Z"
   },
   "agua": {
     "total": 62,
@@ -19793,7 +19790,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T11:24:25Z"
+    "leido": "2026-12-10T11:26:03Z"
   },
   "incendios": {
     "total": 41,
@@ -20169,7 +20166,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T11:24:25Z"
+    "leido": "2026-12-10T11:26:04Z"
   },
   "phisis": {
     "estaciones": [
@@ -22419,7 +22416,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T11:24:26Z"
+    "leido": "2026-12-10T11:26:06Z"
   },
   "dhn": {
     "generado": "2026-12-09T14:01:08Z",
@@ -22931,7 +22928,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T11:24:26Z"
+    "leido": "2026-12-10T11:26:06Z"
   },
   "inaigem": {
     "estaciones": [
@@ -22977,7 +22974,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T11:24:27Z"
+    "leido": "2026-12-10T11:26:07Z"
   },
   "enfen_docs": {
     "docs": [
