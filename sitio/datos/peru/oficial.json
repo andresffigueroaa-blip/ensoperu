@@ -1,8 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T20:24:18Z",
+  "actualizado": "2026-12-10T20:27:05Z",
   "fallas": [
-    "prono"
+    "coen",
+    "indeci_rss"
   ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -419,7 +420,8 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T20:24:20Z"
+    "leido": "2026-12-10T20:24:20Z",
+    "atrasado": false
   },
   "indeci_rss": {
     "reportes": [
@@ -495,7 +497,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T20:24:24Z"
+    "leido": "2026-12-10T20:24:24Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -2899,7 +2902,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T20:24:34Z"
+    "leido": "2026-12-10T20:30:08Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4571,7 +4574,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T20:24:47Z"
+    "leido": "2026-12-10T20:30:13Z"
   },
   "hidro": {
     "avisos": [
@@ -4673,7 +4676,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T20:24:48Z"
+    "leido": "2026-12-10T20:30:13Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19318,7 +19321,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T20:25:06Z"
+    "leido": "2026-12-10T20:30:15Z"
   },
   "agua": {
     "total": 68,
@@ -20200,10 +20203,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T20:25:32Z"
+    "leido": "2026-12-10T20:30:17Z"
   },
   "incendios": {
-    "total": 60,
+    "total": 53,
     "lista": [
       {
         "fecha": "2026-12-09",
@@ -20681,73 +20684,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.85992,
         "lon": -71.80868
-      },
-      {
-        "fecha": "2026-12-07",
-        "hora": "00:30",
-        "lugar": "Chaclacayo, Lima",
-        "distrito": "150107",
-        "cobertura": "Cobertura Forestal",
-        "lat": -11.96503,
-        "lon": -76.73667
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "17:00",
-        "lugar": "La Banda De Shilcayo, San Martin",
-        "distrito": "220909",
-        "cobertura": "Cobertura Forestal",
-        "lat": -6.48187,
-        "lon": -76.34762
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "13:57",
-        "lugar": "El Milagro, Amazonas",
-        "distrito": "010704",
-        "cobertura": "Cobertura Forestal",
-        "lat": -5.82194,
-        "lon": -78.59573
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "13:57",
-        "lugar": "El Milagro, Amazonas",
-        "distrito": "010704",
-        "cobertura": "Cobertura Forestal",
-        "lat": -5.80521,
-        "lon": -78.5876
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "13:17",
-        "lugar": "Bagua Grande, Amazonas",
-        "distrito": "010701",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -5.81842,
-        "lon": -78.58439
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "13:17",
-        "lugar": "Bagua Grande, Amazonas",
-        "distrito": "010701",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -5.81812,
-        "lon": -78.58492
-      },
-      {
-        "fecha": "2026-12-06",
-        "hora": "13:17",
-        "lugar": "El Milagro, Amazonas",
-        "distrito": "010704",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -5.80804,
-        "lon": -78.58687
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T20:25:33Z"
+    "leido": "2026-12-10T20:30:18Z"
   },
   "phisis": {
     "estaciones": [
@@ -23008,7 +22948,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T20:25:56Z"
+    "leido": "2026-12-10T20:30:20Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23520,7 +23460,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T20:25:56Z"
+    "leido": "2026-12-10T20:30:21Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23566,7 +23506,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T20:25:57Z"
+    "leido": "2026-12-10T20:30:21Z"
   },
   "enfen_docs": {
     "docs": [
