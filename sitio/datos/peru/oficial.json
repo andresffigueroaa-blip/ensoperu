@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T15:24:06Z",
-  "fallas": [
-    "coen"
-  ],
+  "actualizado": "2026-12-10T15:25:48Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -14,13 +12,13 @@
   },
   "coen": {
     "dias": 7,
-    "total": 102,
+    "total": 100,
     "por_peligro": {
-      "Lluvias intensas": 23,
-      "Incendios urbanos": 18,
+      "Lluvias intensas": 22,
+      "Incendios urbanos": 16,
       "Huaico (flujo de detritos)": 12,
+      "Inundaciones por desborde ríos (fluvial) ": 11,
       "Granizada": 10,
-      "Inundaciones por desborde ríos (fluvial) ": 10,
       "Incendios forestales": 7,
       "Deslizamiento": 6,
       "Derrumbe de cerro": 6,
@@ -35,20 +33,20 @@
     "por_region": {
       "18": 3,
       "07": 3,
+      "04": 1,
       "02": 16,
-      "04": 2,
       "03": 7,
       "19": 4,
       "11": 2,
       "10": 5,
-      "20": 5,
+      "20": 4,
       "15": 10,
-      "09": 5,
+      "09": 4,
       "08": 12,
       "14": 7,
       "06": 2,
       "13": 3,
-      "22": 5,
+      "22": 6,
       "17": 2,
       "16": 2,
       "25": 5,
@@ -71,16 +69,7 @@
         "distrito": "070102",
         "lugar": "Bellavista, Callao, Callao",
         "hechos": "Se registró un incendio urbano que ocasiono daños en una vivienda ubicada en la urbanización Ciudad del Pescador C LT S/N, distrito de Bellavista, provincia del Callao.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796878151794.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 15:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "020105",
-        "lugar": "Independencia, Huaraz, Ancash",
-        "hechos": "Se registraron lluvias intensas que causó daños materiales (vivienda, local publico) en el barrio Centenario y en el caserío Picup, distrito Independencia, provincia Huaraz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796865284897.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796906488400.pdf",
         "sinpad": null
       },
       {
@@ -90,6 +79,15 @@
         "lugar": "Yura, Arequipa, Arequipa",
         "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el distrito de Yura, provincia de Arequipa .",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796874003368.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-09 15:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "020105",
+        "lugar": "Independencia, Huaraz, Ancash",
+        "hechos": "Se registraron lluvias intensas que causó daños materiales (vivienda, local publico) en el barrio Centenario y en el caserío Picup, distrito Independencia, provincia Huaraz.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796865284897.pdf",
         "sinpad": null
       },
       {
@@ -419,11 +417,15 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T12:24:08Z",
-    "atrasado": false
+    "leido": "2026-12-10T15:25:49Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1896-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1896-2026-indeci-coen/",
+        "fecha": "2026-12-10T14:15"
+      },
       {
         "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONALN° 857-2026-INDECI/COEN",
         "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacionaln-857-2026-indeci-coen/",
@@ -488,15 +490,10 @@
         "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1892-2026 Del 09-12-2026",
         "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1892-2026-del-09-12-2026/",
         "fecha": "2026-12-10T06:52"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17190 – 9/12/2026 / COEN-INDECI / 23:48 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE TINCO – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17190-9-12-2026-coen-indeci-2348-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-tinco-ancash/",
-        "fecha": "2026-12-10T04:58"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T15:24:08Z"
+    "leido": "2026-12-10T15:25:49Z"
   },
   "escenario": {
     "vigente": true,
@@ -2900,7 +2897,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T15:24:10Z"
+    "leido": "2026-12-10T15:25:52Z"
   },
   "quebradas": {
     "fecha": "2026-12-09",
@@ -5056,7 +5053,7 @@
     },
     "sin_cruce": 6,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T15:24:19Z"
+    "leido": "2026-12-10T15:26:00Z"
   },
   "hidro": {
     "avisos": [
@@ -5122,7 +5119,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T15:24:20Z"
+    "leido": "2026-12-10T15:26:01Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19639,7 +19636,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T15:24:29Z"
+    "leido": "2026-12-10T15:26:02Z"
   },
   "agua": {
     "total": 64,
@@ -20505,7 +20502,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T15:24:31Z"
+    "leido": "2026-12-10T15:26:03Z"
   },
   "incendios": {
     "total": 42,
@@ -20890,7 +20887,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T15:24:31Z"
+    "leido": "2026-12-10T15:26:04Z"
   },
   "phisis": {
     "estaciones": [
@@ -23140,7 +23137,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T15:24:45Z"
+    "leido": "2026-12-10T15:26:05Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23652,7 +23649,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T15:24:46Z"
+    "leido": "2026-12-10T15:26:05Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23698,7 +23695,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T15:24:46Z"
+    "leido": "2026-12-10T15:26:06Z"
   },
   "enfen_docs": {
     "docs": [
