@@ -275,6 +275,15 @@ a mostrar algo que el ENFEN no dice.
 - **Wikipedia solo si OpenStreetMap enlaza el artículo.** Buscar por nombre traería homónimos ("Laguna Negra") y diría algo falso del lugar.
 - **Noticias con imagen.** Canales RSS de los medios, filtrados por tema. Las imágenes se muestran desde el servidor del medio, con enlace a la nota; sin imagen, un dibujo por tema.
 
+## 2026-12-10 · Dengue: sala diaria del CDC Perú
+
+- **Fuente.** `pipeline/fuentes/dengue.py` lee la Sala Situacional Diaria de Dengue del CDC Perú (MINSA), `app7.dge.gob.pe/maps2/sala_diaria_dengue.html`, que se actualiza de lunes a viernes. Los datos van dentro de la página (gráficos y tablas en JSON); los widgets se reconocen por sus columnas y títulos, no por su id, que cambia en cada versión.
+- **Por qué no datos abiertos.** El conjunto de vigilancia de dengue de datosabiertos.gob.pe responde 418 a programas automáticos. No se fuerza: la sala diaria es pública y más reciente.
+- **Frecuencia.** Se consulta cada 3 h, primero con un HEAD: si `Last-Modified` no cambió, no se descarga la página (unos 11 MB comprimida). La corre el robot local (desde el Perú) y también Actions; si la red falla se conserva lo último hasta 7 días.
+- **Lima.** El CDC publica por separado las cuatro DIRIS de Lima Metropolitana y Lima Región. ENSO Perú las suma para el departamento de Lima y lo marca con *; la población sale de casos ÷ incidencia de cada parte. La curva semanal de Lima es la de Lima Metropolitana.
+- **Controles.** Al menos 20 departamentos y la suma de departamentos dentro del 2 % del total nacional; si no, la lectura falla y queda la anterior. Distritos: cruce por departamento, provincia y distrito con alias para nombres distintos (Nazca/Nasca, Raymondi/Raimondi, Alomías/Alomía).
+- **Alcance.** Se muestran los datos como los publica el CDC (casos confirmados y probables, incidencia, fallecidos). La página no atribuye casos a El Niño; lo dice en pantalla.
+
 ## 2026-11-09 · Auditoría de trazabilidad: cada cifra con su documento
 
 Regla: toda cifra o afirmación visible lleva fuente, fecha del dato y enlace; lo que calcula la página se rotula «cálculo ENSO Perú» con su regla; lo propio no se presenta como oficial. Tres auditores independientes cotejaron contra las fuentes en vivo (ENFEN, IGP, DHN, SENAMHI, ANA, CENEPRED, CPC, JMA, PSL coinciden; las 144 celdas de probabilidad del ENFEN coinciden con sus figuras).

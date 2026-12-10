@@ -301,7 +301,7 @@ function pintarFuentes(){
     ["Lluvia y temperatura a 16 días", "Open-Meteo (ECMWF, GFS, ICON)", "Modelo", "Diario"], ["Caudales a 15 días", "GloFAS (Copernicus)", "Modelo", "Diario"],
     ["Tendencia estacional, 6 meses", "ECMWF SEAS5", "Modelo", "Mensual"], ["Altura de ola, 7 días", "Open-Meteo Marine", "Modelo", "Diario"],
     ["Clima histórico", "NASA POWER (MERRA-2)", "Reanálisis, ~50 km", "Mensual"],
-    ["Emergencias registradas", "INDECI, COEN", "Oficial", "Cada hora"], ["Escenario de riesgo por aviso de lluvia", "CENEPRED", "Oficial", "Por aviso"],
+    ["Emergencias registradas", "INDECI, COEN", "Oficial", "Cada hora"], ["Dengue: casos, incidencia y fallecidos", "CDC Perú (MINSA), sala diaria", "Oficial", "Lunes a viernes"], ["Escenario de riesgo por aviso de lluvia", "CENEPRED", "Oficial", "Por aviso"],
     ["Activación de quebradas, avisos hidrológicos, umbrales de ríos", "SENAMHI", "Oficial", "Cada hora"], ["Pronóstico estacional por sector", "SENAMHI", "Oficial", "Mensual"],
     ["Caudales con umbrales, embalses, puntos críticos", "ANA", "Oficial", "Diario"], ["Estado de emergencia, preparación de distritos", "PCM, Geoperú", "Oficial", "Por decreto"],
     ["Cortes de agua", "SUNASS", "Oficial", "Diario"], ["Incendios forestales", "SERFOR", "Oficial", "Diario"], ["Lagunas glaciares", "INAIGEM", "Oficial", "Cada hora"],

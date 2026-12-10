@@ -205,6 +205,9 @@ function boletinRegional(rid, ctx){
     "GloFAS (Copernicus) vía Open-Meteo", d.rios?.emitido, "https://www.globalfloods.eu/");
   if (rj.c && P.mar !== null && P.mar !== undefined) fr(`La anomalía del mar a menos de 110 km de su litoral es de ${sg(P.mar)} °C (media de 7 días).`, "Cálculo ENSO Perú con NOAA OISST v2.1", D.estado?.indices?.n12?.fecha, "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html");
   if (P.lluvia16) fr(`Los modelos pronostican ${Math.round(P.lluvia16)} mm de lluvia en 16 días; no es un aviso oficial.`, "Open-Meteo, modelos globales", d.lluvia?.emitido, "https://open-meteo.com/");
+  const dg = D.dengue?.departamentos?.[rid];
+  if (dg?.casos) fr(`Dengue en ${D.dengue.anio}: ${entero(dg.casos)} casos (${String(dg.incidencia).replace(".", ",")} por 100 mil habitantes) y ${entero(dg.fallecidos)} fallecidos${dg.suma_lima ? "; suma de las DIRIS de Lima Metropolitana y Lima Región" : ""}.`,
+    D.dengue.fuente, D.dengue.corte, D.dengue.url);
   if (P.focos) fr(`${P.focos} ${P.focos > 1 ? "focos" : "foco"} de calor detectados por satélite en 7 días.`, "NASA FIRMS, VIIRS", null, "https://firms.modaps.eosdis.nasa.gov/");
 
   // Gráficos

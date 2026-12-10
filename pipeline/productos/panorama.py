@@ -180,6 +180,15 @@ def ejecutar(estado: dict) -> dict:
         principal = next(iter(c.get("por_peligro", {})), "")
         frase(f"El INDECI registró {c['total']} emergencias en 7 días; la más frecuente: {principal.lower()}. No todas se deben a El Niño.",
               "INDECI, COEN, registro de emergencias", c.get("leido"), c.get("url"))
+    dg = leer_json(DATOS / "salud" / "dengue.json") or {}
+    if dg.get("nacional"):
+        nombres = {i: x["nombre"] for i, x in u.items()}
+        mayor = max(dg["departamentos"].items(), key=lambda kv: kv[1].get("incidencia") or 0)
+        casos = f"{dg['nacional']['casos']:,}".replace(",", " ")
+        frase(f"Dengue en {dg['anio']}: {casos} casos y {dg['nacional']['fallecidos']} fallecidos hasta la semana epidemiológica "
+              f"{dg['semana']}; la mayor incidencia está en {nombres.get(mayor[0], mayor[0])} "
+              f"({str(mayor[1]['incidencia']).replace('.', ',')} casos por 100 mil habitantes).",
+              dg["fuente"], dg["corte"], dg["url"])
     if top_focos:
         p = prov(top_focos[0])
         total = sum(fo[i]["focos"] for i in provincias if i in fo)

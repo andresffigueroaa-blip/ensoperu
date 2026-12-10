@@ -49,6 +49,12 @@ const conCita = x => typeof x === "string" ? esc(x)
 // Un escenario del CENEPRED cuenta solo mientras dure: si el robot se detiene, no se muestra uno vencido como vigente
 const escVigente = es => { const hoy = new Date().toLocaleDateString("en-CA", { timeZone: "America/Lima" });
   return !!es?.vigente && (es.escenarios || []).some(x => String(x.fin_vigencia || "").slice(0, 10) >= hoy); };
+// Inicio (domingo) de cada semana epidemiológica de un año: la semana 1 es la primera con 4 días o más del año
+function semanasEpi(anio, n){
+  const e1 = new Date(Date.UTC(anio, 0, 1)), d = e1.getUTCDay();
+  const ini = new Date(e1.getTime() + (d <= 3 ? -d : 7 - d) * 864e5);
+  return Array.from({ length: n }, (_, i) => new Date(ini.getTime() + i * 7 * 864e5).toISOString().slice(0, 10));
+}
 // De qué es cada estado de emergencia, no solo cuántos distritos
 const decretosTxt = em => Object.entries(em?.decretos || {}).map(([ds, d]) => `${ds}, ${String(d.peligro || "").toLowerCase()}, hasta el ${fecha(d.fin)}`).join("; ");
 // Valor oficial semanal del CPC para comparar con nuestra media de 7 días
@@ -192,11 +198,12 @@ function grafLineas(svg, fechas, series, op = {}){
   fechas.forEach((f, i) => {
     const mes = f.slice(5, 7), dia = f.slice(8, 10);
     let esMarca;
-    if (mensual) esMarca = corto ? +mes % 3 === 1 : mes === "01" && +f.slice(0, 4) % (n > 600 ? 5 : 1) === 0;
+    if (op.semanal) esMarca = i === 0 || fechas[i - 1].slice(5, 7) !== mes;   // semanas: una marca al empezar cada mes
+    else if (mensual) esMarca = corto ? +mes % 3 === 1 : mes === "01" && +f.slice(0, 4) % (n > 600 ? 5 : 1) === 0;
     else if (n <= 120) esMarca = ["01", "08", "15", "22"].includes(dia);      // pocos días: una marca por semana
     else esMarca = corto ? dia === "01" : mes === "01" && dia === "01" && +f.slice(0, 4) % (n > 3000 ? 5 : 1) === 0;
     if (!esMarca) return;
-    const et = !mensual && n <= 120 ? `${+dia} ${MESES_CORTOS[+mes - 1]}`
+    const et = op.semanal ? MESES_CORTOS[+mes - 1] : !mensual && n <= 120 ? `${+dia} ${MESES_CORTOS[+mes - 1]}`
       : corto ? MESES_CORTOS[+mes - 1] + (mes === "01" ? " " + f.slice(0, 4) : "") : f.slice(0, 4);
     ejes += `<line x1="${x(i)}" y1="${T}" x2="${x(i)}" y2="${H - B}" style="stroke:var(--rule-soft)"/>
              <text x="${x(i) > W - 60 ? x(i) - 3 : x(i) + 3}" y="${H - 10}" ${x(i) > W - 60 ? 'text-anchor="end"' : ""} style="fill:var(--fog-dim)" font-size="11" font-family="IBM Plex Sans">${et}</text>`;
@@ -585,7 +592,7 @@ const recurso = ruta => window.__DATOS__?.[ruta] ?? ruta;
 
 async function iniciar(){
   try{
-    const [estado, config, regiones, serie, plantillas, meta, campo, indices, panorama, avisos, noticias, atm, oficial, inter, rios, verif] = await Promise.all([
+    const [estado, config, regiones, serie, plantillas, meta, campo, indices, panorama, avisos, noticias, atm, oficial, inter, rios, verif, dengue] = await Promise.all([
       traer("datos/estado.json"),
       traer("datos/config.json"),
       traer("datos/regiones.json"),
@@ -602,8 +609,9 @@ async function iniciar(){
       traerOpcional("datos/pronosticos/internacional.json"),
       traerOpcional("datos/rios/monitoreo.json"),
       traerOpcional("datos/indices/verificacion.json"),
+      traerOpcional("datos/salud/dengue.json"),
     ]);
-    D = { estado, config, regiones, serie, plantillas, meta, campo, indices, panorama, avisos, noticias, atm, oficial, inter, rios, verif };
+    D = { estado, config, regiones, serie, plantillas, meta, campo, indices, panorama, avisos, noticias, atm, oficial, inter, rios, verif, dengue };
   }catch(err){
     document.body.innerHTML =
       `<div style="padding:60px 24px;max-width:600px;margin:0 auto;font-family:system-ui">

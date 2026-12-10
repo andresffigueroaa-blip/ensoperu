@@ -33,6 +33,7 @@ const CAPAS_MAPA = {
   queb:     { n: "Activación de quebradas", u: "", tipo: "queb", niveles: ["distrito"], fuente: "SENAMHI, aviso de activación de quebradas por distrito, vía INDECI" },
   dee:      { n: "Estado de emergencia", u: "", tipo: "dee", niveles: ["distrito"], fuente: "PCM, decretos de estado de emergencia vigentes, publicados por la ANA" },
   prep:     { n: "Preparación del distrito", u: "", tipo: "prep", niveles: ["distrito"], fuente: "Geoperú (PCM), distritos priorizados del DS 124-2026-PCM" },
+  dengue:   { n: "Dengue: casos por 100 mil habitantes en el año", u: "por 100 mil", lo: 0, hi: 1000, tipo: "naranja", niveles: ["region", "distrito"], fuente: "CDC Perú (MINSA), sala diaria de dengue: confirmados y probables acumulados en el año. Lima suma sus DIRIS y Lima Región (suma ENSO Perú). Un distrito sin dato no tiene casos notificados" },
   r_inu:    { n: "Riesgo oficial: inundación", u: "", tipo: "riesgo", clave: "inu", niveles: ["distrito"], fuente: "CENEPRED, escenario de riesgo ante El Niño (SIGRID)" },
   r_mm:     { n: "Riesgo oficial: movimientos en masa", u: "", tipo: "riesgo", clave: "mm", niveles: ["distrito"], fuente: "CENEPRED, escenario de riesgo ante El Niño (SIGRID)" },
 };
@@ -85,16 +86,17 @@ function colorCapa(c, v){
 let promesaDatos = null, promesaRiesgo = null;
 function asegurarDatos(){
   promesaDatos ??= (async () => {
-    const [unidades, incendios, lluvia, estudios, lugares0, focos, spi, estacional, rios, oleaje, antecedentes, hidro] = await Promise.all([
+    const [unidades, incendios, lluvia, estudios, lugares0, focos, spi, estacional, rios, oleaje, antecedentes, hidro, dengue] = await Promise.all([
       traer("datos/geo/unidades.json"), traerOpcional("datos/unidades/incendios.json"), traerOpcional("datos/unidades/lluvia_16d.json"),
       traerOpcional("datos/estudios.json"), traerOpcional("datos/geo/lugares.geojson"), traerOpcional("datos/campos/incendios.geojson"),
       traerOpcional("datos/unidades/spi.json"), traerOpcional("datos/unidades/estacional.json"), traerOpcional("datos/rios/pronostico.json"),
       traerOpcional("datos/unidades/oleaje.json"), traerOpcional("datos/antecedentes.json"), traerOpcional("datos/geo/hidro_lugares.json"),
+      traerOpcional("datos/unidades/dengue.json"),
     ]);
     // Glaciares y lagunas oficiales (INAIGEM, ANA) en lugar de los de OpenStreetMap; cada lugar con su número
     const lugares = lugares0 ? lugaresOficiales(lugares0, hidro) : null;
     (lugares?.features || []).forEach((f, i) => { f.properties.uid = i; });
-    Object.assign(M.datos, { incendios, lluvia, estudios, lugares, focos, spi, estacional, rios, oleaje, antecedentes, unidades: unidades.unidades });
+    Object.assign(M.datos, { incendios, lluvia, estudios, lugares, focos, spi, estacional, rios, oleaje, antecedentes, dengue, unidades: unidades.unidades });
     M.datos.porId = Object.fromEntries(unidades.unidades.map(u => [u.id, u]));
     M.conteoLugares = {};
     for (const f of lugares?.features || []) M.conteoLugares[f.properties.tipo] = (M.conteoLugares[f.properties.tipo] || 0) + 1;
@@ -123,6 +125,7 @@ function valorUnidad(id, capa = M.capa){
     case "estacional": return d.estacional?.valores?.[id]?.anom?.[M.mesEst] ?? null;
     case "spi": return d.spi?.valores?.[id]?.spi3 ?? null;
     case "incendios": return d.incendios?.valores?.[id]?.focos ?? 0;
+    case "dengue": return d.dengue ? d.dengue.valores?.[id]?.incidencia ?? 0 : null;
     case "r_inu": case "r_mm": return d.riesgo?.valores?.[id]?.[c.clave]?.riesgo ?? null;
     case "esc": return d.estadoDist?.valores?.[id]?.esc ?? null;
     case "queb": return d.estadoDist?.valores?.[id]?.queb ?? null;
@@ -141,6 +144,7 @@ function textoValor(v, c){
   if (typeof v === "string") return v;
   if (!c.u) return sg(v);
   if (c.u === "focos") return `${v} focos`;
+  if (c.u === "por 100 mil") return v ? `${String(v).replace(".", ",")} casos por 100 mil hab.` : "Sin casos notificados";
   if (c.u === "%") return `${v} % de lo normal`;
   if (c.tipo === "azul") return `${Math.round(v)} mm`;
   return `${c.tipo === "naranja" ? String(v).replace(".", ",") : sg(v, Math.abs(v) < 10 ? 1 : 0)} ${c.u}`;
@@ -442,7 +446,7 @@ function pintarLeyendaMapa(){
     else { lo.textContent = `${c.tipo.startsWith("div") ? sg(c.lo, c.lo % 1 ? 1 : 0) : c.lo}${un}`; hi.textContent = `${c.tipo.startsWith("div") ? sg(c.hi, c.hi % 1 ? 1 : 0) : c.hi}+${un}`; }
   }
   const F = D.meta?.fuentes || {};
-  const f = { tsm: F.oisst, lluvia: F.openmeteo, lluvia_n: F.openmeteo, ult30: F.openmeteo, tmax: F.openmeteo, incendios: F.firms, spi: F.clima, estacional: F.estacional, aviso: F.senamhi }[M.capa];
+  const f = { tsm: F.oisst, lluvia: F.openmeteo, lluvia_n: F.openmeteo, ult30: F.openmeteo, tmax: F.openmeteo, incendios: F.firms, spi: F.clima, estacional: F.estacional, aviso: F.senamhi, dengue: F.dengue }[M.capa];
   const cuando = M.capa === "lluvia" && M.datos.lluvia ? `Del ${fecha(M.datos.lluvia.desde)} al ${fecha(M.datos.lluvia.hasta)}.`
     : M.capa === "estacional" ? `Mes: ${nombreMes(M.datos.estacional?.meses?.[M.mesEst])}.`
     : f?.ultimo_dato ? "Dato al " + fecha(f.ultimo_dato) + "." : "";
@@ -602,6 +606,7 @@ async function pintarFicha(u, lugar){
       <dl class="f-grid">
         ${rj?.c ? `<div><dt>Mar frente a la costa</dt><dd>${tsm === null ? "sin dato" : sg(tsm) + " °C"}</dd>${chipAtencion(naMar)}</div>` : ""}
         <div><dt>Focos de calor, 7 días</dt><dd>${inc}</dd>${chipAtencion(naInc)}</div>
+        ${M.datos.dengue && u.nivel !== "provincia" ? (x => `<div><dt>Dengue en ${D.dengue?.anio || "el año"}</dt><dd>${x ? entero(x.casos) + " casos" : "Sin casos notificados"}</dd><small>${x ? `${String(x.incidencia).replace(".", ",")} por 100 mil hab.; ${entero(x.fallecidos)} fallecidos. ` : ""}CDC Perú, corte del ${fecha(M.datos.dengue.corte)}</small></div>`)(M.datos.dengue.valores?.[u.id]) : ""}
         <div><dt>Días con más de 20 mm en algún punto, próximos 16 (modelo)</dt><dd>${ll ? ll.dias_fuertes : "sin dato"}</dd>${chipAtencion(naLl)}</div>
         ${ll?.ult30 !== undefined ? `<div><dt>Lluvia, últimos 30 días</dt><dd>${Math.round(ll.ult30)} mm</dd><small>Estimación de modelos</small></div>` : ""}
         ${ll?.tmax7 !== undefined ? `<div><dt>Temperatura máxima, 7 días</dt><dd>${String(ll.tmax7).replace(".", ",")} °C</dd><small>Mínima ${String(ll.tmin7).replace(".", ",")} °C</small></div>` : ""}
