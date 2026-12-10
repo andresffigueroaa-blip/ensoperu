@@ -1,17 +1,14 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T06:25:19Z",
-  "fallas": [
-    "coen",
-    "indeci_rss"
-  ],
+  "actualizado": "2026-12-10T07:24:06Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA DE EL NIÑO COSTERO CONTINUARÍA HASTA FEBRERO DE 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-10T06:23:59Z"
+    "leido": "2026-12-10T07:24:06Z"
   },
   "coen": {
     "dias": 7,
@@ -421,11 +418,20 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T06:24:00Z",
-    "atrasado": false
+    "leido": "2026-12-10T07:24:06Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1893-2026 Del 10-12-2026",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1893-2026-del-10-12-2026/",
+        "fecha": "2026-12-10T06:54"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1892-2026 Del 09-12-2026",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1892-2026-del-09-12-2026/",
+        "fecha": "2026-12-10T06:52"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.° 17190 – 9/12/2026 / COEN-INDECI / 23:48 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE TINCO – ÁNCASH",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17190-9-12-2026-coen-indeci-2348-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-tinco-ancash/",
@@ -485,21 +491,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.º 17186 – 9/12/2026 / COEN – INDECI / 22:20 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE INDEPENDENCIA – ÁNCASH",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17186-9-12-2026-coen-indeci-2220-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-independencia-ancash/",
         "fecha": "2026-12-10T03:47"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17184 – 9/12/2026 / COEN-INDECI / 21:35 HORAS (Reporte N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE CIRCA – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17184-9-12-2026-coen-indeci-2135-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-circa-apurimac/",
-        "fecha": "2026-12-10T03:44"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17183 – 9/12/2026 / COEN – INDECI / 21:30 HORAS (Reporte N.º 2) VIENTOS FUERTES EN EL DISTRITO DE KUNTURKANKI – CUSCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-15710-9-11-2026-coen-indeci-1745-horas-reporte-n-o-1-vientos-fuertes-en-el-distrito-de-kunturkanki-cusco/",
-        "fecha": "2026-12-10T03:42"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T06:24:00Z",
-    "atrasado": false
+    "leido": "2026-12-10T07:24:06Z"
   },
   "escenario": {
     "vigente": true,
@@ -2903,7 +2898,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T06:28:23Z"
+    "leido": "2026-12-10T07:24:07Z"
   },
   "quebradas": {
     "fecha": "2026-12-09",
@@ -5059,7 +5054,7 @@
     },
     "sin_cruce": 6,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T06:28:36Z"
+    "leido": "2026-12-10T07:24:17Z"
   },
   "hidro": {
     "avisos": [
@@ -5125,7 +5120,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T06:28:37Z"
+    "leido": "2026-12-10T07:24:18Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -6973,12 +6968,12 @@
         "rio": "Madre De Dios",
         "estacion": "Amaru Mayu",
         "lugar": "Las Piedras, Madre De Dios",
-        "valor": 7790.88,
+        "valor": 7745.04,
         "unidad": "m³/s",
         "alerta": 17000.0,
         "emergencia": 21000.0,
         "tendencia": "Descendente",
-        "hora": "22:15",
+        "hora": "23:15",
         "estado": "normal",
         "estiaje": false,
         "lat": -12.60033,
@@ -7245,7 +7240,7 @@
     "en_alerta": 2,
     "en_emergencia": 2,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-10T06:24:18Z"
+    "leido": "2026-12-10T07:24:22Z"
   },
   "ana_embalses": {
     "embalses": [
@@ -7493,7 +7488,7 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-10T06:24:18Z"
+    "leido": "2026-12-10T07:24:23Z"
   },
   "ana_pc": {
     "total": 536,
@@ -7504,7 +7499,7 @@
     },
     "avance_medio": 68.1,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-10T06:24:19Z"
+    "leido": "2026-12-10T07:24:23Z"
   },
   "emergencia": {
     "decretos": {
@@ -12470,7 +12465,7 @@
       "ONRH/DEE_DS_140_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-10T06:24:19Z"
+    "leido": "2026-12-10T07:24:23Z"
   },
   "preparacion": {
     "conteo": {
@@ -19626,7 +19621,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T06:28:38Z"
+    "leido": "2026-12-10T07:24:25Z"
   },
   "agua": {
     "total": 62,
@@ -20484,7 +20479,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T06:28:40Z"
+    "leido": "2026-12-10T07:24:25Z"
   },
   "incendios": {
     "total": 41,
@@ -20860,14 +20855,14 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T06:28:41Z"
+    "leido": "2026-12-10T07:24:26Z"
   },
   "phisis": {
     "estaciones": [
       {
         "estacion": "Sauzal",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Felipe, Cajamarca",
@@ -20877,7 +20872,7 @@
       {
         "estacion": "Puente Eguiguren",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "amarillo",
         "variable": "caudal",
         "lugar": "Piura, Piura",
@@ -20887,7 +20882,7 @@
       {
         "estacion": "El Tigre",
         "cuenca": "Cuenca Tumbes",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jacinto, Tumbes",
@@ -20897,7 +20892,7 @@
       {
         "estacion": "Cabo Inga",
         "cuenca": "Cuenca Tumbes",
-        "fecha": "2026-12-09T19:00:00Z",
+        "fecha": null,
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jacinto, Tumbes",
@@ -20907,7 +20902,7 @@
       {
         "estacion": "Puente Ñacara",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chulucanas, Piura",
@@ -20917,7 +20912,7 @@
       {
         "estacion": "Tambogrande",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "naranja",
         "variable": "caudal",
         "lugar": "Tambo Grande, Piura",
@@ -20927,7 +20922,7 @@
       {
         "estacion": "Salitral",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Salitral, Piura",
@@ -20937,7 +20932,7 @@
       {
         "estacion": "Hacienda Barrios",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Juan De Bigote, Piura",
@@ -20947,7 +20942,7 @@
       {
         "estacion": "San Pedro",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Morropon, Piura",
@@ -20957,7 +20952,7 @@
       {
         "estacion": "La Ardilla",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "amarillo",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
@@ -20967,7 +20962,7 @@
       {
         "estacion": "Pte. Simón Rodríguez",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "rojo",
         "variable": "caudal",
         "lugar": "Amotape, Piura",
@@ -20977,7 +20972,7 @@
       {
         "estacion": "Pte. Int. Macara",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -20987,8 +20982,8 @@
       {
         "estacion": "Alamor",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T05:00:00Z",
-        "nivel": "naranja",
+        "fecha": "2026-12-10T06:00:00Z",
+        "nivel": "amarillo",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
         "lat": -4.47749,
@@ -20997,7 +20992,7 @@
       {
         "estacion": "Lagartera",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Las Lomas, Piura",
@@ -21007,7 +21002,7 @@
       {
         "estacion": "El Ciruelo",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -21027,7 +21022,7 @@
       {
         "estacion": "Puente Lutis",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Miracosta, Cajamarca",
@@ -21087,7 +21082,7 @@
       {
         "estacion": "Cirato",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -21097,7 +21092,7 @@
       {
         "estacion": "Huallape",
         "cuenca": "Cuenca Chinchipe",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Santa Rosa, Cajamarca",
@@ -21107,7 +21102,7 @@
       {
         "estacion": "Corral Quemado",
         "cuenca": "Intercuenca Alto Marañón III",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cumba, Amazonas",
@@ -21117,7 +21112,7 @@
       {
         "estacion": "Cañad",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -21127,7 +21122,7 @@
       {
         "estacion": "Túnel Chotano",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cochabamba, Cajamarca",
@@ -21137,7 +21132,7 @@
       {
         "estacion": "Salinar",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ascope, La Libertad",
@@ -21187,7 +21182,7 @@
       {
         "estacion": "Balsas",
         "cuenca": "Intercuenca Alto Marañón IV",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Utco, Cajamarca",
@@ -21207,7 +21202,7 @@
       {
         "estacion": "Pte. Chilete",
         "cuenca": "Cuenca Jequetepeque",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "amarillo",
         "variable": "nivel",
         "lugar": "Chilete, Cajamarca",
@@ -21217,7 +21212,7 @@
       {
         "estacion": "Puente Palmira",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cascas, La Libertad",
@@ -21227,7 +21222,7 @@
       {
         "estacion": "El Tambo",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Marmot, La Libertad",
@@ -21237,7 +21232,7 @@
       {
         "estacion": "Picoy",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pachangara, Lima",
@@ -21257,7 +21252,7 @@
       {
         "estacion": "Condorcerro",
         "cuenca": "Cuenca Santa",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chao, La Libertad",
@@ -21267,7 +21262,7 @@
       {
         "estacion": "San Mateo",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Mateo, Lima",
@@ -21277,7 +21272,7 @@
       {
         "estacion": "Puente Huachipa",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Lurigancho, Lima",
@@ -21287,7 +21282,7 @@
       {
         "estacion": "Antapucro",
         "cuenca": "Cuenca Lurín",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Antioquia, Lima",
@@ -21297,7 +21292,7 @@
       {
         "estacion": "La Capilla",
         "cuenca": "Cuenca Mala",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calango, Lima",
@@ -21327,7 +21322,7 @@
       {
         "estacion": "Socsi",
         "cuenca": "Cuenca Cañete",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Lunahuana, Lima",
@@ -21337,7 +21332,7 @@
       {
         "estacion": "Sayán",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Sayan, Lima",
@@ -21347,7 +21342,7 @@
       {
         "estacion": "Chosica",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lurigancho, Lima",
@@ -21357,7 +21352,7 @@
       {
         "estacion": "Pariacancha",
         "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huaros, Lima",
@@ -21367,7 +21362,7 @@
       {
         "estacion": "Santo Domingo",
         "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huaral, Lima",
@@ -21377,7 +21372,7 @@
       {
         "estacion": "Puente Callantama",
         "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lampian, Lima",
@@ -21387,7 +21382,7 @@
       {
         "estacion": "Obrajillo",
         "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Buenaventura, Lima",
@@ -21407,7 +21402,7 @@
       {
         "estacion": "Letrayoc",
         "cuenca": "Cuenca Pisco",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancano, Ica",
@@ -21457,7 +21452,7 @@
       {
         "estacion": "Challaca",
         "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Santiago De Chocorvos, Huancavelica",
@@ -21467,7 +21462,7 @@
       {
         "estacion": "Cuyau",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cotahuasi, Arequipa",
@@ -21517,7 +21512,7 @@
       {
         "estacion": "Charcani",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cayma, Arequipa",
@@ -21527,7 +21522,7 @@
       {
         "estacion": "Puente Del Diablo",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Uchumayo, Arequipa",
@@ -21537,7 +21532,7 @@
       {
         "estacion": "Sibayo",
         "cuenca": "Cuenca Camaná",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Callalli, Arequipa",
@@ -21547,7 +21542,7 @@
       {
         "estacion": "Sumbay",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Antonio De Chuca, Arequipa",
@@ -21557,7 +21552,7 @@
       {
         "estacion": "Tingo Grande",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jacobo Hunter, Arequipa",
@@ -21567,7 +21562,7 @@
       {
         "estacion": "Boyadero",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Vitor, Arequipa",
@@ -21577,7 +21572,7 @@
       {
         "estacion": "Ancoaque",
         "cuenca": "Cuenca Mauri",
-        "fecha": null,
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -21627,7 +21622,7 @@
       {
         "estacion": "Ticapampa",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Ilabaya, Tacna",
@@ -21647,7 +21642,7 @@
       {
         "estacion": "La Tranca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Inclan, Tacna",
@@ -21657,7 +21652,7 @@
       {
         "estacion": "Cerro Blanco",
         "cuenca": "Intercuenca 13155",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calana, Tacna",
@@ -21667,7 +21662,7 @@
       {
         "estacion": "Caplina",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Palca, Tacna",
@@ -21677,7 +21672,7 @@
       {
         "estacion": "Puente Talapalca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Heroes Albarracin, Tacna",
@@ -21687,7 +21682,7 @@
       {
         "estacion": "Coranchay",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cairani, Tacna",
@@ -21697,7 +21692,7 @@
       {
         "estacion": "Túnel Kovire",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -21717,7 +21712,7 @@
       {
         "estacion": "Challata",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Pachia, Tacna",
@@ -21857,7 +21852,7 @@
       {
         "estacion": "Shanao",
         "cuenca": "Cuenca Mayo",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Shanao, San Martin",
@@ -21867,7 +21862,7 @@
       {
         "estacion": "Huayabamba",
         "cuenca": "Cuenca Huayabamba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Juanjui, San Martin",
@@ -22007,7 +22002,7 @@
       {
         "estacion": "Tingo María",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -22027,7 +22022,7 @@
       {
         "estacion": "Pte. Bella",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -22037,7 +22032,7 @@
       {
         "estacion": "Puente Tocache",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Tocache, San Martin",
@@ -22077,7 +22072,7 @@
       {
         "estacion": "Salcca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Pablo, Cusco",
@@ -22097,7 +22092,7 @@
       {
         "estacion": "Puente Pampas",
         "cuenca": "Cuenca Pampas",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ocros, Ayacucho",
@@ -22107,7 +22102,7 @@
       {
         "estacion": "Intihuatana Km105",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Machupicchu, Cusco",
@@ -22117,7 +22112,7 @@
       {
         "estacion": "Pisac",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pisac, Cusco",
@@ -22127,7 +22122,7 @@
       {
         "estacion": "Chilca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ollantaytambo, Cusco",
@@ -22137,7 +22132,7 @@
       {
         "estacion": "Santa Rosa Chapimarca",
         "cuenca": "Intercuenca Alto Apurímac",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Colcabamba, Apurimac",
@@ -22157,7 +22152,7 @@
       {
         "estacion": "Huancasaya",
         "cuenca": "Cuenca Suches",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cojata, Puno",
@@ -22267,7 +22262,7 @@
       {
         "estacion": "Puente Desaguadero",
         "cuenca": "Lago Titicaca",
-        "fecha": "2026-12-10T06:00:00Z",
+        "fecha": "2026-12-10T07:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Desaguadero, Puno",
@@ -22277,7 +22272,7 @@
       {
         "estacion": "Puente Ramis",
         "cuenca": "Intercuenca Ramis",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancane, Puno",
@@ -22287,7 +22282,7 @@
       {
         "estacion": "Muelle Enafer",
         "cuenca": "Intercuenca 0173",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Puno, Puno",
@@ -22297,7 +22292,7 @@
       {
         "estacion": "Pte. Carretera Ilave",
         "cuenca": "Cuenca Ilave",
-        "fecha": "2026-12-10T05:00:00Z",
+        "fecha": "2026-12-10T06:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ilave, Puno",
@@ -22307,7 +22302,7 @@
     ],
     "sobre_umbral": 11,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-10T06:24:22Z"
+    "leido": "2026-12-10T07:24:26Z"
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -22905,7 +22900,7 @@
         ]
       ]
     },
-    "leido": "2026-12-10T06:24:22Z"
+    "leido": "2026-12-10T07:24:26Z"
   },
   "igp": {
     "e": [
@@ -23110,7 +23105,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T06:28:43Z"
+    "leido": "2026-12-10T07:24:26Z"
   },
   "dhn": {
     "generado": "2026-12-09T14:01:08Z",
@@ -23622,7 +23617,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T06:28:44Z"
+    "leido": "2026-12-10T07:24:26Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23668,7 +23663,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T06:28:44Z"
+    "leido": "2026-12-10T07:24:27Z"
   },
   "enfen_docs": {
     "docs": [
@@ -23734,6 +23729,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-10T06:24:24Z"
+    "leido": "2026-12-10T07:24:28Z"
   }
 }
