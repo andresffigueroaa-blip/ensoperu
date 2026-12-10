@@ -1,7 +1,10 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T22:24:05Z",
-  "fallas": [],
+  "actualizado": "2026-12-10T22:25:51Z",
+  "fallas": [
+    "coen",
+    "indeci_rss"
+  ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -416,7 +419,8 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T22:24:07Z"
+    "leido": "2026-12-10T22:24:07Z",
+    "atrasado": false
   },
   "indeci_rss": {
     "reportes": [
@@ -492,7 +496,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T22:24:07Z"
+    "leido": "2026-12-10T22:24:07Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -2896,7 +2901,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T22:24:08Z"
+    "leido": "2026-12-10T22:28:55Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4568,7 +4573,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T22:24:14Z"
+    "leido": "2026-12-10T22:29:00Z"
   },
   "hidro": {
     "avisos": [
@@ -4670,7 +4675,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T22:24:14Z"
+    "leido": "2026-12-10T22:29:01Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19315,7 +19320,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T22:24:23Z"
+    "leido": "2026-12-10T22:29:02Z"
   },
   "agua": {
     "total": 68,
@@ -20197,7 +20202,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T22:24:24Z"
+    "leido": "2026-12-10T22:29:05Z"
   },
   "incendios": {
     "total": 54,
@@ -20690,7 +20695,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T22:24:25Z"
+    "leido": "2026-12-10T22:29:06Z"
   },
   "phisis": {
     "estaciones": [
@@ -22950,7 +22955,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T22:24:26Z"
+    "leido": "2026-12-10T22:29:08Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23462,7 +23467,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T22:24:26Z"
+    "leido": "2026-12-10T22:29:09Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23508,7 +23513,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T22:24:27Z"
+    "leido": "2026-12-10T22:29:09Z"
   },
   "enfen_docs": {
     "docs": [
