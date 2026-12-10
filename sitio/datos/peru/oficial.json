@@ -1,8 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T14:26:20Z",
+  "actualizado": "2026-12-10T14:31:11Z",
   "fallas": [
-    "coen"
+    "coen",
+    "indeci_rss"
   ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -496,7 +497,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T14:26:21Z"
+    "leido": "2026-12-10T14:26:21Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -2900,7 +2902,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T14:26:22Z"
+    "leido": "2026-12-10T14:32:44Z"
   },
   "quebradas": {
     "fecha": "2026-12-09",
@@ -5056,7 +5058,7 @@
     },
     "sin_cruce": 6,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T14:26:29Z"
+    "leido": "2026-12-10T14:32:51Z"
   },
   "hidro": {
     "avisos": [
@@ -5122,7 +5124,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T14:26:29Z"
+    "leido": "2026-12-10T14:32:52Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19607,11 +19609,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T14:26:39Z"
+    "leido": "2026-12-10T14:32:53Z"
   },
   "agua": {
     "total": 63,
-    "conexiones": 3422521078,
+    "conexiones": 3422515678,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19802,16 +19804,6 @@
         "inicio": "2026-12-10",
         "restablece": "2026-12-11",
         "distrito": "170101"
-      },
-      {
-        "eps": "EPS TACNA S.A.",
-        "lugar": "Pachia, Tacna",
-        "conexiones": 6000,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "230106"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -20174,6 +20166,16 @@
         "distrito": "150131"
       },
       {
+        "eps": "EPS TACNA S.A.",
+        "lugar": "Pachia, Tacna",
+        "conexiones": 600,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "230106"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Cieneguilla, Lima",
         "conexiones": 324,
@@ -20290,10 +20292,6 @@
       "170101": {
         "cortes": 1,
         "conexiones": 6450
-      },
-      "230106": {
-        "cortes": 1,
-        "conexiones": 6000
       },
       "040104": {
         "cortes": 1,
@@ -20439,6 +20437,10 @@
         "cortes": 1,
         "conexiones": 726
       },
+      "230106": {
+        "cortes": 1,
+        "conexiones": 600
+      },
       "150109": {
         "cortes": 1,
         "conexiones": 324
@@ -20469,10 +20471,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T14:26:40Z"
+    "leido": "2026-12-10T14:32:56Z"
   },
   "incendios": {
-    "total": 41,
+    "total": 42,
     "lista": [
       {
         "fecha": "2026-12-09",
@@ -20491,6 +20493,15 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.86016,
         "lon": -72.88434
+      },
+      {
+        "fecha": "2026-12-09",
+        "hora": "12:58",
+        "lugar": "Pullo, Ayacucho",
+        "distrito": "050705",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.18754,
+        "lon": -73.79199
       },
       {
         "fecha": "2026-12-09",
@@ -20845,7 +20856,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T14:26:40Z"
+    "leido": "2026-12-10T14:32:57Z"
   },
   "phisis": {
     "estaciones": [
@@ -23095,27 +23106,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T14:26:49Z"
+    "leido": "2026-12-10T14:32:58Z"
   },
   "dhn": {
-    "generado": "2026-12-09T14:01:08Z",
+    "generado": "2026-12-10T14:25:12Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.6531,
-      "tsm_fecha": "2026-12-08",
-      "atsm_actual": 6.3071,
-      "atsm_fecha": "2026-12-08",
+      "tsm_actual": 28.6702,
+      "tsm_fecha": "2026-12-09",
+      "atsm_actual": 6.2664,
+      "atsm_fecha": "2026-12-09",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.2468,
-        "dias": 8
+        "valor": 6.249,
+        "dias": 9
       },
       "atsm": [
-        {
-          "fecha": "2026-10-10",
-          "valor": 5.7353
-        },
         {
           "fecha": "2026-10-11",
           "valor": 5.6932
@@ -23351,24 +23358,24 @@
         {
           "fecha": "2026-12-08",
           "valor": 6.3071
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 6.2664
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.1316,
-      "tsm_fecha": "2026-12-08",
-      "atsm_actual": 3.5205,
-      "atsm_fecha": "2026-12-08",
+      "tsm_actual": 30.0641,
+      "tsm_fecha": "2026-12-09",
+      "atsm_actual": 3.4575,
+      "atsm_fecha": "2026-12-09",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.4759,
-        "dias": 8
+        "valor": 3.4738,
+        "dias": 9
       },
       "atsm": [
-        {
-          "fecha": "2026-10-10",
-          "valor": 3.1871
-        },
         {
           "fecha": "2026-10-11",
           "valor": 3.1403
@@ -23604,10 +23611,14 @@
         {
           "fecha": "2026-12-08",
           "valor": 3.5205
+        },
+        {
+          "fecha": "2026-12-09",
+          "valor": 3.4575
         }
       ]
     },
-    "leido": "2026-12-10T14:26:49Z"
+    "leido": "2026-12-10T14:32:59Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23653,7 +23664,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T14:26:49Z"
+    "leido": "2026-12-10T14:32:59Z"
   },
   "enfen_docs": {
     "docs": [
