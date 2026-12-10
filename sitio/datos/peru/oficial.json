@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T02:26:44Z",
+  "actualizado": "2026-12-10T04:12:29Z",
   "fallas": [
+    "coen",
+    "indeci_rss",
     "quebradas",
     "hidro"
   ],
@@ -422,7 +424,8 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T02:26:46Z"
+    "leido": "2026-12-10T02:26:46Z",
+    "atrasado": false
   },
   "indeci_rss": {
     "reportes": [
@@ -498,7 +501,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T02:26:47Z"
+    "leido": "2026-12-10T02:26:47Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -2902,7 +2906,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T02:26:52Z"
+    "leido": "2026-12-10T04:15:33Z"
   },
   "quebradas": {
     "fecha": "2026-12-08",
@@ -20191,7 +20195,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T02:26:58Z"
+    "leido": "2026-12-10T04:15:37Z"
   },
   "agua": {
     "total": 62,
@@ -21049,7 +21053,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T02:27:01Z"
+    "leido": "2026-12-10T04:16:31Z"
   },
   "incendios": {
     "total": 40,
@@ -21416,7 +21420,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T02:27:02Z"
+    "leido": "2026-12-10T04:16:32Z"
   },
   "phisis": {
     "estaciones": [
@@ -23666,7 +23670,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T02:27:04Z"
+    "leido": "2026-12-10T04:16:34Z"
   },
   "dhn": {
     "generado": "2026-12-09T14:01:08Z",
@@ -24178,7 +24182,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T02:27:07Z"
+    "leido": "2026-12-10T04:16:36Z"
   },
   "inaigem": {
     "estaciones": [
@@ -24224,7 +24228,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T02:27:07Z"
+    "leido": "2026-12-10T04:16:36Z"
   },
   "enfen_docs": {
     "docs": [
