@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-10T06:25:03Z",
+  "generado": "2026-12-10T06:28:49Z",
   "fecha": "2026-12-10",
   "lectura": [
     {
@@ -24,13 +24,13 @@
     {
       "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 16, entre ellos La Leche, Piura, Zaña, Chancay-Lambayeque; es orientativo. En la última lectura, 4 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-10T06:25:03Z",
+      "fecha": "2026-12-10T06:28:49Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 195 distritos en riesgo muy alto por lluvia, con vigencias hasta el 10 de diciembre y el 11 de diciembre; en ellos viven 1 323 518 personas (suma ENSO Perú de los 2 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-10T06:24:01Z",
+      "fecha": "2026-12-10T06:28:23Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -40,7 +40,7 @@
       "url": "https://coen.indeci.gob.pe/mer/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 230 en 7 días; el mayor número en Utcubamba (Amazonas), 15.",
+      "t": "Focos de calor detectados por satélite: 217 en 7 días; el mayor número en Utcubamba (Amazonas), 15.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
       "fecha": "2026-12-09",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
@@ -80,8 +80,8 @@
       "aviso_lluvia_desde": null,
       "mar": 6.66,
       "n_mar": "muy alto",
-      "focos": 10,
-      "n_focos": "alto",
+      "focos": 8,
+      "n_focos": "medio",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
       "lluvia16": 111.9,
@@ -313,7 +313,7 @@
       "aviso_lluvia_desde": null,
       "mar": 7.2,
       "n_mar": "muy alto",
-      "focos": 23,
+      "focos": 21,
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -339,8 +339,8 @@
       "aviso_lluvia_desde": null,
       "mar": 7.64,
       "n_mar": "muy alto",
-      "focos": 10,
-      "n_focos": "alto",
+      "focos": 8,
+      "n_focos": "medio",
       "dias_fuertes": 4,
       "n_lluvia": "alto",
       "lluvia16": 204.0,
@@ -390,7 +390,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 7,
+      "focos": 6,
       "n_focos": "medio",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -521,7 +521,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 15,
+      "focos": 13,
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
@@ -586,7 +586,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 14,
+      "focos": 10,
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -1806,13 +1806,6 @@
       "frp": 99.2
     },
     {
-      "id": "2501",
-      "nombre": "Coronel Portillo",
-      "region": "Ucayali",
-      "focos": 11,
-      "frp": 95.8
-    },
-    {
       "id": "1302",
       "nombre": "Ascope",
       "region": "La Libertad",
@@ -1830,15 +1823,15 @@
       "id": "1304",
       "nombre": "Chepen",
       "region": "La Libertad",
-      "focos": 9,
-      "frp": 55.9
+      "focos": 7,
+      "frp": 51.1
     },
     {
-      "id": "2202",
-      "nombre": "Bellavista",
-      "region": "San Martin",
+      "id": "2501",
+      "nombre": "Coronel Portillo",
+      "region": "Ucayali",
       "focos": 7,
-      "frp": 39.5
+      "frp": 50.6
     },
     {
       "id": "1204",
@@ -1848,18 +1841,25 @@
       "frp": 96.5
     },
     {
-      "id": "0218",
-      "nombre": "Santa",
-      "region": "Ancash",
-      "focos": 7,
-      "frp": 20.3
-    },
-    {
       "id": "1206",
       "nombre": "Satipo",
       "region": "Junin",
       "focos": 7,
       "frp": 39.0
+    },
+    {
+      "id": "0401",
+      "nombre": "Arequipa",
+      "region": "Arequipa",
+      "focos": 6,
+      "frp": 23.7
+    },
+    {
+      "id": "0218",
+      "nombre": "Santa",
+      "region": "Ancash",
+      "focos": 6,
+      "frp": 15.8
     }
   ],
   "rios_altos": [
@@ -2172,7 +2172,7 @@
     "avisos": 0,
     "rojos": 0,
     "rios_altos": 16,
-    "focos": 230,
+    "focos": 217,
     "distritos_riesgo_alto": 766
   }
 }
