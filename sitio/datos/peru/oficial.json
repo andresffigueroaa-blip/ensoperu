@@ -1,10 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T19:25:36Z",
-  "fallas": [
-    "coen",
-    "indeci_rss"
-  ],
+  "actualizado": "2026-12-10T19:45:31Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -15,9 +12,9 @@
   },
   "coen": {
     "dias": 7,
-    "total": 102,
+    "total": 103,
     "por_peligro": {
-      "Lluvias intensas": 22,
+      "Lluvias intensas": 23,
       "Incendios urbanos": 17,
       "Huaico (flujo de detritos)": 12,
       "Inundaciones por desborde ríos (fluvial) ": 11,
@@ -39,8 +36,8 @@
       "03": 8,
       "02": 16,
       "04": 1,
+      "19": 5,
       "11": 3,
-      "19": 4,
       "10": 5,
       "20": 4,
       "15": 10,
@@ -51,8 +48,8 @@
       "13": 3,
       "22": 6,
       "17": 2,
-      "25": 5,
       "16": 2,
+      "25": 5,
       "23": 1,
       "05": 1
     },
@@ -112,12 +109,12 @@
         "sinpad": null
       },
       {
-        "fecha": "2026-12-08 16:00",
-        "peligro": "Incendios urbanos",
-        "distrito": "110106",
-        "lugar": "Parcona, Ica, Ica",
-        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sector Av. Industrial – 28 de Julio E -15, distrito de Parcona, provincia de Ica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796916753551.pdf",
+        "fecha": "2026-12-09 08:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "190305",
+        "lugar": "Pozuzo, Oxapampa, Pasco",
+        "hechos": "A consecuencias de las lluvias intensas, se produjo una erosión y deslizamiento que ocasionó daños materiales (infraestructura de transporte), en el Caserío de Santa Cruz, Distrito de Pozuzo, Provincia de Oxapampa.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796931013517.pdf",
         "sinpad": null
       },
       {
@@ -127,6 +124,15 @@
         "lugar": "Huancabamba, Oxapampa, Pasco",
         "hechos": "A consecuencia de las lluvias intensas, se produjo un deslizamiento que causó daños materiales (infraestructura de transporte) en el sector Anana, Distrito Huancabamba, Provincia Oxapampa.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796859098140.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-08 16:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "110106",
+        "lugar": "Parcona, Ica, Ica",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sector Av. Industrial – 28 de Julio E -15, distrito de Parcona, provincia de Ica.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796916753551.pdf",
         "sinpad": null
       },
       {
@@ -407,24 +413,39 @@
         "hechos": "Se registraron lluvias intensas que ocasionaron el incremento del caudal y posterior desborde del canal Taymi Nuevo, ocasionando daños materiales (vivienda, infraestructura de educación e infraestructura de transporte) en el sector Los Aguilares - La Zaranda, distrito de Pítipo, provincia de Ferreñafe",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796732221539.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-06 20:30",
-        "peligro": "Fuga de materiales y residuos peligrosos",
-        "distrito": "021103",
-        "lugar": "Culebras, Huarmey, Ancash",
-        "hechos": "Se registró una fuga de material peligroso (ácido nítrico) desde el sistema de almacenamiento de un camión cisterna, generando riesgo de exposición a sustancias químicas peligrosas para las personas y posible contaminación del entorno en el km 314 de la carretera Panamericana Norte, cerca del peaje Huarmey, distrito de Culebras, provincia de Huarmey.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796641101595.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T19:23:59Z",
-    "atrasado": false
+    "leido": "2026-12-10T19:45:32Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17207 – 10/12/2026 / COEN – INDECI / 14:30 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE POZUZO – PASCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17207-10-12-2026-coen-indeci-1430-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-pozuzo-pasco/",
+        "fecha": "2026-12-10T19:42"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1898-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1898-2026-indeci-coen/",
+        "fecha": "2026-12-10T19:42"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17206 – 10/12/2026 / COEN-INDECI / 14:10 HORAS (Reporte N.° 2) LLUVIAS INTENSAS EN EL DISTRITO DE SAYAPULLO – LA LIBERTAD",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17009-6-12-2026-coen-indeci-1110-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-sayapullo-la-libertad/",
+        "fecha": "2026-12-10T19:36"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17205 – 10/12/2026 / COEN-INDECI / 14:10 HORAS (Reporte N.° 1) VIENTOS FUERTES EN EL DISTRITO DE SANTA ROSA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17205-10-12-2026-coen-indeci-1410-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-santa-rosa-apurimac/",
+        "fecha": "2026-12-10T19:33"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17204 – 10/12/2026 / COEN – INDECI / 13:00 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE SAÑA – LAMBAYEQUE",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1222-7-12-2026-coen-indeci-1130-horas-lluvias-intensas-en-el-distrito-de-sana-lambayeque/",
+        "fecha": "2026-12-10T19:29"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.º 2677 – 10/12/2026 / COEN – INDECI / 12:45 HORAS (Informe N.º 1) DESLIZAMIENTO EN EL DISTRITO DE TAPUC – PASCO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16560-27-11-2026-coen-indeci-1525-horas-reporte-n-o-1-deslizamiento-en-el-distrito-de-tapuc-pasco/",
@@ -469,36 +490,10 @@
         "titulo": "REPORTE COMPLEMENTARIO N.° 17199 – 10/12/2026 / COEN – INDECI /11:00 HORAS (Reporte N.° 3) LLUVIAS INTENSAS EN EL DISTRITO DE TINYAHUARCO – PASCO",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16548-27-11-2026-coen-indeci-1200-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-tinyahuarco-pasco/",
         "fecha": "2026-12-10T16:09"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17198 – 10/12/2026 / COEN – INDECI / 10:50 HORAS (Reporte N.° 2) INUNDACIÓN POR DESBORDE DE CANALES EN EL DISTRITO DE CONSTITUCIÓN – PASCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16903-3-12-2026-coen-indeci-2340-horas-reporte-n-1-inundacion-por-desborde-de-canales-en-el-distrito-de-constitucion-pasco/",
-        "fecha": "2026-12-10T16:01"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17197 – 10/12/2026 / COEN – INDECI / 10:12 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE PARCONA – ICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17197-10-12-2026-coen-indeci-1012-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-parcona-ica/",
-        "fecha": "2026-12-10T15:58"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17196 – 10/12/2026 / COEN – INDECI / 10:10 HORAS (Reporte N.° 3) LLUVIAS INTENSAS EN EL DISTRITO DE POZUZO – PASCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16379-24-11-2026-coen-indeci-1435-horas-reporte-n-2-lluvias-intensas-en-el-distrito-de-pozuzo-pasco/",
-        "fecha": "2026-12-10T15:52"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1896-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1896-2026-indeci-coen/",
-        "fecha": "2026-12-10T14:18"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONALN° 857-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacionaln-857-2026-indeci-coen/",
-        "fecha": "2026-12-10T14:05"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T19:24:00Z",
-    "atrasado": false
+    "leido": "2026-12-10T19:45:33Z"
   },
   "escenario": {
     "vigente": true,
@@ -2902,7 +2897,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T19:28:40Z"
+    "leido": "2026-12-10T19:45:39Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4574,7 +4569,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T19:28:47Z"
+    "leido": "2026-12-10T19:45:45Z"
   },
   "hidro": {
     "avisos": [
@@ -4676,7 +4671,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T19:28:47Z"
+    "leido": "2026-12-10T19:45:45Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19305,11 +19300,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T19:28:49Z"
+    "leido": "2026-12-10T19:45:46Z"
   },
   "agua": {
     "total": 68,
-    "conexiones": 3422582114,
+    "conexiones": 3422582735,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19743,6 +19738,16 @@
       },
       {
         "eps": "SEDAPAR  S.A.",
+        "lugar": "Paucarpata, Arequipa",
+        "conexiones": 2160,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-18",
+        "restablece": "2026-12-19",
+        "distrito": "040112"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
         "lugar": "Samuel Pastor, Arequipa",
         "conexiones": 2143,
         "tipo": "Programada",
@@ -19790,16 +19795,6 @@
         "inicio": "2026-12-15",
         "restablece": "2026-12-15",
         "distrito": "140304"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Paucarpata, Arequipa",
-        "conexiones": 1539,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-10",
-        "distrito": "040112"
       },
       {
         "eps": "EPS EMAPICA S.A.",
@@ -20085,6 +20080,10 @@
         "cortes": 1,
         "conexiones": 2366
       },
+      "040112": {
+        "cortes": 1,
+        "conexiones": 2160
+      },
       "040208": {
         "cortes": 1,
         "conexiones": 2143
@@ -20104,10 +20103,6 @@
       "140304": {
         "cortes": 1,
         "conexiones": 1900
-      },
-      "040112": {
-        "cortes": 1,
-        "conexiones": 1539
       },
       "110106": {
         "cortes": 1,
@@ -20187,10 +20182,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T19:28:51Z"
+    "leido": "2026-12-10T19:45:49Z"
   },
   "incendios": {
-    "total": 58,
+    "total": 60,
     "lista": [
       {
         "fecha": "2026-12-09",
@@ -20209,6 +20204,24 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.86016,
         "lon": -72.88434
+      },
+      {
+        "fecha": "2026-12-09",
+        "hora": "13:57",
+        "lugar": "Palcamayo, Junin",
+        "distrito": "120707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -11.2735,
+        "lon": -75.76152
+      },
+      {
+        "fecha": "2026-12-09",
+        "hora": "13:57",
+        "lugar": "Palcamayo, Junin",
+        "distrito": "120707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -11.27286,
+        "lon": -75.75765
       },
       {
         "fecha": "2026-12-09",
@@ -20716,7 +20729,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T19:28:52Z"
+    "leido": "2026-12-10T19:45:51Z"
   },
   "phisis": {
     "estaciones": [
@@ -22977,7 +22990,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T19:28:55Z"
+    "leido": "2026-12-10T19:45:53Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23489,7 +23502,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T19:28:56Z"
+    "leido": "2026-12-10T19:45:54Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23535,7 +23548,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T19:28:56Z"
+    "leido": "2026-12-10T19:45:54Z"
   },
   "enfen_docs": {
     "docs": [
