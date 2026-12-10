@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-10T18:24:12Z",
-  "fallas": [
-    "agua"
-  ],
+  "actualizado": "2026-12-10T18:29:11Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -419,7 +417,7 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-10T18:24:13Z"
+    "leido": "2026-12-10T18:29:12Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -495,7 +493,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-10T18:24:14Z"
+    "leido": "2026-12-10T18:29:13Z"
   },
   "escenario": {
     "vigente": true,
@@ -2899,7 +2897,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-10T18:24:15Z"
+    "leido": "2026-12-10T18:29:17Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4571,7 +4569,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-10T18:24:20Z"
+    "leido": "2026-12-10T18:29:22Z"
   },
   "hidro": {
     "avisos": [
@@ -4673,7 +4671,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-10T18:24:21Z"
+    "leido": "2026-12-10T18:29:23Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -19302,11 +19300,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-10T18:24:29Z"
+    "leido": "2026-12-10T18:29:24Z"
   },
   "agua": {
-    "total": 69,
-    "conexiones": 3422530864,
+    "total": 68,
+    "conexiones": 3422528114,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19659,16 +19657,6 @@
         "distrito": "150143"
       },
       {
-        "eps": "EPS EMSAPA CALCA S.A.",
-        "lugar": "Calca, Cusco",
-        "conexiones": 2750,
-        "tipo": "Imprevista",
-        "motivo": "Linea de conduccion de agua cruda",
-        "inicio": "2026-12-10",
-        "restablece": "2026-12-10",
-        "distrito": "080401"
-      },
-      {
         "eps": "EPS EMAPAT S.A._",
         "lugar": "Las Piedras, Madre De Dios",
         "conexiones": 2715,
@@ -19907,6 +19895,16 @@
         "inicio": "2026-12-14",
         "restablece": "2026-12-15",
         "distrito": "230106"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Cieneguilla, Lima",
+        "conexiones": 324,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-10",
+        "restablece": "2026-12-10",
+        "distrito": "150109"
       }
     ],
     "distritos": {
@@ -20050,10 +20048,6 @@
         "cortes": 1,
         "conexiones": 3004
       },
-      "080401": {
-        "cortes": 1,
-        "conexiones": 2750
-      },
       "170103": {
         "cortes": 1,
         "conexiones": 2715
@@ -20188,8 +20182,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-10T17:32:38Z",
-    "atrasado": false
+    "leido": "2026-12-10T18:29:27Z"
   },
   "incendios": {
     "total": 58,
@@ -20718,7 +20711,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-10T18:26:00Z"
+    "leido": "2026-12-10T18:29:28Z"
   },
   "phisis": {
     "estaciones": [
@@ -22978,7 +22971,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-10T18:26:13Z"
+    "leido": "2026-12-10T18:29:31Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -23490,7 +23483,7 @@
         }
       ]
     },
-    "leido": "2026-12-10T18:26:13Z"
+    "leido": "2026-12-10T18:29:32Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23536,7 +23529,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-10T18:26:13Z"
+    "leido": "2026-12-10T18:29:32Z"
   },
   "enfen_docs": {
     "docs": [
