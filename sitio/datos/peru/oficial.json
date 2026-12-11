@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-11T17:24:05Z",
-  "fallas": [
-    "prono"
-  ],
+  "actualizado": "2026-12-11T17:27:03Z",
+  "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -14,9 +12,9 @@
   },
   "coen": {
     "dias": 7,
-    "total": 102,
+    "total": 103,
     "por_peligro": {
-      "Lluvias intensas": 22,
+      "Lluvias intensas": 23,
       "Incendios urbanos": 14,
       "Huaico (flujo de detritos)": 12,
       "Inundaciones por desborde ríos (fluvial) ": 11,
@@ -31,7 +29,7 @@
       "Derrumbe de roca": 1
     },
     "por_region": {
-      "20": 5,
+      "20": 6,
       "02": 18,
       "15": 11,
       "04": 3,
@@ -60,6 +58,15 @@
         "lugar": "Sullana, Sullana, Piura",
         "hechos": "A consecuencia de las lluvias intensas se produjo el incremento del caudal de las quebradas Cieneguilla y Cola del Alacrán y el posterior desborde del Canal Vía que causó daños materiales (viviendas, infraestructura de transporte) en el distrito de Sullana, provincia de Sullana.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796960976998.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-10 17:30",
+        "peligro": "Lluvias intensas",
+        "distrito": "200603",
+        "lugar": "Ignacio Escudero, Sullana, Piura",
+        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de las quebradas La Manuela, La Ratona, San Rolando, Monte Lima, La Talareña y dren Foncodes causando daños materiales (viviendas e infraestructura de transporte) en el distrito de Ignacio Escudero, provincia de Sullana.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797009869439.pdf",
         "sinpad": null
       },
       {
@@ -190,20 +197,20 @@
       },
       {
         "fecha": "2026-12-09 15:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "020105",
-        "lugar": "Independencia, Huaraz, Ancash",
-        "hechos": "Se registraron lluvias intensas que causó daños materiales (vivienda, local publico) en el barrio Centenario y en el caserío Picup, distrito Independencia, provincia Huaraz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796865284897.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 15:00",
         "peligro": "Incendios forestales",
         "distrito": "040128",
         "lugar": "Yura, Arequipa, Arequipa",
         "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el distrito de Yura, provincia de Arequipa .",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796874003368.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-09 15:00",
+        "peligro": "Lluvias intensas",
+        "distrito": "020105",
+        "lugar": "Independencia, Huaraz, Ancash",
+        "hechos": "Se registraron lluvias intensas que causó daños materiales (vivienda, local publico) en el barrio Centenario y en el caserío Picup, distrito Independencia, provincia Huaraz.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796865284897.pdf",
         "sinpad": null
       },
       {
@@ -403,20 +410,11 @@
         "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural) en el anexo Coacho, distrito de Omate, provincia General Sánchez Cerro.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796923661384.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-07 10:00",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "021105",
-        "lugar": "Malvas, Huarmey, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas, se registró un Huaico que causó daños materiales (infraestructura de trasporte) en el sector de Pilco, distrito de Malvas, provincia de Huarmey.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796878411183.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-11T17:24:06Z"
+    "leido": "2026-12-11T17:27:05Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -492,7 +490,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-11T17:24:08Z"
+    "leido": "2026-12-11T17:27:05Z"
   },
   "escenario": {
     "vigente": true,
@@ -2535,7 +2533,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-11T17:24:09Z"
+    "leido": "2026-12-11T17:27:08Z"
   },
   "quebradas": {
     "fecha": "2026-12-11",
@@ -4271,7 +4269,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-11T17:24:17Z"
+    "leido": "2026-12-11T17:27:19Z"
   },
   "hidro": {
     "avisos": [
@@ -4361,7 +4359,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-11T17:24:18Z"
+    "leido": "2026-12-11T17:27:20Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -13985,7 +13983,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-11T17:24:27Z"
+    "leido": "2026-12-11T17:27:21Z"
   },
   "agua": {
     "total": 69,
@@ -14871,7 +14869,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-11T17:24:28Z"
+    "leido": "2026-12-11T17:27:24Z"
   },
   "incendios": {
     "total": 114,
@@ -15598,7 +15596,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-11T17:24:29Z"
+    "leido": "2026-12-11T17:27:25Z"
   },
   "phisis": {
     "estaciones": [
@@ -17859,7 +17857,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-11T17:25:10Z"
+    "leido": "2026-12-11T17:27:27Z"
   },
   "dhn": {
     "generado": "2026-12-11T14:17:27Z",
@@ -18371,7 +18369,7 @@
         }
       ]
     },
-    "leido": "2026-12-11T17:25:10Z"
+    "leido": "2026-12-11T17:27:28Z"
   },
   "inaigem": {
     "estaciones": [
@@ -18417,7 +18415,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-11T17:25:11Z"
+    "leido": "2026-12-11T17:27:28Z"
   },
   "enfen_docs": {
     "docs": [
