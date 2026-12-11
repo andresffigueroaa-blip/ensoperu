@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-11T05:26:35Z",
+  "actualizado": "2026-12-11T10:21:06Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -14,13 +14,13 @@
     "dias": 7,
     "total": 105,
     "por_peligro": {
-      "Lluvias intensas": 26,
+      "Lluvias intensas": 24,
       "Incendios urbanos": 16,
       "Huaico (flujo de detritos)": 13,
       "Inundaciones por desborde ríos (fluvial) ": 11,
       "Granizada": 10,
       "Incendios forestales": 9,
-      "Deslizamiento": 5,
+      "Deslizamiento": 7,
       "Derrumbe de cerro": 5,
       "Vientos fuertes": 4,
       "Inundaciones por saturación del suelo para drenaje (pluvial)": 2,
@@ -31,8 +31,8 @@
     },
     "por_region": {
       "20": 5,
-      "02": 18,
-      "15": 11,
+      "02": 19,
+      "15": 12,
       "04": 2,
       "18": 3,
       "07": 3,
@@ -43,14 +43,13 @@
       "11": 3,
       "10": 4,
       "09": 4,
-      "08": 11,
+      "08": 10,
       "13": 3,
       "22": 6,
       "17": 1,
       "16": 2,
       "25": 3,
-      "23": 1,
-      "05": 1
+      "23": 1
     },
     "ultimas": [
       {
@@ -81,12 +80,30 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-10 15:00",
+        "peligro": "Deslizamiento",
+        "distrito": "150132",
+        "lugar": "San Juan De Lurigancho, Lima, Lima",
+        "hechos": "Se produjo un deslizamiento que ocasionó daños materiales (vivienda) en la Mz D Lt 03 Agrupación Familiar Estrella de Santa María en el distrito de San Juan de Lurigancho, provincia de Lima",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796983194810.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-10 10:55",
         "peligro": "Incendios forestales",
         "distrito": "040811",
         "lugar": "Toro, La Union, Arequipa",
         "hechos": "Se registra un incendio forestal que ocasiona daños a la cobertura vegetal (cobertura natural) en el sector de Picho, distrito de Toro, provincia La Union, Departamento de Arequipa.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796944429584.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-10 08:00",
+        "peligro": "Deslizamiento",
+        "distrito": "020701",
+        "lugar": "San Luis, Carlos Fermin Fitzcarrald, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un deslizamiento, causando daños materiales (infraestructura de transporte) en el caserío Muchcas, distrito de San Luis, provincia de Carlos Fermín Fitzcarrald.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796967244760.pdf",
         "sinpad": null
       },
       {
@@ -122,7 +139,7 @@
         "distrito": "070102",
         "lugar": "Bellavista, Callao, Callao",
         "hechos": "Se registró un incendio urbano que ocasiono daños en una vivienda ubicada en la urbanización Ciudad del Pescador C LT S/N, distrito de Bellavista, provincia del Callao.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796906488400.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796967025768.pdf",
         "sinpad": null
       },
       {
@@ -190,20 +207,20 @@
       },
       {
         "fecha": "2026-12-08 16:00",
-        "peligro": "Incendios urbanos",
-        "distrito": "110106",
-        "lugar": "Parcona, Ica, Ica",
-        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sector Av. Industrial – 28 de Julio E -15, distrito de Parcona, provincia de Ica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796916753551.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-08 16:00",
         "peligro": "Deslizamiento",
         "distrito": "190303",
         "lugar": "Huancabamba, Oxapampa, Pasco",
         "hechos": "A consecuencia de las lluvias intensas, se produjo un deslizamiento que causó daños materiales (infraestructura de transporte) en el sector Anana, Distrito Huancabamba, Provincia Oxapampa.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796859098140.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-08 16:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "110106",
+        "lugar": "Parcona, Ica, Ica",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sector Av. Industrial – 28 de Julio E -15, distrito de Parcona, provincia de Ica.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796916753551.pdf",
         "sinpad": null
       },
       {
@@ -335,19 +352,19 @@
       {
         "fecha": "2026-12-07 12:30",
         "peligro": "Incendios forestales",
-        "distrito": "081004",
-        "lugar": "Colcha, Paruro, Cusco",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a la vida de una persona y daños a sectores diversos (cobertura natural) en el sector Chuyana, distrito de Colcha, provincia de Paruro.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796699924349.pdf",
+        "distrito": "090613",
+        "lugar": "Santiago De Chocorvos, Huaytara, Huancavelica",
+        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos (cobertura natural) en la localidad de Cceronacancha, distrito de Santiago de Chocorvos, provincia de Huaytará.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796734857852.pdf",
         "sinpad": null
       },
       {
         "fecha": "2026-12-07 12:30",
         "peligro": "Incendios forestales",
-        "distrito": "090613",
-        "lugar": "Santiago De Chocorvos, Huaytara, Huancavelica",
-        "hechos": "Se registró un incendio forestal que causó daños a sectores diversos (cobertura natural) en la localidad de Cceronacancha, distrito de Santiago de Chocorvos, provincia de Huaytará.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796734857852.pdf",
+        "distrito": "081004",
+        "lugar": "Colcha, Paruro, Cusco",
+        "hechos": "Se registró un incendio forestal que ocasionó daños a la vida de una persona y daños a sectores diversos (cobertura natural) en el sector Chuyana, distrito de Colcha, provincia de Paruro.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796699924349.pdf",
         "sinpad": null
       },
       {
@@ -361,20 +378,20 @@
       },
       {
         "fecha": "2026-12-07 10:00",
-        "peligro": "Huaico (flujo de detritos)",
-        "distrito": "021105",
-        "lugar": "Malvas, Huarmey, Ancash",
-        "hechos": "A consecuencia de las lluvias intensas, se registró un Huaico que causó daños materiales (infraestructura de trasporte) en el sector de Pilco, distrito de Malvas, provincia de Huarmey.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796878411183.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-07 10:00",
         "peligro": "Vientos fuertes",
         "distrito": "021603",
         "lugar": "Parobamba, Pomabamba, Ancash",
         "hechos": "Se registraron vientos fuertes que causó daños materiales (vivienda) en el centro poblado de Shuypillay, distrito de Parobamba, provincia de Pomabamba",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796859772377.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-07 10:00",
+        "peligro": "Huaico (flujo de detritos)",
+        "distrito": "021105",
+        "lugar": "Malvas, Huarmey, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se registró un Huaico que causó daños materiales (infraestructura de trasporte) en el sector de Pilco, distrito de Malvas, provincia de Huarmey.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796878411183.pdf",
         "sinpad": null
       },
       {
@@ -394,32 +411,64 @@
         "hechos": "Se registró un incendio urbano que ocasionó daños materiales (vivienda) en el fundo San Andrés S/N, distrito de Pimentel, provincia de Chiclayo",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796683849174.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-07 05:30",
-        "peligro": "Inundaciones por desborde ríos (fluvial) ",
-        "distrito": "190304",
-        "lugar": "Palcazu, Oxapampa, Pasco",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo inundación por desborde de río que causó daños a sembríos, en las las comunidades nativas San Miguel, Villa América, Pampa Hermosa, Lomas de Pampacocha, Santo Domingo; Caserío Lagarto y Muzuhuazo, distrito de Palcazú, provincia de Oxapampa.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796761669086.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-07 05:00",
-        "peligro": "Derrumbe de cerro",
-        "distrito": "061303",
-        "lugar": "Catache, Santa Cruz, Cajamarca",
-        "hechos": "A consecuencia de lluvias intensas se produjo un derrumbe de cerro, el cual causó daños materiales (infraestructura de transporte) Red Vial Nacional PE – 1NI , Tramo Oyotún – La Florida, Sector: Ajosmayo Km 74+560 - Km 74+610, distrito de Catache, provincia de Santa Cruz.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796687949372.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-11T05:26:36Z"
+    "leido": "2026-12-11T10:21:08Z"
   },
   "indeci_rss": {
     "reportes": [
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17232 – 11/12/2026 / COEN – INDECI / 04:50 HORAS (Reporte N.° 2) GRANIZADA EN EL DISTRITO DE HUAQUIRCA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16400-24-11-2026-coen-indeci-2140-horas-reporte-n-1-granizada-en-el-distrito-de-huaquirca-apurimac/",
+        "fecha": "2026-12-11T10:19"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17231 – 11/12/2026 / COEN – INDECI / 04:40 HORAS (Reporte N.° 2) GRANIZADA EN EL DISTRITO DE CHACOCHE – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16399-24-11-2026-coen-indeci-2140-horas-reporte-n-1-granizada-en-el-distrito-de-chacoche-apurimac/",
+        "fecha": "2026-12-11T10:15"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1903-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1903-2026-indeci-coen/",
+        "fecha": "2026-12-11T09:32"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17230 – 11/12/2026/ COEN – INDECI / 00:30 HORAS (Reporte N° 1) DESLIZAMIENTO EN EL DISTRITO DE SAN LUIS – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17230-11-12-2026-coen-indeci-0030-horas-reporte-n-1-deslizamiento-en-el-distrito-de-san-luis-ancash/",
+        "fecha": "2026-12-11T06:02"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17229 – 10/12/2026 / COEN – INDECI / 23:40 HORAS (Reporte N° 2) INCENDIO URBANO EN EL DISTRITO DE BELLAVISTA – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1227-9-12-2026-coen-indeci-2305-horas-incendio-urbano-en-el-distrito-de-bellavista-lima/",
+        "fecha": "2026-12-11T05:57"
+      },
+      {
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1902-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1902-2026-indeci-coen/",
+        "fecha": "2026-12-11T05:50"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17228 – 10/12/2026 / COEN – INDECI / 22:40 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE SULLANA – PIURA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17228-10-12-2026-coen-indeci-2240-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-sullana-piura/",
+        "fecha": "2026-12-11T05:49"
+      },
+      {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17227 – 10/12/2026 / COEN-INDECI / 22:30 HORAS (Reporte N.° 2) INCENDIO FORESTAL EN EL DISTRITO DE CIRCA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17184-9-12-2026-coen-indeci-2135-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-circa-apurimac/",
+        "fecha": "2026-12-11T05:45"
+      },
+      {
+        "titulo": "INFORME DE EMERGENCIA N.º 2681 – 10/12/2026 / COEN – INDECI / 22:30 HORAS (Informe N. ° 1) LLUVIAS INTENSAS EN EL DISTRITO DE ANTABAMBA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1156-19-11-2026-coen-indeci-0034-horas-inundacion-por-saturacion-de-suelo-para-drenaje-pluvial-en-el-distrito-de-antabamba-apurimac/",
+        "fecha": "2026-12-11T05:38"
+      },
+      {
+        "titulo": "INFORME DE EMERGENCIA N.° 2680 – 10/12/2026 / COEN-INDECI / 22:10 HORAS (Informe N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE SAN MIGUEL DE CHACCRAMPA – APURÍMAC",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-13525-5-10-2026-coen-indeci-1710-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-san-miguel-de-chaccrampa-apurimac/",
+        "fecha": "2026-12-11T05:33"
+      },
       {
         "titulo": "REPORTE COMPLEMENTARIO N.° 17226 – 10/12/2026 / COEN-INDECI / 22:00 HORAS (Reporte N.° 2) VIENTOS FUERTES EN EL DISTRITO DE SANTA ROSA – APURÍMAC",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17205-10-12-2026-coen-indeci-1410-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-santa-rosa-apurimac/",
@@ -436,63 +485,13 @@
         "fecha": "2026-12-11T03:21"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17223 – 10/12/2026 / COEN-INDECI / 21:00 HORAS (Reporte N.° 3) COLAPSO DE ESTRUCTURA POR ACTIVIDAD HUMANA EN EL DISTRITO DE ABANCAY – APURIMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-15233-30-10-2026-coen-indeci-0712-horas-reporte-n-1-colapso-de-estructura-por-actividad-humana-en-el-distrito-de-abancay-apurimac/",
-        "fecha": "2026-12-11T02:45"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17222 – 10/12/2026 / COEN – INDECI / 19:40 HORAS (Reporte N.º 25) SISMO DE MAGNITUD 6.7 CON EPICENTRO EN EL DISTRITO DE JUNÍN – JUNÍN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1159-20-11-2026-coen-indeci-1940-horas-sismo-de-magnitud-6-7-con-epicentro-en-el-junin-junin/",
-        "fecha": "2026-12-11T01:50"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1900-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1900-2026-indeci-coen/",
-        "fecha": "2026-12-11T00:57"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17221 – 10/12/2026 / COEN – INDECI / 18:40 HORAS (Reporte N.º 3) GRANIZADA EN EL DISTRITO DE PALCA – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17127-8-12-2026-coen-indeci-1451-horas-reporte-n-o-1-granizada-en-el-distrito-de-palca-huancavelica/",
-        "fecha": "2026-12-11T00:42"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17220 – 10/12/2026 / COEN-INDECI / 18:50 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE COCHABAMBA – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17220-10-12-2026-coen-indeci-1850-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-cochabamba-ancash/",
-        "fecha": "2026-12-11T00:11"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1899-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1899-2026-indeci-coen/",
-        "fecha": "2026-12-11T00:09"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17219 – 10/12/2026 / COEN – INDECI / 18:50 HORAS (Reporte N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE COALAQUE – MOQUEGUA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1228-9-12-2026-coen-indeci-2340-horas-incendio-forestal-en-el-distrito-de-coalaque-moquegua/",
-        "fecha": "2026-12-11T00:07"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17218 – 7/12/2026 / COEN – INDECI / 18:20 HORAS (Reporte N.°2) GRANIZADA EN EL DISTRITO DE YAULI – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17218-7-12-2026-coen-indeci-1820-horas-reporte-n-2-granizada-en-el-distrito-de-yauli-huancavelica/",
-        "fecha": "2026-12-11T00:02"
-      },
-      {
-        "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONALN° 858-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacionaln-858-2026-indeci-coen/",
-        "fecha": "2026-12-11T00:00"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17217 – 10/12/2026 / COEN-INDECI / 18:15 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE NUEVO CHIMBOTE – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17217-10-12-2026-coen-indeci-1815-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-nuevo-chimbote-ancash/",
-        "fecha": "2026-12-10T23:41"
-      },
-      {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17216 – 10/12/2026 / COEN – INDECI / 17:50 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE TORO – AREQUIPA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17216-10-12-2026-coen-indeci-1750-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-toro-arequipa/",
-        "fecha": "2026-12-10T23:37"
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1901-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1901-2026-indeci-coen/",
+        "fecha": "2026-12-11T03:15"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-11T05:26:37Z"
+    "leido": "2026-12-11T10:21:09Z"
   },
   "escenario": {
     "vigente": true,
@@ -2535,7 +2534,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-11T05:26:39Z"
+    "leido": "2026-12-11T10:21:12Z"
   },
   "quebradas": {
     "fecha": "2026-12-10",
@@ -4207,7 +4206,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-11T05:26:46Z"
+    "leido": "2026-12-11T10:21:18Z"
   },
   "hidro": {
     "avisos": [
@@ -4309,7 +4308,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-11T05:26:47Z"
+    "leido": "2026-12-11T10:21:19Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -13986,7 +13985,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-11T05:26:48Z"
+    "leido": "2026-12-11T10:21:20Z"
   },
   "agua": {
     "total": 62,
@@ -14844,7 +14843,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-11T05:26:50Z"
+    "leido": "2026-12-11T10:21:23Z"
   },
   "incendios": {
     "total": 109,
@@ -15571,7 +15570,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-11T05:26:52Z"
+    "leido": "2026-12-11T10:21:24Z"
   },
   "phisis": {
     "estaciones": [
@@ -17831,7 +17830,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-11T05:26:53Z"
+    "leido": "2026-12-11T10:21:27Z"
   },
   "dhn": {
     "generado": "2026-12-10T14:25:12Z",
@@ -18343,7 +18342,7 @@
         }
       ]
     },
-    "leido": "2026-12-11T05:26:54Z"
+    "leido": "2026-12-11T10:21:28Z"
   },
   "inaigem": {
     "estaciones": [
@@ -18357,7 +18356,7 @@
       },
       {
         "nombre": "Gangrajanca",
-        "semaforo": "amarillo",
+        "semaforo": "verde",
         "altitud": 4200.5,
         "lat": -10.26028,
         "lon": -76.87694,
@@ -18389,7 +18388,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-11T05:26:54Z"
+    "leido": "2026-12-11T10:21:29Z"
   },
   "enfen_docs": {
     "docs": [
