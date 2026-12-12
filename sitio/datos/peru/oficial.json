@@ -1,7 +1,10 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-12T19:25:05Z",
-  "fallas": [],
+  "actualizado": "2026-12-12T19:49:17Z",
+  "fallas": [
+    "coen",
+    "indeci_rss"
+  ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -412,7 +415,8 @@
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-12T19:25:06Z"
+    "leido": "2026-12-12T19:25:06Z",
+    "atrasado": false
   },
   "indeci_rss": {
     "reportes": [
@@ -488,7 +492,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-12T19:25:07Z"
+    "leido": "2026-12-12T19:25:07Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -1908,7 +1913,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-12T19:25:11Z"
+    "leido": "2026-12-12T19:52:20Z"
   },
   "quebradas": {
     "fecha": "2026-12-12",
@@ -2544,7 +2549,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-12T19:25:13Z"
+    "leido": "2026-12-12T19:52:21Z"
   },
   "hidro": {
     "avisos": [
@@ -2598,7 +2603,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-12T19:25:14Z"
+    "leido": "2026-12-12T19:52:22Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -11998,7 +12003,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-12T19:25:15Z"
+    "leido": "2026-12-12T19:52:23Z"
   },
   "agua": {
     "total": 65,
@@ -12868,11 +12873,20 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-12T19:25:27Z"
+    "leido": "2026-12-12T19:52:25Z"
   },
   "incendios": {
     "total": 185,
     "lista": [
+      {
+        "fecha": "2026-12-12",
+        "hora": "12:00",
+        "lugar": "Curahuasi, Apurimac",
+        "distrito": "030104",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.54294,
+        "lon": -72.6412
+      },
       {
         "fecha": "2026-12-12",
         "hora": "02:07",
@@ -12953,15 +12967,6 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.89927,
         "lon": -75.29568
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "01:09",
-        "lugar": "Curpahuasi, Apurimac",
-        "distrito": "030702",
-        "cobertura": "Cobertura Forestal",
-        "lat": -14.03718,
-        "lon": -72.5997
       },
       {
         "fecha": "2026-12-12",
@@ -13595,7 +13600,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-12T19:25:28Z"
+    "leido": "2026-12-12T19:52:27Z"
   },
   "phisis": {
     "estaciones": [
@@ -15855,7 +15860,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-12T19:25:31Z"
+    "leido": "2026-12-12T19:52:28Z"
   },
   "dhn": {
     "generado": "2026-12-12T14:12:16Z",
@@ -16367,7 +16372,7 @@
         }
       ]
     },
-    "leido": "2026-12-12T19:25:36Z"
+    "leido": "2026-12-12T19:52:29Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16413,7 +16418,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-12T19:25:37Z"
+    "leido": "2026-12-12T19:52:30Z"
   },
   "enfen_docs": {
     "docs": [
