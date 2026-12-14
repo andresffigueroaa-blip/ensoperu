@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-14T15:26:15Z",
+  "actualizado": "2026-12-14T15:43:18Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
@@ -408,7 +408,7 @@
     ],
     "sin_cruce": 1,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-14T15:26:16Z"
+    "leido": "2026-12-14T15:43:20Z"
   },
   "indeci_rss": {
     "reportes": [
@@ -484,7 +484,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-14T15:26:17Z"
+    "leido": "2026-12-14T15:43:21Z"
   },
   "escenario": {
     "vigente": true,
@@ -1904,7 +1904,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-14T15:26:19Z"
+    "leido": "2026-12-14T15:43:24Z"
   },
   "quebradas": {
     "fecha": "2026-12-13",
@@ -2412,7 +2412,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-14T15:26:21Z"
+    "leido": "2026-12-14T15:43:26Z"
   },
   "hidro": {
     "avisos": [
@@ -2454,7 +2454,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-14T15:26:21Z"
+    "leido": "2026-12-14T15:43:27Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -11982,11 +11982,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-14T15:26:23Z"
+    "leido": "2026-12-14T15:43:28Z"
   },
   "agua": {
     "total": 63,
-    "conexiones": 459104,
+    "conexiones": 458274,
     "cortes": [
       {
         "eps": "EPS SEDAJULIACA S.A.",
@@ -12479,16 +12479,6 @@
         "distrito": "150510"
       },
       {
-        "eps": "EMUSAP S.A.",
-        "lugar": "Chachapoyas, Amazonas",
-        "conexiones": 1000,
-        "tipo": "Imprevista",
-        "motivo": "Baja producción en planta",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "010101"
-      },
-      {
         "eps": "EPS CHAVIN S.A.",
         "lugar": "Independencia, Ancash",
         "conexiones": 972,
@@ -12587,6 +12577,16 @@
         "inicio": "2026-12-14",
         "restablece": "2026-12-17",
         "distrito": "110204"
+      },
+      {
+        "eps": "EMUSAP S.A.",
+        "lugar": "Chachapoyas, Amazonas",
+        "conexiones": 170,
+        "tipo": "Imprevista",
+        "motivo": "Baja producción en planta",
+        "inicio": "2026-12-14",
+        "restablece": "2026-12-15",
+        "distrito": "010101"
       }
     ],
     "distritos": {
@@ -12786,10 +12786,6 @@
         "cortes": 1,
         "conexiones": 1136
       },
-      "010101": {
-        "cortes": 1,
-        "conexiones": 1000
-      },
       "020105": {
         "cortes": 1,
         "conexiones": 972
@@ -12830,6 +12826,10 @@
         "cortes": 1,
         "conexiones": 238
       },
+      "010101": {
+        "cortes": 1,
+        "conexiones": 170
+      },
       "080108": {
         "cortes": 1,
         "conexiones": 100
@@ -12844,7 +12844,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-14T15:26:24Z"
+    "leido": "2026-12-14T15:43:31Z"
   },
   "incendios": {
     "total": 333,
@@ -13571,7 +13571,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-14T15:26:26Z"
+    "leido": "2026-12-14T15:43:33Z"
   },
   "phisis": {
     "estaciones": [
@@ -15831,7 +15831,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-14T15:26:28Z"
+    "leido": "2026-12-14T15:43:35Z"
   },
   "dhn": {
     "generado": "2026-12-14T14:55:32Z",
@@ -16343,7 +16343,7 @@
         }
       ]
     },
-    "leido": "2026-12-14T15:26:29Z"
+    "leido": "2026-12-14T15:43:37Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16389,7 +16389,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-14T15:26:29Z"
+    "leido": "2026-12-14T15:43:37Z"
   },
   "enfen_docs": {
     "docs": [
