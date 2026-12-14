@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-13T08:43:10Z",
-  "fallas": [],
+  "actualizado": "2026-12-14T01:03:40Z",
+  "fallas": [
+    "agua"
+  ],
   "fenomeno": {
     "fecha": "29 de noviembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -12,42 +14,57 @@
   },
   "coen": {
     "dias": 7,
-    "total": 100,
+    "total": 81,
     "por_peligro": {
-      "Lluvias intensas": 23,
-      "Incendios urbanos": 13,
+      "Lluvias intensas": 19,
       "Incendios forestales": 13,
-      "Granizada": 11,
-      "Huaico (flujo de detritos)": 11,
+      "Incendios urbanos": 12,
       "Vientos fuertes": 9,
-      "Deslizamiento": 8,
-      "Inundaciones por desborde ríos (fluvial) ": 4,
-      "Derrumbe de cerro": 4,
+      "Granizada": 8,
+      "Huaico (flujo de detritos)": 6,
+      "Derrumbe de cerro": 5,
+      "Deslizamiento": 5,
       "Inundaciones por saturación del suelo para drenaje (pluvial)": 2,
-      "Fuga de materiales y residuos peligrosos": 1,
-      "Colapso de estructura por agente climático": 1
+      "Inundaciones por desborde ríos (fluvial) ": 2
     },
     "por_region": {
-      "03": 10,
-      "15": 12,
+      "15": 8,
+      "12": 4,
+      "03": 9,
       "19": 9,
-      "09": 10,
-      "12": 3,
-      "20": 6,
-      "13": 2,
-      "02": 14,
+      "04": 4,
+      "09": 9,
+      "20": 5,
+      "13": 1,
+      "02": 11,
       "23": 1,
-      "04": 3,
-      "18": 3,
+      "18": 2,
       "07": 1,
       "06": 3,
-      "14": 9,
+      "14": 5,
       "11": 2,
       "10": 1,
-      "08": 9,
-      "22": 2
+      "08": 6
     },
     "ultimas": [
+      {
+        "fecha": "2026-12-13 15:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "150115",
+        "lugar": "La Victoria, Lima, Lima",
+        "hechos": "Se registra un incendio urbano que causa daños materiales (vivienda) en el pasaje Antonio Raymondi N° 322, distrito de La Victoria, provincia de Lima.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797205552990.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-12 18:40",
+        "peligro": "Incendios urbanos",
+        "distrito": "120302",
+        "lugar": "Perene, Chanchamayo, Junin",
+        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (vivienda) en el sector Segunda Meseta, distrito de Perené, provincia de Chanchamayo",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797200313471.pdf",
+        "sinpad": null
+      },
       {
         "fecha": "2026-12-12 17:00",
         "peligro": "Vientos fuertes",
@@ -59,11 +76,29 @@
       },
       {
         "fecha": "2026-12-12 16:00",
+        "peligro": "Derrumbe de cerro",
+        "distrito": "190307",
+        "lugar": "Villa Rica, Oxapampa, Pasco",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un derrumbe de cerro que ocasionó daños materiales (infraestructura de transporte ) en el sector de Puente Paucartambo, distrito de Villa Rica, provincia de Oxapampa",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797165413122.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-12 16:00",
         "peligro": "Granizada",
         "distrito": "030704",
         "lugar": "Huayllati, Grau, Apurimac",
         "hechos": "Se registró granizada que ocasionó daños a sectores diversos (producción agrícola) en el sector y distrito de Huayllati, provincia de Grau",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797138210288.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797166328711.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-12 10:00",
+        "peligro": "Incendios forestales",
+        "distrito": "040114",
+        "lugar": "Polobaya, Arequipa, Arequipa",
+        "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural) en los sectores de Coapata y Barrerías, distrito de Polobaya, provincia de Arequipa",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797166237323.pdf",
         "sinpad": null
       },
       {
@@ -108,7 +143,7 @@
         "distrito": "090110",
         "lugar": "Manta, Huancavelica, Huancavelica",
         "hechos": "Se registró una granizada que causó daños a la producción agrícola (cultivos) en las comunidades de Ccollpa, San Luis, Ccorisotoq y Santa Rosa, distrito de Manta, provincia de Huancavelica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797077386880.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797209636166.pdf",
         "sinpad": null
       },
       {
@@ -117,7 +152,7 @@
         "distrito": "090718",
         "lugar": "Tintay Puncu, Tayacaja, Huancavelica",
         "hechos": "A consecuencia de las lluvias intensas se registraron daños materiales (viviendas) y daños a la producción agrícola (cultivos) en la localidad de Sune Grande, distrito de Tintay Puncu, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797032133987.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164089262.pdf",
         "sinpad": null
       },
       {
@@ -144,7 +179,7 @@
         "distrito": "150112",
         "lugar": "Independencia, Lima, Lima",
         "hechos": "Se registró un incendio urbano que ocasionó daños materiales (local comercial) en la avenida Los Pinos cruce con la calle Las Viñas, distrito de Independencia, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797048615452.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797191884890.pdf",
         "sinpad": null
       },
       {
@@ -153,7 +188,7 @@
         "distrito": "090725",
         "lugar": "Cochabamba, Tayacaja, Huancavelica",
         "hechos": "Se registraron vientos fuertes que causaron daños a las infraestructuras de las viviendas en la localidad y distrito de Cochabamba, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797056217502.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164013582.pdf",
         "sinpad": null
       },
       {
@@ -207,7 +242,7 @@
         "distrito": "200208",
         "lugar": "Sapillica, Ayabaca, Piura",
         "hechos": "Se produjo un deslizamiento de tierra y rocas que causó daños a la vida y a la salud de las personas, daños materiales (viviendas) y sectores diversos (agricultura) en el caserío Pampa Verde, en el distrito de Sapillica, provincia de Ayabaca.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797124222643.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797200566224.pdf",
         "sinpad": null
       },
       {
@@ -234,7 +269,7 @@
         "distrito": "021601",
         "lugar": "Pomabamba, Pomabamba, Ancash",
         "hechos": "Se registraron vientos fuertes que causaron daños materiales (vivienda) en el centro poblado, distrito y provincia de Pomabamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797047950900.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164429628.pdf",
         "sinpad": null
       },
       {
@@ -258,6 +293,15 @@
       {
         "fecha": "2026-12-10 17:30",
         "peligro": "Lluvias intensas",
+        "distrito": "200603",
+        "lugar": "Ignacio Escudero, Sullana, Piura",
+        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de las quebradas La Manuela, La Ratona, San Rolando, Monte Lima, La Talareña y dren Foncodes causando daños materiales (viviendas e infraestructura de transporte) en el distrito de Ignacio Escudero, provincia de Sullana.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797013154561.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-10 17:30",
+        "peligro": "Lluvias intensas",
         "distrito": "020102",
         "lugar": "Cochabamba, Huaraz, Ancash",
         "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (infraestructura de transporte) en el sector Miraflores Alto, Barrio Casuarinas, en el centro poblado Cochabamba, distrito Cochabamba, provincia de Huaraz.",
@@ -265,12 +309,12 @@
         "sinpad": null
       },
       {
-        "fecha": "2026-12-10 17:30",
+        "fecha": "2026-12-10 17:00",
         "peligro": "Lluvias intensas",
-        "distrito": "200603",
-        "lugar": "Ignacio Escudero, Sullana, Piura",
-        "hechos": "A consecuencia de las lluvias intensas se produjo la activación de las quebradas La Manuela, La Ratona, San Rolando, Monte Lima, La Talareña y dren Foncodes causando daños materiales (viviendas e infraestructura de transporte) en el distrito de Ignacio Escudero, provincia de Sullana.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797013154561.pdf",
+        "distrito": "021001",
+        "lugar": "Huari, Huari, Ancash",
+        "hechos": "Se registraron lluvias intensas que causaron daños materiales (viviendas) en el centro poblado de Acopalca, distrito y provincia de Huari",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797165949429.pdf",
         "sinpad": null
       },
       {
@@ -292,12 +336,21 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-10 16:00",
+        "peligro": "Derrumbe de cerro",
+        "distrito": "021506",
+        "lugar": "Lacabamba, Pallasca, Ancash",
+        "hechos": "A consecuencia de las lluvias intensas, se produjo un derrumbe de cerro que ocasionó daños materiales (infraestructura de transporte ) en el sector de Cagullo, distrito de Lacabamba, provincia de Pallasca",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797163910543.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-10 15:00",
         "peligro": "Deslizamiento",
         "distrito": "150132",
         "lugar": "San Juan De Lurigancho, Lima, Lima",
         "hechos": "Se produjo un deslizamiento que ocasionó daños materiales (vivienda) en la Mz D Lt 03 Agrupación Familiar Estrella de Santa María en el distrito de San Juan de Lurigancho, provincia de Lima",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796985051281.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797166041792.pdf",
         "sinpad": null
       },
       {
@@ -353,141 +406,87 @@
         "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el sector de Lulio, distrito de Coalaque , provincia de General Sánchez Cerro.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796946734942.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 20:20",
-        "peligro": "Incendios urbanos",
-        "distrito": "070102",
-        "lugar": "Bellavista, Callao, Callao",
-        "hechos": "Se registró un incendio urbano que ocasiono daños en una vivienda ubicada en la urbanización Ciudad del Pescador C LT S/N, distrito de Bellavista, provincia del Callao.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796967025768.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 19:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "061102",
-        "lugar": "Bolivar, San Miguel, Cajamarca",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo un deslizamiento que causó daños a la salud de las personas, materiales (vivienda) y a sectores diversos (agricultura) en el sector de La Montañita, distrito de Bolívar, provincia San Miguel.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797037507250.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 18:30",
-        "peligro": "Vientos fuertes",
-        "distrito": "090114",
-        "lugar": "Palca, Huancavelica, Huancavelica",
-        "hechos": "Se registró vientos fuertes que causaron daños materiales (vivienda) en la localidad de Occoropuquio del distrito de Palca, provincia y departamento de Huancavelica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797057571661.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 18:00",
-        "peligro": "Vientos fuertes",
-        "distrito": "030710",
-        "lugar": "Santa Rosa, Grau, Apurimac",
-        "hechos": "Se registraron vientos fuertes que ocasionaron daños materiales (viviendas) en el sector San Pedro de Chiriqui, distrito Santa Rosa, provincia de Grau.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796958764198.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 16:30",
-        "peligro": "Vientos fuertes",
-        "distrito": "090119",
-        "lugar": "Huando, Huancavelica, Huancavelica",
-        "hechos": "Se registró vientos fuertes que causaron daños materiales (vivienda) en la localidad de Ollantaytambo del distrito de Huando, provincia y departamento de Huancavelica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797027524937.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-09 15:00",
-        "peligro": "Incendios forestales",
-        "distrito": "040128",
-        "lugar": "Yura, Arequipa, Arequipa",
-        "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el distrito de Yura, provincia de Arequipa .",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1796874003368.pdf",
-        "sinpad": null
       }
     ],
     "sin_cruce": 0,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-13T08:43:11Z"
+    "leido": "2026-12-14T01:03:41Z"
   },
   "indeci_rss": {
     "reportes": [
       {
-        "titulo": "REPORTE PRELIMINAR N.º 1239 – 12/12/2026 / COEN – INDECI / 23:50 HORAS GRANIZADA EN EL DISTRITO DE HUAYLLATI – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1239-12-12-2026-coen-indeci-2350-horas-granizada-en-el-distrito-de-huayllati-apurimac/",
-        "fecha": "2026-12-13T05:31"
+        "titulo": "INFORME DE EMERGENCIA N.° 2690 – 13/12/2026 / COEN-INDECI / 13:30 HORAS (Informe N.º 2) HUAICO EN EL DISTRITO DE SANTA ROSA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16137-19-11-2026-coen-indeci-1005-horas-reporte-n-o-1-huaico-en-el-distrito-de-santa-rosa-ancash/",
+        "fecha": "2026-12-14T00:38"
       },
       {
-        "titulo": "REPORTE PRELIMINAR N.º 1238 – 12/12/2026 / COEN-INDECI / 23:10 HORAS VIENTOS FUERTES EN EL DISTRITO DE CHALHUANCA – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1238-12-12-2026-coen-indeci-2310-horas-vientos-fuertes-en-el-distrito-de-chalhuanca-apurimac/",
-        "fecha": "2026-12-13T04:39"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17339 – 13/12/2026 / COEN – INDECI / 15:40 HORAS (Reporte N.º 2) INCENDIO URBANO EN EL DISTRITO DE SANTA ANITA – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17100-8-12-2026-coen-indeci-0530-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-santa-anita-lima/",
+        "fecha": "2026-12-14T00:09"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N°517-2026 DEL 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n517-2026-del-12-12-2026/",
-        "fecha": "2026-12-13T04:31"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17338 – 13/12/2026 / COEN – INDECI /15:25 HORAS (Reporte N.° 7) DESLIZAMIENTO EN EL DISTRITO DE SAPILLICA – PIURA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17249-11-12-2026-coen-indeci-1245-horas-reporte-n-1-deslizamiento-en-el-distrito-de-sapillica-piura/",
+        "fecha": "2026-12-14T00:06"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17312 – 12/12/2026 / COEN – INDECI / 20:00 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE SULLANA – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17228-10-12-2026-coen-indeci-2240-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-sullana-piura/",
-        "fecha": "2026-12-13T04:10"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17336 – 13/12/2026 / COEN – INDECI / 14:55 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE PERENÉ – JUNÍN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17336-13-12-2026-coen-indeci-1455-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-perene-junin/",
+        "fecha": "2026-12-13T23:36"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N°516-2026 DEL 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n516-2026-del-12-12-2026/",
-        "fecha": "2026-12-13T03:47"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17335 – 13/12/2026 / COEN – INDECI / 14:40 HORAS (Reporte N.º 2) EXPLOSIÓN DE MATERIALES Y RESIDUOS PELIGROSOS EN EL DISTRITO DE YAMÓN – AMAZONAS",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-14615-20-10-2026-coen-indeci-1855-horas-reporte-n-o-1-explosion-de-materiales-y-residuos-peligrosos-en-el-distrito-de-yamon-amazonas/",
+        "fecha": "2026-12-13T23:32"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N°515-2026 DEL 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n515-2026-del-12-12-2026/",
-        "fecha": "2026-12-13T03:43"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17334 – 13/12/2026 / COEN – INDECI / 14:20 HORAS (Reporte N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE VILLA EL SALVADOR – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17334-13-12-2026-coen-indeci-1420-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-villa-el-salvador-lima/",
+        "fecha": "2026-12-13T23:30"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17311 – 12/12/2026 / COEN-INDECI / 20:30 HORAS (Reporte N.° 2) VIENTOS FUERTES EN EL DISTRITO DE ROBLE – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1235-12-12-2026-coen-indeci-0105-horas-vientos-fuertes-en-el-distrito-de-roble-huancavelica/",
-        "fecha": "2026-12-13T02:26"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17344 – 13/12/2026 / COEN – INDECI / 17:10 HORAS (Reporte N.° 3) COLAPSO DE ESTRUCTURA POR AGENTE CLIMÁTICO EN EL DISTRITO DE POMABAMBA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-7599-2-6-2026-coen-indeci-0055-horas-reporte-n-1-colapso-de-estructura-por-agente-climatico-en-el-distrito-de-pomabamba-ancash/",
+        "fecha": "2026-12-13T23:24"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17310 – 12/12/2026 / COEN – INDECI / 19:45 HORAS (Reporte N.° 8) LLUVIAS INTENSAS EN EL DISTRITO DE YAMANGO – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-15405-3-11-2026-coen-indeci-1100-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-yamango-piura/",
-        "fecha": "2026-12-13T02:23"
+        "titulo": "BOLETÍN INFORMATIVO N°347 MONITOREO DE PELIGROS Y PERSPECTIVAS 13 DE DICIEMBRE DE 2026 15:00 h",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-n347-monitoreo-de-peligros-y-perspectivas-13-de-diciembre-de-2026-1500-h/",
+        "fecha": "2026-12-13T21:13"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONAL Nº 861-2026 del 12 de diciembre de 2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacional-no-861-2026-del-12-de-diciembre-de-2026/",
-        "fecha": "2026-12-13T02:19"
+        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N° 518-2026-INDECI/COEN",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n-518-2026-indeci-coen/",
+        "fecha": "2026-12-13T20:59"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1912-2026 Del 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1912-2026-del-12-12-2026/",
-        "fecha": "2026-12-13T01:19"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17333 – 13/12/2026/ COEN – INDECI / 12:45 HORAS (Reporte N.º 4) HUAICO EN EL DISTRITO DE YUPAN – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-15508-5-11-2026-coen-indeci-0700-horas-reporte-n-o-1-huaico-en-el-distrito-de-yupan-ancash/",
+        "fecha": "2026-12-13T20:04"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO HIDROLÓGICO N°1911-2026 Del 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-hidrologico-n1911-2026-del-12-12-2026/",
-        "fecha": "2026-12-13T01:17"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17332 – 13/12/2026 / COEN – INDECI / 11:45 HORAS (Reporte N.º 3) INCENDIO URBANO EN EL DISTRITO DE BAGUA – AMAZONAS",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-12068-10-9-2026-coen-indeci-1825-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-bagua-amazonas/",
+        "fecha": "2026-12-13T20:01"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO MONITOREO DE PELIGROS Y PERSPECTIVAS N°346 del 12-12-2026",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-monitoreo-de-peligros-y-perspectivas-n346-del-12-12-2026/",
-        "fecha": "2026-12-13T01:12"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17331 – 13/12/2026 / COEN-INDECI / 11:45 HORAS (Reporte N.º 3) LLUVIAS INTENSAS EN EL DISTRITO DE FERREÑAFE – LAMBAYEQUE",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16892-3-12-2026-coen-indeci-2200-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-ferrenafe-lambayeque/",
+        "fecha": "2026-12-13T19:57"
       },
       {
-        "titulo": "REPORTE PRELIMINAR N.° 1237 – 12/12/2026 / COEN – INDECI / 19:10 HORAS INCENDIO FORESTAL EN EL DISTRITO DE TOTOS – AYACUCHO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1237-12-12-2026-coen-indeci-1910-horas-incendio-forestal-en-el-distrito-de-totos-ayacucho/",
-        "fecha": "2026-12-13T01:07"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17330 – 13/12/2026 / COEN-INDECI / 11:20 HORAS (Reporte N.° 2) LLUVIAS INTENSAS EN EL DISTRITO DE CHOLÓN – HUÁNUCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1218-4-12-2026-coen-indeci-2355-horas-lluvias-intensas-en-el-distrito-de-cholon-huanuco/",
+        "fecha": "2026-12-13T19:54"
       },
       {
-        "titulo": "",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/326802/",
-        "fecha": "2026-12-13T00:02"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17328 – 13/12/2026 / COEN – INDECI / 10:15 HORAS (Reporte N.º 2) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE MÓRROPE – LAMBAYEQUE",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17224-10-12-2026-coen-indeci-2110-horas-reporte-n-1-inundacion-por-desborde-de-rio-en-el-distrito-de-morrope-lambayeque/",
+        "fecha": "2026-12-13T19:50"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-13T08:43:12Z"
+    "leido": "2026-12-14T01:03:41Z"
   },
   "escenario": {
     "vigente": true,
@@ -1907,12 +1906,108 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-13T08:43:15Z"
+    "leido": "2026-12-14T01:03:47Z"
   },
   "quebradas": {
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "distritos": {
-      "020201": {
+      "130202": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130401": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "060903": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "060412": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "060906": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130611": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020111": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130702": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200206": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020112": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "021105": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130705": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130701": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130102": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130104": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130105": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130106": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "010205": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "010402": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200208": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "010401": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "010403": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "160703": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "022004": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020203": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -1920,36 +2015,12 @@
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "020401": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020504": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020501": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020513": {
+      "020205": {
         "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020514": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020515": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020603": {
-        "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "020604": {
-        "nivel": 3,
+        "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "020601": {
@@ -1957,38 +2028,14 @@
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "020606": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020609": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020902": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "020903": {
+      "020607": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "020904": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020906": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020907": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020101": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020106": {
+      "022005": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -2000,87 +2047,19 @@
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "020109": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021102": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021101": {
+      "021004": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "021104": {
+      "021201": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "021105": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021202": {
+      "021205": {
         "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021203": {
-        "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "021206": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021208": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021209": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021210": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021502": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021501": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021506": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021508": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021511": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021702": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021703": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021704": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021705": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021707": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -2088,16 +2067,24 @@
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "021709": {
+      "021710": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "022001": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130110": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "022002": {
-        "nivel": 3,
+      "060503": {
+        "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "022005": {
-        "nivel": 3,
+      "060508": {
+        "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "022006": {
@@ -2108,23 +2095,175 @@
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "022001": {
+      "060810": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "022008": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "061108": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "021203": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "100604": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130208": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140307": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "021207": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "060412": {
+      "200210": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "160704": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "060418": {
+      "021208": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "060508": {
+      "200604": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "021702": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "061102": {
+      "010202": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200111": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "021703": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200114": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "131201": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200201": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140310": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200701": {
+        "nivel": 4,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200305": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "060807": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200407": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "010702": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020201": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020202": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020401": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020603": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020605": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020608": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140109": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020609": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020610": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "061109": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020611": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020102": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020101": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020106": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140110": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "020110": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140202": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140203": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -2136,35 +2275,31 @@
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130202": {
+      "140302": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130401": {
+      "100602": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130701": {
+      "022002": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "100603": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130102": {
+      "100601": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130106": {
+      "100605": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "130110": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140203": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140307": {
+      "100702": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -2172,39 +2307,83 @@
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "140310": {
+      "022003": {
+        "nivel": 3,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "060809": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200201": {
+      "061102": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "061106": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130402": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130503": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130108": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "130109": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "140304": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "160701": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200410": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "200204": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200202": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200207": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200206": {
-        "nivel": 3,
+      "200302": {
+        "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200210": {
-        "nivel": 4,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "200303": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200301": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200304": {
+      "250302": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200305": {
+      "200301": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "250301": {
+        "nivel": 2,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200304": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
@@ -2216,349 +2395,29 @@
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200407": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200111": {
-        "nivel": 4,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200114": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200604": {
-        "nivel": 4,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200703": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200701": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020202": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020203": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020205": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020502": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020505": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020509": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020510": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020511": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020602": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020605": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020607": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020608": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020610": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020611": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020802": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020804": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020901": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020905": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020102": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020103": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020104": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020105": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020110": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020111": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "020112": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021004": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021008": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021201": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021204": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021205": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021207": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021403": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021503": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021504": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021505": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021507": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021510": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021706": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021708": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021710": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021802": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021804": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "021805": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "022003": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "022004": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "022008": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "060503": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "061108": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "061109": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130208": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130402": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130702": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130705": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130104": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130105": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "130108": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140102": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140109": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140205": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140302": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "140304": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "150804": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "150906": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200202": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200203": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200205": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200207": {
-        "nivel": 4,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200208": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200302": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200306": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
       "200401": {
         "nivel": 2,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
-      "200406": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
-      "200410": {
-        "nivel": 2,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
-      },
       "200605": {
-        "nivel": 3,
-        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+        "nivel": 4,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       },
       "200601": {
         "nivel": 3,
         "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud moderada en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
+      },
+      "200703": {
+        "nivel": 4,
+        "texto": "Ante el pronóstico de lluvias es probable la activación de quebradas de magnitud extrema en las zonas identificadas o alrededor de las mismas, con posible afectación de la población bajo la influencia de las quebradas."
       }
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-13T08:43:17Z"
+    "leido": "2026-12-14T01:03:50Z"
   },
   "hidro": {
     "avisos": [
-      {
-        "estacion": "Pte. Simón Rodríguez",
-        "titulo": "Incremento del caudal del río chira - estación pte. simón rodríguez",
-        "nivel": "ROJO",
-        "fecha": "10-DEC-26",
-        "cuenca": "Cuenca Chira",
-        "lugar": "Amotape, Piura",
-        "lat": -4.8801,
-        "lon": -81.0216,
-        "recomendacion": "Se recomienda a la población tomar las precauciones correspondientes y evitar realizar actividades cercanas al río.",
-        "numero": 1905
-      },
       {
         "estacion": "Yurimaguas Dhn",
         "titulo": "Situación actual del nivel del río huallaga - estación yurimaguas dhn",
@@ -2585,7 +2444,7 @@
       },
       {
         "estacion": "Puchaca",
-        "titulo": "Situación actual del nivel del río la leche - estación puchaca",
+        "titulo": "Situacion actual del nivel del río la leche - estación puchaca",
         "nivel": "AMARILLO",
         "fecha": "12-DEC-26",
         "cuenca": "Cuenca Motupe",
@@ -2593,11 +2452,11 @@
         "lat": -6.37353,
         "lon": -79.46673,
         "recomendacion": "Se recomienda a la población tomar las precauciones correspondientes y evitar realizar actividades cercanas al río.",
-        "numero": 1917
+        "numero": 1919
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-13T08:43:18Z"
+    "leido": "2026-12-14T01:03:50Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -12013,7 +11872,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-13T08:43:19Z"
+    "leido": "2026-12-14T01:03:51Z"
   },
   "agua": {
     "total": 48,
@@ -12695,11 +12554,516 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-13T08:43:21Z"
+    "leido": "2026-12-13T08:43:21Z",
+    "atrasado": true
   },
   "incendios": {
-    "total": 346,
+    "total": 403,
     "lista": [
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57879,
+        "lon": -74.46099
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57843,
+        "lon": -74.46222
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57794,
+        "lon": -74.45669
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57763,
+        "lon": -74.45832
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57354,
+        "lon": -74.46497
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57303,
+        "lon": -74.46243
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.5726,
+        "lon": -74.46323
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57203,
+        "lon": -74.46044
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Talavera, Apurimac",
+        "distrito": "030216",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57723,
+        "lon": -73.41878
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Talavera, Apurimac",
+        "distrito": "030216",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57289,
+        "lon": -73.42117
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Talavera, Apurimac",
+        "distrito": "030216",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57215,
+        "lon": -73.41756
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52521,
+        "lon": -73.01727
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52384,
+        "lon": -73.02065
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52301,
+        "lon": -73.01662
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:21",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52195,
+        "lon": -73.01141
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.59776,
+        "lon": -71.35984
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.59649,
+        "lon": -71.35428
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.59327,
+        "lon": -71.35893
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.592,
+        "lon": -71.3532
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "San Cristobal, Moquegua",
+        "distrito": "180105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.62683,
+        "lon": -70.57746
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "14:19",
+        "lugar": "San Cristobal, Moquegua",
+        "distrito": "180105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.62626,
+        "lon": -70.57686
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "San Cristobal, Moquegua",
+        "distrito": "180105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.62848,
+        "lon": -70.57645
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52618,
+        "lon": -73.01966
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Huanipaca, Apurimac",
+        "distrito": "030105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.52287,
+        "lon": -73.02013
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57409,
+        "lon": -74.4649
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57246,
+        "lon": -74.46526
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.56906,
+        "lon": -74.46562
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.5775,
+        "lon": -74.46468
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57694,
+        "lon": -74.46079
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "13:23",
+        "lugar": "Colcabamba, Huancavelica",
+        "distrito": "090705",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.32491,
+        "lon": -74.71519
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "12:41",
+        "lugar": "San Cristobal, Moquegua",
+        "distrito": "180105",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.62604,
+        "lon": -70.57295
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Santiago De Chocorvos, Huancavelica",
+        "distrito": "090613",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.90347,
+        "lon": -75.30748
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Santiago De Chocorvos, Huancavelica",
+        "distrito": "090613",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.89919,
+        "lon": -75.30714
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.578,
+        "lon": -74.46329
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57753,
+        "lon": -74.46692
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57552,
+        "lon": -74.46114
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57498,
+        "lon": -74.46518
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57453,
+        "lon": -74.46852
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57386,
+        "lon": -74.46006
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57334,
+        "lon": -74.46418
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:48",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57077,
+        "lon": -74.46253
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:46",
+        "lugar": "Nueva Requena, Ucayali",
+        "distrito": "250106",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.12901,
+        "lon": -75.01082
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:46",
+        "lugar": "Nueva Requena, Ucayali",
+        "distrito": "250106",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.12551,
+        "lon": -75.00674
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:46",
+        "lugar": "Nueva Requena, Ucayali",
+        "distrito": "250106",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.12502,
+        "lon": -75.01023
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:46",
+        "lugar": "Padre Marquez, Loreto",
+        "distrito": "160603",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.08771,
+        "lon": -75.21454
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "01:46",
+        "lugar": "Padre Marquez, Loreto",
+        "distrito": "160603",
+        "cobertura": "Cobertura Forestal",
+        "lat": -7.80647,
+        "lon": -74.68199
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:52",
+        "lugar": "Santiago De Chocorvos, Huancavelica",
+        "distrito": "090613",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.90156,
+        "lon": -75.30855
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:52",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57535,
+        "lon": -74.46036
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:52",
+        "lugar": "Totos, Ayacucho",
+        "distrito": "050206",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.57458,
+        "lon": -74.4646
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:52",
+        "lugar": "Salamanca, Arequipa",
+        "distrito": "040607",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.52361,
+        "lon": -72.86666
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:52",
+        "lugar": "Nuñoa, Puno",
+        "distrito": "210806",
+        "cobertura": "Cobertura Forestal",
+        "lat": -14.61784,
+        "lon": -70.59292
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Nueva Requena, Ucayali",
+        "distrito": "250106",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.12638,
+        "lon": -75.00719
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Padre Marquez, Loreto",
+        "distrito": "160603",
+        "cobertura": "Cobertura Forestal",
+        "lat": -7.80377,
+        "lon": -74.67911
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Acoria, Huancavelica",
+        "distrito": "090103",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.54947,
+        "lon": -74.71423
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Acoria, Huancavelica",
+        "distrito": "090103",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.54585,
+        "lon": -74.70953
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Acoria, Huancavelica",
+        "distrito": "090103",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -12.54533,
+        "lon": -74.71244
+      },
       {
         "fecha": "2026-12-12",
         "hora": "19:40",
@@ -12915,514 +13279,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -12.61535,
         "lon": -76.18911
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61255,
-        "lon": -76.19325
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Chinchaypujio, Cusco",
-        "distrito": "080304",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.63446,
-        "lon": -72.34386
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Chinchaypujio, Cusco",
-        "distrito": "080304",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.63057,
-        "lon": -72.34529
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Colcabamba, Huancavelica",
-        "distrito": "090705",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.33043,
-        "lon": -74.71973
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Colcabamba, Huancavelica",
-        "distrito": "090705",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.32983,
-        "lon": -74.71614
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12957,
-        "lon": -75.007
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12585,
-        "lon": -75.00762
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.58883,
-        "lon": -74.46927
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.62317,
-        "lon": -76.21651
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.6226,
-        "lon": -76.21298
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.50632,
-        "lon": -73.56672
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.50061,
-        "lon": -73.557
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.4972,
-        "lon": -73.56114
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.49662,
-        "lon": -73.55768
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.19399,
-        "lon": -75.03905
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.19326,
-        "lon": -75.03457
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.08724,
-        "lon": -75.21502
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80915,
-        "lon": -74.68208
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80456,
-        "lon": -74.67801
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.77193,
-        "lon": -74.71726
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.76852,
-        "lon": -74.71599
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.90268,
-        "lon": -75.30135
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Viñac, Lima",
-        "distrito": "151032",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.87793,
-        "lon": -75.83118
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:45",
-        "lugar": "Viñac, Lima",
-        "distrito": "151032",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.87459,
-        "lon": -75.83214
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.6026,
-        "lon": -71.35545
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.5985,
-        "lon": -71.35603
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59783,
-        "lon": -71.35233
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59715,
-        "lon": -71.34857
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59574,
-        "lon": -71.34082
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59441,
-        "lon": -71.35667
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59374,
-        "lon": -71.35296
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59306,
-        "lon": -71.34921
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59236,
-        "lon": -71.34541
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59166,
-        "lon": -71.34152
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.58896,
-        "lon": -71.34985
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.53313,
-        "lon": -72.88031
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.52998,
-        "lon": -72.88458
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.52716,
-        "lon": -72.86846
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.52228,
-        "lon": -72.88512
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.54167,
-        "lon": -72.8623
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:42",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.54095,
-        "lon": -72.8582
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:30",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59188,
-        "lon": -71.35318
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:10",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80636,
-        "lon": -74.67695
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12754,
-        "lon": -75.00681
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Huancabamba, Pasco",
-        "distrito": "190303",
-        "cobertura": "Cobertura Forestal",
-        "lat": -10.24861,
-        "lon": -75.73758
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Huancabamba, Pasco",
-        "distrito": "190303",
-        "cobertura": "Cobertura Forestal",
-        "lat": -10.24832,
-        "lon": -75.73521
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Huancabamba, Pasco",
-        "distrito": "190303",
-        "cobertura": "Cobertura Forestal",
-        "lat": -10.24708,
-        "lon": -75.73737
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.5193,
-        "lon": -73.55448
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.51725,
-        "lon": -73.55661
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Masisea, Ucayali",
-        "distrito": "250104",
-        "cobertura": "Cobertura Forestal",
-        "lat": -9.5144,
-        "lon": -73.55518
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.81152,
-        "lon": -74.68033
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.8111,
-        "lon": -74.6772
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80635,
-        "lon": -74.68101
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80593,
-        "lon": -74.67786
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.77431,
-        "lon": -74.71696
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "13:02",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.7739,
-        "lon": -74.71378
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-13T08:43:23Z"
+    "leido": "2026-12-14T01:05:25Z"
   },
   "phisis": {
     "estaciones": [
@@ -15682,27 +15542,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-13T08:43:28Z"
+    "leido": "2026-12-14T01:05:27Z"
   },
   "dhn": {
-    "generado": "2026-12-12T14:12:16Z",
+    "generado": "2026-12-13T14:02:39Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.7871,
-      "tsm_fecha": "2026-12-11",
-      "atsm_actual": 6.3105,
-      "atsm_fecha": "2026-12-11",
+      "tsm_actual": 28.8475,
+      "tsm_fecha": "2026-12-12",
+      "atsm_actual": 6.3355,
+      "atsm_fecha": "2026-12-12",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.2561,
-        "dias": 11
+        "valor": 6.2627,
+        "dias": 12
       },
       "atsm": [
-        {
-          "fecha": "2026-10-13",
-          "valor": 5.569
-        },
         {
           "fecha": "2026-10-14",
           "valor": 5.6394
@@ -15938,24 +15794,24 @@
         {
           "fecha": "2026-12-11",
           "valor": 6.3105
+        },
+        {
+          "fecha": "2026-12-12",
+          "valor": 6.3355
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.0927,
-      "tsm_fecha": "2026-12-11",
-      "atsm_actual": 3.5038,
-      "atsm_fecha": "2026-12-11",
+      "tsm_actual": 30.0896,
+      "tsm_fecha": "2026-12-12",
+      "atsm_actual": 3.5,
+      "atsm_fecha": "2026-12-12",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.4783,
-        "dias": 11
+        "valor": 3.4802,
+        "dias": 12
       },
       "atsm": [
-        {
-          "fecha": "2026-10-13",
-          "valor": 3.1298
-        },
         {
           "fecha": "2026-10-14",
           "valor": 3.1697
@@ -16191,10 +16047,14 @@
         {
           "fecha": "2026-12-11",
           "valor": 3.5038
+        },
+        {
+          "fecha": "2026-12-12",
+          "valor": 3.5
         }
       ]
     },
-    "leido": "2026-12-13T08:43:29Z"
+    "leido": "2026-12-14T01:05:28Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16240,7 +16100,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-13T08:43:30Z"
+    "leido": "2026-12-14T01:05:29Z"
   },
   "enfen_docs": {
     "docs": [
