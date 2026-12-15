@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-15T01:25:44Z",
+  "actualizado": "2026-12-15T12:47:50Z",
   "fallas": [],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -12,41 +12,123 @@
   },
   "coen": {
     "dias": 7,
-    "total": 72,
+    "total": 87,
     "por_peligro": {
       "Lluvias intensas": 18,
-      "Incendios forestales": 13,
-      "Incendios urbanos": 13,
-      "Vientos fuertes": 9,
-      "Granizada": 6,
+      "Incendios urbanos": 15,
+      "Granizada": 15,
+      "Incendios forestales": 14,
+      "Vientos fuertes": 13,
       "Deslizamiento": 5,
-      "Huaico (flujo de detritos)": 3,
-      "Derrumbe de cerro": 3,
+      "Huaico (flujo de detritos)": 2,
+      "Derrumbe de cerro": 2,
+      "Colapso de estructura por agente climático": 1,
       "Inundaciones por saturación del suelo para drenaje (pluvial)": 1,
       "Inundaciones por desborde ríos (fluvial) ": 1
     },
     "por_region": {
-      "03": 9,
-      "05": 2,
+      "24": 2,
+      "11": 3,
+      "09": 14,
+      "03": 12,
+      "05": 3,
+      "15": 8,
       "18": 2,
-      "15": 7,
+      "02": 8,
       "04": 5,
       "19": 10,
       "12": 4,
-      "08": 3,
-      "24": 1,
-      "09": 6,
-      "20": 5,
+      "08": 4,
+      "20": 4,
       "13": 1,
-      "02": 9,
       "23": 1,
       "07": 1,
       "06": 1,
       "14": 1,
-      "11": 2,
       "10": 1
     },
     "ultimas": [
+      {
+        "fecha": "2026-12-14 23:14",
+        "peligro": "Colapso de estructura por agente climático",
+        "distrito": "240105",
+        "lugar": "San Jacinto, Tumbes, Tumbes",
+        "hechos": "Se produjo el colapso de estructura por agente climático, causando daños materiales (vivienda) en el sector de Santa Rosa, distrito de San Jacinto, provincia de Tumbes.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797308437278.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 20:15",
+        "peligro": "Incendios urbanos",
+        "distrito": "110505",
+        "lugar": "Paracas, Pisco, Ica",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sector de Pampa Hermosa, distrito de Paracas, provincia de Pisco",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797337326871.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 20:10",
+        "peligro": "Granizada",
+        "distrito": "090706",
+        "lugar": "Daniel Hernandez, Tayacaja, Huancavelica",
+        "hechos": "Se registró una granizada que ocasionó daños materiales (viviendas) en la localidad y distrito de Daniel Hernández, provincia de Tayacaja.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797320358072.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 18:00",
+        "peligro": "Vientos fuertes",
+        "distrito": "030605",
+        "lugar": "Ocobamba, Chincheros, Apurimac",
+        "hechos": "Se registraron vientos fuertes que causaron daños materiales (vivienda) en la localidad de Antabamba, distrito Ocobamba, provincia de Chincheros.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797309717344.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 17:30",
+        "peligro": "Granizada",
+        "distrito": "090208",
+        "lugar": "Rosario, Acobamba, Huancavelica",
+        "hechos": "Se registró una granizada que ocasionó daños materiales (viviendas) y daños a sectores diversos (producción agrícola) en diferentes localidades del distrito de Rosario, provincia de Acobamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797315240825.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 16:35",
+        "peligro": "Granizada",
+        "distrito": "090201",
+        "lugar": "Acobamba, Acobamba, Huancavelica",
+        "hechos": "Se registró una granizada que causó daños a sectores diversos (producción agrícola) en el centro poblado de Tres de Octubre, distrito y provincia de Acobamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797336157986.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 16:30",
+        "peligro": "Granizada",
+        "distrito": "030305",
+        "lugar": "Oropesa, Antabamba, Apurimac",
+        "hechos": "Se registró una granizada que causó daños a sectores diversos (producción agrícola) en los sectores Oropesa, Ancco, Huancaray, Totora, distrito de Oropesa, provincia de Antabamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797308837410.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 16:00",
+        "peligro": "Granizada",
+        "distrito": "090301",
+        "lugar": "Lircay, Angaraes, Huancavelica",
+        "hechos": "Se registró una granizada que causó daños materiales (viviendas) y daños a sectores diversos (producción agrícola y producción pecuaria) en las localidades de Carhuapata, Pampa del Carmen, Occopampa, Pampahuasi y Alto Común Cancha, distrito de Lircay, provincia de Angaraes.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797336675091.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 15:45",
+        "peligro": "Lluvias intensas",
+        "distrito": "051003",
+        "lugar": "Apongo, Victor Fajardo, Ayacucho",
+        "hechos": "A consecuencias de las lluvias intensas se registraron daños a diversos sectores (infraestructura de transporte) en el sector de Pampaccata, distrito de Apongo, provincia de Víctor Fajardo.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797302298751.pdf",
+        "sinpad": null
+      },
       {
         "fecha": "2026-12-14 15:45",
         "peligro": "Huaico (flujo de detritos)",
@@ -54,6 +136,15 @@
         "lugar": "Tumay Huaraca, Andahuaylas, Apurimac",
         "hechos": "A consecuencias de las lluvias intensas, se produjo un huaico que ocasionó daños a sectores diversos (apicultura), en el sector Chusicani, distrito de Tumay Huaraca, provincia de Andahuaylas.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797295002475.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 15:40",
+        "peligro": "Vientos fuertes",
+        "distrito": "090308",
+        "lugar": "Huayllay Grande, Angaraes, Huancavelica",
+        "hechos": "Se registró vientos fuertes que causaron daños materiales (vivienda) en la localidad y distrito de Huayllay Grande, provincia de Angaraes.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797337089212.pdf",
         "sinpad": null
       },
       {
@@ -66,6 +157,15 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-14 11:00",
+        "peligro": "Incendios urbanos",
+        "distrito": "150202",
+        "lugar": "Paramonga, Barranca, Lima",
+        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el sentamiento humano Señor de los Milagros, distrito de Paramonga, provincia de Barranca.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797312466591.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-14 08:45",
         "peligro": "Incendios forestales",
         "distrito": "180201",
@@ -75,12 +175,48 @@
         "sinpad": null
       },
       {
+        "fecha": "2026-12-14 07:02",
+        "peligro": "Granizada",
+        "distrito": "090203",
+        "lugar": "Anta, Acobamba, Huancavelica",
+        "hechos": "Se registró una granizada que causó daños materiales (viviendas) y daños a sectores diversos (producción agrícola) en los centros poblados de Patacancha, Vista Alegre, Anta y Casacancha, distrito de Anta, provincia de Acobamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797336467481.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 06:20",
+        "peligro": "Incendios forestales",
+        "distrito": "090703",
+        "lugar": "Acraquia, Tayacaja, Huancavelica",
+        "hechos": "Se registró un incendio forestal que ocasionó daños a sectores diversos (cobertura natural) en la localidad Flor de Pampa, distrito Acraquia, provincia de Tayacaja.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797333984336.pdf",
+        "sinpad": null
+      },
+      {
         "fecha": "2026-12-14 06:00",
         "peligro": "Incendios forestales",
         "distrito": "030205",
         "lugar": "Huancaray, Andahuaylas, Apurimac",
         "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural) en la localidad de Pampamarca, distrito de Huancaray, provincia de Andahuaylas.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797290935907.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 05:00",
+        "peligro": "Vientos fuertes",
+        "distrito": "021603",
+        "lugar": "Parobamba, Pomabamba, Ancash",
+        "hechos": "Se registró vientos fuertes que causaron daños materiales (vivienda) en el centro poblado de Jocosbamba, distrito de Parobamba, provincia de Pomabamba.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797311857879.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-14 04:30",
+        "peligro": "Granizada",
+        "distrito": "090302",
+        "lugar": "Anchonga, Angaraes, Huancavelica",
+        "hechos": "Se registró una granizada que causó daños materiales (viviendas) y daños a sectores diversos (producción agrícola) en diferentes centros poblados del distrito de Anchonga, provincia de Angaraes",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797312094924.pdf",
         "sinpad": null
       },
       {
@@ -108,6 +244,15 @@
         "lugar": "Jacobo Hunter, Arequipa, Arequipa",
         "hechos": "Se registró un incendio urbano originado por la explosión de un balón de gas, que ocasionó daños a la salud de las personas y daños materiales (vivienda) ubicada en el sector 13 de Agosto, distrito de Jacobo Hunter, provincia de Arequipa.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797294769235.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-13 19:00",
+        "peligro": "Vientos fuertes",
+        "distrito": "030710",
+        "lugar": "Santa Rosa, Grau, Apurimac",
+        "hechos": "Se registraron vientos fuertes que causaron daños materiales (viviendas) en los sectores de Maranserayoc y Chirrirqui, distrito de Santa Rosa, provincia de Grau.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797311473774.pdf",
         "sinpad": null
       },
       {
@@ -152,7 +297,7 @@
         "distrito": "080910",
         "lugar": "Pichari, La Convencion, Cusco",
         "hechos": "Se registra un incendio forestal que ocasiona daños a sectores diversos (cobertura natural) en el distrito de Pichari, provincia de La Convención.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797212820766.pdf",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797310470061.pdf",
         "sinpad": null
       },
       {
@@ -180,6 +325,24 @@
         "lugar": "Villa Rica, Oxapampa, Pasco",
         "hechos": "A consecuencia de las lluvias intensas, se produjo un derrumbe de cerro que ocasionó daños materiales (infraestructura de transporte ) en el sector de Puente Paucartambo, distrito de Villa Rica, provincia de Oxapampa",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797165413122.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-12 14:00",
+        "peligro": "Granizada",
+        "distrito": "081201",
+        "lugar": "Urcos, Quispicanchi, Cusco",
+        "hechos": "Se registró una granizada que ocasionó daños a sectores diversos (agricultura) en el sector Ccatacamara, distrito de Urcos, provincia de Quispicanchi.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797314899655.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-12 14:00",
+        "peligro": "Granizada",
+        "distrito": "080407",
+        "lugar": "Taray, Calca, Cusco",
+        "hechos": "Se registró una granizada que ocasionó daños a sectores diversos (agricultura) en el sector Huancalle Huatta Picol, distrito de Taray, provincia de Calca.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797320094960.pdf",
         "sinpad": null
       },
       {
@@ -230,1683 +393,1744 @@
       {
         "fecha": "2026-12-11 17:30",
         "peligro": "Lluvias intensas",
+        "distrito": null,
+        "lugar": ", Pasco, Pasco",
+        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas e infraestructura de hospital) en el sector de nueva esperanza, Calle lima, Marques, Circunvalación Tupac Amaru, Uliachin, Cercado en el distrito de Chaupimarca, Provincia de Pasco.",
+        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797308015610.pdf",
+        "sinpad": null
+      },
+      {
+        "fecha": "2026-12-11 17:30",
+        "peligro": "Lluvias intensas",
         "distrito": "190101",
         "lugar": "Chaupimarca, Pasco, Pasco",
         "hechos": "11/12/2026 17:30 horas Se registró lluvias intensas que causó daños materiales (viviendas e infraestructura de salud) en diferentes sectores del distrito de Chaupimarca, provincia de Pasco.",
         "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797109864828.pdf",
         "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 16:30",
-        "peligro": "Granizada",
-        "distrito": "080407",
-        "lugar": "Taray, Calca, Cusco",
-        "hechos": "Se registró una granizada que causó daños a medios de vida (agricultura) en las comunidades Huancalle, Huatta y Picol, distrito de Taray, provincia de Calca.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797218669913.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 16:22",
-        "peligro": "Incendios urbanos",
-        "distrito": "150140",
-        "lugar": "Santiago De Surco, Lima, Lima",
-        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (viviendas), en el pasaje Los Aquijes cruce con la avenida Franklin D. Roosevelt, distrito de Santiago de Surco, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797077126790.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 15:00",
-        "peligro": "Granizada",
-        "distrito": "090110",
-        "lugar": "Manta, Huancavelica, Huancavelica",
-        "hechos": "Se registró una granizada que causó daños a la producción agrícola (cultivos) en las comunidades de Ccollpa, San Luis, Ccorisotoq y Santa Rosa, distrito de Manta, provincia de Huancavelica.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797209636166.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 12:30",
-        "peligro": "Lluvias intensas",
-        "distrito": "090718",
-        "lugar": "Tintay Puncu, Tayacaja, Huancavelica",
-        "hechos": "A consecuencia de las lluvias intensas se registraron daños materiales (viviendas) y daños a la producción agrícola (cultivos) en la localidad de Sune Grande, distrito de Tintay Puncu, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164089262.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 12:30",
-        "peligro": "Vientos fuertes",
-        "distrito": "090721",
-        "lugar": "Roble, Tayacaja, Huancavelica",
-        "hechos": "Se registraron vientos fuertes que causaron daños materiales (viviendas) en el centro poblado de Huallhuapampa, distrito de Roble, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797126463901.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 12:11",
-        "peligro": "Lluvias intensas",
-        "distrito": "120209",
-        "lugar": "Mariscal Castilla, Concepcion, Junin",
-        "hechos": "Se registraron lluvias intensas, que causaron daños materiales (viviendas) en la localidad de La Unión Condorbamba, distrito de Mariscal Castilla, provincia de Concepción.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797053001307.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 11:32",
-        "peligro": "Incendios urbanos",
-        "distrito": "150112",
-        "lugar": "Independencia, Lima, Lima",
-        "hechos": "Se registró un incendio urbano que ocasionó daños materiales (local comercial) en la avenida Los Pinos cruce con la calle Las Viñas, distrito de Independencia, provincia de Lima.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797191884890.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 11:30",
-        "peligro": "Vientos fuertes",
-        "distrito": "090725",
-        "lugar": "Cochabamba, Tayacaja, Huancavelica",
-        "hechos": "Se registraron vientos fuertes que causaron daños a las infraestructuras de las viviendas en la localidad y distrito de Cochabamba, provincia de Tayacaja.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164013582.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 11:00",
-        "peligro": "Incendios forestales",
-        "distrito": "030702",
-        "lugar": "Curpahuasi, Grau, Apurimac",
-        "hechos": "Se registra un incendio forestal que causa daños a sectores diversos (cobertura natural) en el sector de Tutorayoc, distrito de Curpahuasi, provincia de Grau",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797220413906.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 11:00",
-        "peligro": "Incendios forestales",
-        "distrito": "030107",
-        "lugar": "Pichirhua, Abancay, Apurimac",
-        "hechos": "Se registró un incendio forestal que ocasionó daños a sectores diversos (cobertura natural) y vivienda, en el sector de Accopampa, distrito de Pichirhua , provincia de Abancay.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797107910888.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 11:00",
-        "peligro": "Granizada",
-        "distrito": "190109",
-        "lugar": "Simon Bolivar, Pasco, Pasco",
-        "hechos": "Se registró granizada que ocasionó daños materiales (viviendas) en la comunidad campesina de Pacoyán, distrito de Simón Bolívar, provincia de Pasco.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797048287370.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 10:00",
-        "peligro": "Incendios forestales",
-        "distrito": "120704",
-        "lugar": "Huasahuasi, Tarma, Junin",
-        "hechos": "Se registró un incendio forestal que causó daños diversos (cobertura natural), en el Sector Hualacsha, Centro Poblado Huasahuasi, distrito de Huasahuasi, provincia de Tarma.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797038843579.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 06:30",
-        "peligro": "Deslizamiento",
-        "distrito": "120302",
-        "lugar": "Perene, Chanchamayo, Junin",
-        "hechos": "A consecuencia de las lluvias intensas, se produjo un deslizamiento, causando daños materiales a la infraestructura vial de la plataforma de carretera en Sector Puerto Inca Km 48 + 000 en el tramo Perené – Yurinaki, centro poblado de Yurinaki, distrito de Perené, provincia de Chanchamayo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797028770249.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 04:00",
-        "peligro": "Deslizamiento",
-        "distrito": "200208",
-        "lugar": "Sapillica, Ayabaca, Piura",
-        "hechos": "Se produjo un deslizamiento de tierra y rocas que causó daños a la vida y a la salud de las personas, daños materiales (viviendas) y sectores diversos (agricultura) en el caserío Pampa Verde, en el distrito de Sapillica, provincia de Ayabaca.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797291247501.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-11 04:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "130704",
-        "lugar": "Pacasmayo, Pacasmayo, La Libertad",
-        "hechos": "Se registraron lluvias intensas que ocasionaron daños materiales (viviendas e infraestructura de transporte) en el distrito, provincia de Pacasmayo.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797027926611.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-10 20:00",
-        "peligro": "Inundaciones por saturación del suelo para drenaje (pluvial)",
-        "distrito": "200601",
-        "lugar": "Sullana, Sullana, Piura",
-        "hechos": "A consecuencia de las lluvias intensas se produjo el incremento del caudal de las quebradas Cieneguilla y Cola del Alacrán y el posterior desborde del Canal Vía que causó daños materiales (viviendas, infraestructura de transporte) en el distrito de Sullana, provincia de Sullana.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797132256745.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-10 19:30",
-        "peligro": "Vientos fuertes",
-        "distrito": "021601",
-        "lugar": "Pomabamba, Pomabamba, Ancash",
-        "hechos": "Se registraron vientos fuertes que causaron daños materiales (vivienda) en el centro poblado, distrito y provincia de Pomabamba.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797164429628.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-10 19:23",
-        "peligro": "Incendios urbanos",
-        "distrito": "230104",
-        "lugar": "Ciudad Nueva, Tacna, Tacna",
-        "hechos": "Se registró un incendio urbano que causó daños materiales (vivienda) en el distrito de Ciudad Nueva, provincia de Tacna.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797051573483.pdf",
-        "sinpad": null
-      },
-      {
-        "fecha": "2026-12-10 19:00",
-        "peligro": "Lluvias intensas",
-        "distrito": "190305",
-        "lugar": "Pozuzo, Oxapampa, Pasco",
-        "hechos": "A consecuencias de las lluvias intensas se produjo un huaico y deslizamiento que ocasionó daños materiales (infraestructura de transporte en 4 tramos), en los caseríos de Santa Miguel, Alto Lagarto, Huariño y Santa Rosa, Distrito de Pozuzo, Provincia de Oxapampa.",
-        "pdf": "https://coen.indeci.gob.pe/api/v2/mer/files/view?key=mer/2026/11/1797030801699.pdf",
-        "sinpad": null
       }
     ],
-    "sin_cruce": 1,
+    "sin_cruce": 2,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-15T01:25:45Z"
+    "leido": "2026-12-15T12:47:51Z"
   },
   "indeci_rss": {
     "reportes": [
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N° 520-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n-520-2026-indeci-coen/",
-        "fecha": "2026-12-15T00:15"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17438 – 15/12/2026/ COEN – INDECI / 07:20 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE PARACAS – ICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17438-15-12-2026-coen-indeci-0720-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-paracas-ica/",
+        "fecha": "2026-12-15T12:32"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO DE AVISO METEOROLÓGICO N° 519-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-de-aviso-meteorologico-n-519-2026-indeci-coen/",
-        "fecha": "2026-12-15T00:13"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17437 – 15/12/2026 / COEN – INDECI / 07:14 HORAS (Reporte N.° 1) VIENTOS FUERTES EN EL DISTRITO DE HUAYLLAY GRANDE – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17437-15-12-2026-coen-indeci-0714-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-huayllay-grande-huancavelica/",
+        "fecha": "2026-12-15T12:28"
       },
       {
-        "titulo": "INFORME DE EMERGENCIA N.° 2701 – 14/12/2026 / COEN-INDECI / 19:05 HORAS (Informe N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE CHONTALI – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16943-23-11-2026-coen-indeci-1730-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-chontali-cajamarca/",
-        "fecha": "2026-12-15T00:08"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17436- 15/12/2026 / COEN-INDECI / 07:12 HORAS (Reporte N.°2) LLUVIAS INTENSAS EN EL DISTRITO DE TINTAY PUNCU – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1230-11-12-2026-coen-indeci-1825-horas-lluvias-intensas-en-el-distrito-de-tintay-puncu-huancavelica/",
+        "fecha": "2026-12-15T12:18"
       },
       {
-        "titulo": "INFORME DE EMERGENCIA N.º 2700 – 14/12/2026 / COEN – INDECI / 18:10 HORAS (Informe N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE LLAMA – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16945-23-11-2026-coen-indeci-1745-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-llama-cajamarca/",
-        "fecha": "2026-12-15T00:06"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17435 – 15/12/2026 / COEN – INDECI / 07:10 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE LIRCAY – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17435-15-12-2026-coen-indeci-0710-horas-reporte-n-1-granizada-en-el-distrito-de-lircay-huancavelica/",
+        "fecha": "2026-12-15T12:15"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17400 – 14/12/2026 / COEN-INDECI / 18:55 HORAS (Reporte N.° 3) LLUVIAS INTENSAS EN EL DISTRITO DE COCHABAMBA – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16395-24-11-2026-coen-indeci-1935-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-cochabamba-cajamarca/",
-        "fecha": "2026-12-15T00:02"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17434 – 15/12/2026 / COEN – INDECI / 07:02 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE ANTA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17434-15-12-2026-coen-indeci-0702-horas-reporte-n-1-granizada-en-el-distrito-de-anta-huancavelica/",
+        "fecha": "2026-12-15T12:11"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17399 – 14/12//2026 / COEN-INDECI / 18:50 HORAS (Reporte N.º 2) DESLIZAMIENTO EN EL DISTRITO DEL MANU – MADRE DE DIOS",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17277-11-12-2026-coen-indeci-2315-horas-reporte-n-o-1-deslizamiento-en-el-distrito-del-manu-madre-de-dios/",
-        "fecha": "2026-12-15T00:00"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17433 – 15/12/2026 / COEN – INDECI / 07:00 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE ACOBAMBA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17433-15-12-2026-coen-indeci-0700-horas-reporte-n-1-granizada-en-el-distrito-de-acobamba-huancavelica/",
+        "fecha": "2026-12-15T12:07"
       },
       {
-        "titulo": "BOLETÍN INFORMATIVO SÍSMICO NACIONAL N° 863-2026-INDECI/COEN",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/boletin-informativo-sismico-nacional-n-863-2026-indeci-coen/",
-        "fecha": "2026-12-14T23:47"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17432 – 15/12/2026 / COEN-INDECI / 06:50 HORAS (Reporte N° 4) OLEAJE ANÓMALO EN EL DISTRITO DE SAN BARTOLO – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16372-24-11-2026-coen-indeci-0745-horas-reporte-n-1-oleaje-anomalo-en-el-distrito-de-san-bartolo-lima/",
+        "fecha": "2026-12-15T12:04"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17398 – 14/12/2026 / COEN – INDECI / 18:40 HORAS (Reporte N.° 3) DESLIZAMIENTO EN EL DISTRITO DE TANTARICA – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16473-25-11-2026-coen-indeci-2120-horas-reporte-n-1-deslizamiento-en-el-distrito-de-tantarica-cajamarca/",
-        "fecha": "2026-12-14T23:47"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17431 – 15/12/2026 / COEN – INDECI / 06:50 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE SAN JUAN DEL ORO – PUNO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16889-3-12-2026-coen-indeci-2115-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-san-juan-del-oro-puno/",
+        "fecha": "2026-12-15T11:56"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17397 – 14/12/2026 / COEN – INDECI /18:30 HORAS (Reporte N.° 9) DESLIZAMIENTO EN EL DISTRITO DE SAPILLICA – PIURA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17249-11-12-2026-coen-indeci-1245-horas-reporte-n-1-deslizamiento-en-el-distrito-de-sapillica-piura/",
-        "fecha": "2026-12-14T23:38"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17430 – 15/12/2026/ COEN – INDECI / 06:45 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE MANCOS – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16585-27-11-2026-coen-indeci-2040-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-mancos-ancash/",
+        "fecha": "2026-12-15T11:52"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17396 – 14/12/2026 / COEN – INDECI / 18:30 HORAS (Reporte N.° 1) INCENDIO FORESTAL EN EL DISTRITO DE HUANCARAY – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1240-14-12-2026-coen-indeci-1245-horas-incendio-forestal-en-el-distrito-de-huancaray-apurimac/",
-        "fecha": "2026-12-14T23:34"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17429 – 15/12/2026/ COEN – INDECI / 06:40 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE MANCOS – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16569-27-11-2026-coen-indeci-1720-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-mancos-ancash/",
+        "fecha": "2026-12-15T11:48"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17395 – 14/12/2026 / COEN-INDECI / 18:15 HORAS (Reporte N.º 1) LLUVIAS INTENSAS EN EL DISTRITO DE ANCO – AYACUCHO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17395-14-12-2026-coen-indeci-1815-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-anco-ayacucho/",
-        "fecha": "2026-12-14T23:29"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17428 – 15/12/2026 / COEN – INDECI / 06:30 HORAS (Reporte N.º 2) INCENDIO URBANO EN EL DISTRITO DE PUENTE PIEDRA – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17050-7-12-2026-coen-indeci-0720-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-puente-piedra-lima/",
+        "fecha": "2026-12-15T11:43"
       },
       {
-        "titulo": "INFORME DE EMERGENCIA N.° 2699 – 14/12/2026 / COEN-INDECI / 17:15 HORAS (Informe N.º 1) INCENDIO URBANO EN EL DISTRITO DE PUERTO BERMÚDEZ – PASCO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17140-8-12-2026-coen-indeci-1742-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-puerto-bermudez-pasco/",
-        "fecha": "2026-12-14T23:20"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17427 – 15/12/2026 / COEN – INDECI / 06:20 HORAS (Reporte N° 1) INCENDIO FORESTAL EN EL DISTRITO DE ACRAQUIA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17427-15-12-2026-coen-indeci-0620-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-acraquia-huancavelica/",
+        "fecha": "2026-12-15T11:32"
       },
       {
-        "titulo": "INFORME DE EMERGENCIA N.° 2698 – 14/12/2026 / COEN-INDECI / 16:00 HORAS (Informe N.º 2) VIENTOS FUERTES EN EL DISTRITO DE CONDEBAMBA – CAJAMARCA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16339-23-11-2026-coen-indeci-1630-horas-reporte-n-o-1-vientos-fuertes-en-el-distrito-de-condebamba-cajamarca/",
-        "fecha": "2026-12-14T23:12"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17426 – 15/12/2026/ COEN – INDECI / 06:20 HORAS (Reporte N.º 2) HUAICO EN EL DISTRITO DE HUASTA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16572-27-11-2026-coen-indeci-1800-horas-reporte-n-o-1-huaico-en-el-distrito-de-huasta-ancash/",
+        "fecha": "2026-12-15T11:24"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17394 – 14/12/2026 / COEN-INDECI / 18:10 HORAS (Reporte N.° 3) INCENDIO FORESTAL EN EL DISTRITO DE CIRCA – APURÍMAC",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17184-9-12-2026-coen-indeci-2135-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-circa-apurimac/",
-        "fecha": "2026-12-14T23:08"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17425 – 15/12/2026 / COEN – INDECI / 06:13 HORAS (Reporte N° 2) GRANIZADA EN EL DISTRITO DE RECUAY- ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16657-29-11-2026-coen-indeci-0630-horas-reporte-n-1-granizada-en-el-distrito-de-recuay-ancash/",
+        "fecha": "2026-12-15T11:20"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-15T01:25:46Z"
+    "leido": "2026-12-15T12:47:52Z"
   },
   "escenario": {
     "vigente": true,
     "escenarios": [
       {
-        "id": "1158",
-        "inicio_vigencia": "2026-12-12 00:59:41",
-        "fin_vigencia": "2026-12-14 23:59:41",
-        "ambito": "COSTA NORTE Y SIERRA NORTE Y CENTRO",
-        "distritos": 218
+        "id": "1160",
+        "inicio_vigencia": "2026-12-15 00:00:57",
+        "fin_vigencia": "2026-12-17 23:59:57",
+        "ambito": "COSTA Y SIERRA NORTE Y CENTRO",
+        "distritos": 138
       },
       {
-        "id": "1159",
-        "inicio_vigencia": "2026-12-12 00:00:57",
-        "fin_vigencia": "2026-12-14 23:59:57",
-        "ambito": "COSTA CENTRO Y SUR",
-        "distritos": 24
+        "id": "1161",
+        "inicio_vigencia": "2026-12-15 00:00:53",
+        "fin_vigencia": "2026-12-17 23:59:53",
+        "ambito": "COSTA Y SIERRA NORTE Y CENTRO ",
+        "distritos": 273
+      },
+      {
+        "id": "1162",
+        "inicio_vigencia": "2026-12-15 00:00:06",
+        "fin_vigencia": "2026-12-17 23:59:06",
+        "ambito": "COSTA CENTRO Y SUR ",
+        "distritos": 25
       }
     ],
     "resumen": {
       "MA": {
-        "distritos": 123,
-        "poblacion": 933099,
-        "vivienda": 263335
+        "distritos": 131,
+        "poblacion": 1041327,
+        "vivienda": 299394
       },
       "A": {
-        "distritos": 66,
-        "poblacion": 1435455,
-        "vivienda": 373847
+        "distritos": 80,
+        "poblacion": 1770307,
+        "vivienda": 458957
       },
       "M": {
-        "distritos": 41,
-        "poblacion": 878247,
-        "vivienda": 226653
+        "distritos": 55,
+        "poblacion": 1507064,
+        "vivienda": 376293
       }
     },
     "distritos": {
-      "020101": {
-        "nivel": "A",
-        "poblacion": 60896,
-        "vivienda": 14093,
-        "escenario": "1158"
-      },
-      "020105": {
-        "nivel": "A",
-        "poblacion": 76088,
-        "vivienda": 19637,
-        "escenario": "1158"
-      },
-      "020106": {
-        "nivel": "A",
-        "poblacion": 4781,
-        "vivienda": 1340,
-        "escenario": "1158"
-      },
-      "020108": {
-        "nivel": "MA",
-        "poblacion": 2351,
-        "vivienda": 704,
-        "escenario": "1158"
-      },
-      "020112": {
-        "nivel": "A",
-        "poblacion": 6338,
-        "vivienda": 1775,
-        "escenario": "1158"
-      },
-      "020601": {
-        "nivel": "A",
-        "poblacion": 15122,
-        "vivienda": 4183,
-        "escenario": "1158"
-      },
-      "020602": {
-        "nivel": "A",
-        "poblacion": 2472,
-        "vivienda": 723,
-        "escenario": "1158"
-      },
-      "020603": {
-        "nivel": "MA",
-        "poblacion": 1431,
-        "vivienda": 479,
-        "escenario": "1158"
-      },
-      "020604": {
-        "nivel": "MA",
-        "poblacion": 2365,
-        "vivienda": 728,
-        "escenario": "1158"
-      },
-      "020605": {
-        "nivel": "A",
-        "poblacion": 1469,
-        "vivienda": 465,
-        "escenario": "1158"
-      },
-      "020606": {
-        "nivel": "MA",
-        "poblacion": 9478,
-        "vivienda": 2651,
-        "escenario": "1158"
-      },
-      "020607": {
-        "nivel": "MA",
-        "poblacion": 1381,
-        "vivienda": 423,
-        "escenario": "1158"
-      },
-      "020608": {
-        "nivel": "MA",
-        "poblacion": 2350,
-        "vivienda": 695,
-        "escenario": "1158"
-      },
-      "020609": {
-        "nivel": "MA",
-        "poblacion": 2789,
-        "vivienda": 904,
-        "escenario": "1158"
-      },
-      "020610": {
-        "nivel": "A",
-        "poblacion": 3335,
-        "vivienda": 925,
-        "escenario": "1158"
-      },
-      "020611": {
-        "nivel": "A",
-        "poblacion": 2992,
-        "vivienda": 827,
-        "escenario": "1158"
-      },
-      "020901": {
-        "nivel": "MA",
-        "poblacion": 1677,
-        "vivienda": 471,
-        "escenario": "1158"
-      },
-      "020903": {
-        "nivel": "MA",
-        "poblacion": 445,
-        "vivienda": 122,
-        "escenario": "1158"
-      },
-      "020905": {
-        "nivel": "A",
-        "poblacion": 1026,
-        "vivienda": 306,
-        "escenario": "1158"
-      },
-      "020906": {
-        "nivel": "M",
-        "poblacion": 634,
-        "vivienda": 216,
-        "escenario": "1158"
-      },
-      "020907": {
-        "nivel": "A",
-        "poblacion": 693,
-        "vivienda": 135,
-        "escenario": "1158"
-      },
-      "021201": {
-        "nivel": "A",
-        "poblacion": 24128,
-        "vivienda": 6449,
-        "escenario": "1158"
-      },
-      "021202": {
-        "nivel": "A",
-        "poblacion": 960,
-        "vivienda": 328,
-        "escenario": "1158"
-      },
-      "021203": {
-        "nivel": "MA",
-        "poblacion": 1344,
-        "vivienda": 364,
-        "escenario": "1158"
-      },
-      "021204": {
-        "nivel": "A",
-        "poblacion": 1614,
-        "vivienda": 635,
-        "escenario": "1158"
-      },
-      "021205": {
-        "nivel": "MA",
-        "poblacion": 1849,
-        "vivienda": 553,
-        "escenario": "1158"
-      },
-      "021207": {
-        "nivel": "MA",
-        "poblacion": 6371,
-        "vivienda": 1808,
-        "escenario": "1158"
-      },
-      "021208": {
-        "nivel": "MA",
-        "poblacion": 4229,
-        "vivienda": 1222,
-        "escenario": "1158"
-      },
-      "021209": {
-        "nivel": "MA",
-        "poblacion": 1055,
-        "vivienda": 359,
-        "escenario": "1158"
-      },
-      "021210": {
-        "nivel": "MA",
-        "poblacion": 1980,
-        "vivienda": 564,
-        "escenario": "1158"
-      },
-      "021501": {
-        "nivel": "M",
-        "poblacion": 2445,
-        "vivienda": 658,
-        "escenario": "1158"
-      },
-      "021502": {
-        "nivel": "A",
-        "poblacion": 986,
-        "vivienda": 272,
-        "escenario": "1158"
-      },
-      "021504": {
-        "nivel": "A",
-        "poblacion": 523,
-        "vivienda": 147,
-        "escenario": "1158"
-      },
-      "021505": {
-        "nivel": "M",
-        "poblacion": 1001,
-        "vivienda": 285,
-        "escenario": "1158"
-      },
-      "021507": {
-        "nivel": "MA",
-        "poblacion": 597,
-        "vivienda": 155,
-        "escenario": "1158"
-      },
-      "021508": {
-        "nivel": "MA",
-        "poblacion": 2364,
-        "vivienda": 676,
-        "escenario": "1158"
-      },
-      "021510": {
-        "nivel": "A",
-        "poblacion": 1026,
-        "vivienda": 305,
-        "escenario": "1158"
-      },
-      "021511": {
-        "nivel": "MA",
-        "poblacion": 2673,
-        "vivienda": 774,
-        "escenario": "1158"
-      },
-      "021701": {
-        "nivel": "M",
-        "poblacion": 4406,
-        "vivienda": 1299,
-        "escenario": "1158"
-      },
-      "022001": {
-        "nivel": "MA",
-        "poblacion": 20070,
-        "vivienda": 5495,
-        "escenario": "1158"
-      },
-      "022002": {
-        "nivel": "A",
-        "poblacion": 1674,
-        "vivienda": 470,
-        "escenario": "1158"
-      },
-      "022003": {
-        "nivel": "A",
-        "poblacion": 6336,
-        "vivienda": 1976,
-        "escenario": "1158"
-      },
-      "022004": {
-        "nivel": "A",
-        "poblacion": 1343,
-        "vivienda": 372,
-        "escenario": "1158"
-      },
-      "022006": {
-        "nivel": "MA",
-        "poblacion": 2657,
-        "vivienda": 761,
-        "escenario": "1158"
-      },
-      "022007": {
-        "nivel": "A",
-        "poblacion": 1840,
-        "vivienda": 493,
-        "escenario": "1158"
-      },
-      "060101": {
-        "nivel": "A",
-        "poblacion": 218741,
-        "vivienda": 51111,
-        "escenario": "1158"
-      },
-      "060102": {
-        "nivel": "MA",
-        "poblacion": 7939,
-        "vivienda": 2377,
-        "escenario": "1158"
-      },
-      "060103": {
-        "nivel": "MA",
-        "poblacion": 3660,
-        "vivienda": 1023,
-        "escenario": "1158"
-      },
-      "060104": {
-        "nivel": "MA",
-        "poblacion": 6760,
-        "vivienda": 1839,
-        "escenario": "1158"
-      },
-      "060105": {
-        "nivel": "A",
-        "poblacion": 19175,
-        "vivienda": 5947,
-        "escenario": "1158"
-      },
-      "060106": {
-        "nivel": "MA",
-        "poblacion": 15020,
-        "vivienda": 4067,
-        "escenario": "1158"
-      },
-      "060109": {
-        "nivel": "MA",
-        "poblacion": 8271,
-        "vivienda": 2393,
-        "escenario": "1158"
-      },
-      "060112": {
-        "nivel": "MA",
-        "poblacion": 4343,
-        "vivienda": 1273,
-        "escenario": "1158"
-      },
-      "060202": {
-        "nivel": "MA",
-        "poblacion": 23524,
-        "vivienda": 5771,
-        "escenario": "1158"
-      },
-      "060401": {
-        "nivel": "A",
-        "poblacion": 47279,
-        "vivienda": 13424,
-        "escenario": "1158"
-      },
-      "060407": {
-        "nivel": "MA",
-        "poblacion": 5546,
-        "vivienda": 1735,
-        "escenario": "1158"
-      },
-      "060409": {
-        "nivel": "MA",
-        "poblacion": 7972,
-        "vivienda": 2468,
-        "escenario": "1158"
-      },
-      "060410": {
-        "nivel": "MA",
-        "poblacion": 11093,
-        "vivienda": 3544,
-        "escenario": "1158"
-      },
       "060411": {
         "nivel": "MA",
         "poblacion": 7075,
         "vivienda": 2264,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060412": {
         "nivel": "MA",
         "poblacion": 3203,
         "vivienda": 900,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "060415": {
+        "nivel": "MA",
+        "poblacion": 8023,
+        "vivienda": 2300,
+        "escenario": "1161"
       },
       "060416": {
         "nivel": "MA",
         "poblacion": 958,
         "vivienda": 316,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060418": {
         "nivel": "MA",
         "poblacion": 859,
         "vivienda": 312,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060501": {
         "nivel": "MA",
         "poblacion": 7461,
         "vivienda": 2181,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060502": {
         "nivel": "MA",
         "poblacion": 2635,
         "vivienda": 798,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060503": {
         "nivel": "MA",
         "poblacion": 1338,
         "vivienda": 440,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060504": {
         "nivel": "MA",
         "poblacion": 2679,
         "vivienda": 869,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060505": {
         "nivel": "MA",
         "poblacion": 3399,
         "vivienda": 1037,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060506": {
         "nivel": "MA",
         "poblacion": 994,
         "vivienda": 309,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060507": {
         "nivel": "MA",
         "poblacion": 2461,
         "vivienda": 874,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "060508": {
         "nivel": "A",
         "poblacion": 6726,
         "vivienda": 2231,
-        "escenario": "1158"
-      },
-      "060601": {
-        "nivel": "MA",
-        "poblacion": 50905,
-        "vivienda": 15430,
-        "escenario": "1158"
-      },
-      "060702": {
-        "nivel": "MA",
-        "poblacion": 2920,
-        "vivienda": 848,
-        "escenario": "1158"
-      },
-      "060703": {
-        "nivel": "MA",
-        "poblacion": 15111,
-        "vivienda": 4223,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061101": {
         "nivel": "MA",
         "poblacion": 13432,
         "vivienda": 4394,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061102": {
         "nivel": "MA",
         "poblacion": 1319,
         "vivienda": 462,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "061103": {
         "nivel": "MA",
         "poblacion": 4094,
         "vivienda": 1306,
-        "escenario": "1158"
-      },
-      "061104": {
-        "nivel": "MA",
-        "poblacion": 2747,
-        "vivienda": 857,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061105": {
         "nivel": "MA",
         "poblacion": 1627,
         "vivienda": 543,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061106": {
         "nivel": "MA",
         "poblacion": 2165,
         "vivienda": 766,
-        "escenario": "1158"
-      },
-      "061107": {
-        "nivel": "MA",
-        "poblacion": 4481,
-        "vivienda": 1470,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "061108": {
         "nivel": "MA",
         "poblacion": 1290,
         "vivienda": 461,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061109": {
         "nivel": "MA",
         "poblacion": 3293,
         "vivienda": 1094,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061110": {
         "nivel": "MA",
         "poblacion": 2229,
         "vivienda": 760,
-        "escenario": "1158"
-      },
-      "061111": {
-        "nivel": "MA",
-        "poblacion": 3652,
-        "vivienda": 1183,
-        "escenario": "1158"
-      },
-      "061112": {
-        "nivel": "MA",
-        "poblacion": 2688,
-        "vivienda": 854,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061113": {
         "nivel": "MA",
         "poblacion": 3026,
         "vivienda": 954,
-        "escenario": "1158"
-      },
-      "061201": {
-        "nivel": "MA",
-        "poblacion": 12463,
-        "vivienda": 3842,
-        "escenario": "1158"
-      },
-      "061202": {
-        "nivel": "MA",
-        "poblacion": 4294,
-        "vivienda": 1306,
-        "escenario": "1158"
-      },
-      "061203": {
-        "nivel": "MA",
-        "poblacion": 958,
-        "vivienda": 327,
-        "escenario": "1158"
-      },
-      "061204": {
-        "nivel": "MA",
-        "poblacion": 3387,
-        "vivienda": 933,
-        "escenario": "1158"
-      },
-      "061301": {
-        "nivel": "MA",
-        "poblacion": 9226,
-        "vivienda": 2902,
-        "escenario": "1158"
-      },
-      "061302": {
-        "nivel": "MA",
-        "poblacion": 1337,
-        "vivienda": 438,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061303": {
         "nivel": "MA",
         "poblacion": 8958,
         "vivienda": 2408,
-        "escenario": "1158"
-      },
-      "061304": {
-        "nivel": "MA",
-        "poblacion": 3355,
-        "vivienda": 1001,
-        "escenario": "1158"
-      },
-      "061305": {
-        "nivel": "MA",
-        "poblacion": 2321,
-        "vivienda": 796,
-        "escenario": "1158"
-      },
-      "061306": {
-        "nivel": "MA",
-        "poblacion": 2097,
-        "vivienda": 656,
-        "escenario": "1158"
-      },
-      "061307": {
-        "nivel": "MA",
-        "poblacion": 3896,
-        "vivienda": 1281,
-        "escenario": "1158"
-      },
-      "061308": {
-        "nivel": "MA",
-        "poblacion": 1446,
-        "vivienda": 494,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "061309": {
-        "nivel": "MA",
+        "nivel": "A",
         "poblacion": 425,
         "vivienda": 109,
-        "escenario": "1158"
+        "escenario": "1160"
       },
-      "061310": {
-        "nivel": "MA",
-        "poblacion": 1259,
-        "vivienda": 372,
-        "escenario": "1158"
-      },
-      "061311": {
-        "nivel": "MA",
-        "poblacion": 2844,
-        "vivienda": 808,
-        "escenario": "1158"
-      },
-      "130110": {
+      "130202": {
         "nivel": "A",
-        "poblacion": 4061,
-        "vivienda": 1128,
-        "escenario": "1158"
+        "poblacion": 15267,
+        "vivienda": 4005,
+        "escenario": "1160"
       },
-      "130501": {
-        "nivel": "MA",
-        "poblacion": 11505,
-        "vivienda": 3839,
-        "escenario": "1158"
+      "130401": {
+        "nivel": "M",
+        "poblacion": 45733,
+        "vivienda": 12267,
+        "escenario": "1160"
       },
-      "130502": {
-        "nivel": "MA",
-        "poblacion": 4866,
-        "vivienda": 1594,
-        "escenario": "1158"
-      },
-      "130503": {
-        "nivel": "MA",
-        "poblacion": 6221,
-        "vivienda": 1879,
-        "escenario": "1158"
-      },
-      "130504": {
-        "nivel": "MA",
-        "poblacion": 5432,
-        "vivienda": 1562,
-        "escenario": "1158"
-      },
-      "130601": {
-        "nivel": "MA",
-        "poblacion": 24169,
-        "vivienda": 6933,
-        "escenario": "1158"
-      },
-      "130602": {
-        "nivel": "MA",
-        "poblacion": 9252,
-        "vivienda": 2642,
-        "escenario": "1158"
-      },
-      "130604": {
-        "nivel": "MA",
-        "poblacion": 2420,
-        "vivienda": 846,
-        "escenario": "1158"
-      },
-      "130605": {
-        "nivel": "MA",
-        "poblacion": 3940,
-        "vivienda": 1153,
-        "escenario": "1158"
-      },
-      "130606": {
-        "nivel": "MA",
-        "poblacion": 614,
-        "vivienda": 214,
-        "escenario": "1158"
-      },
-      "130608": {
-        "nivel": "MA",
-        "poblacion": 2693,
-        "vivienda": 826,
-        "escenario": "1158"
-      },
-      "130610": {
-        "nivel": "MA",
-        "poblacion": 523,
-        "vivienda": 146,
-        "escenario": "1158"
-      },
-      "130611": {
-        "nivel": "MA",
-        "poblacion": 5831,
-        "vivienda": 1865,
-        "escenario": "1158"
+      "130402": {
+        "nivel": "M",
+        "poblacion": 21056,
+        "vivienda": 5926,
+        "escenario": "1160"
       },
       "130613": {
         "nivel": "MA",
         "poblacion": 7032,
         "vivienda": 2091,
-        "escenario": "1158"
+        "escenario": "1160"
       },
-      "130614": {
-        "nivel": "MA",
-        "poblacion": 21388,
-        "vivienda": 6349,
-        "escenario": "1158"
+      "130702": {
+        "nivel": "M",
+        "poblacion": 40217,
+        "vivienda": 11186,
+        "escenario": "1160"
       },
-      "130901": {
-        "nivel": "MA",
-        "poblacion": 66902,
-        "vivienda": 15399,
-        "escenario": "1158"
-      },
-      "130906": {
-        "nivel": "MA",
-        "poblacion": 12922,
-        "vivienda": 3424,
-        "escenario": "1158"
-      },
-      "131001": {
-        "nivel": "MA",
-        "poblacion": 18311,
-        "vivienda": 5052,
-        "escenario": "1158"
-      },
-      "131002": {
-        "nivel": "MA",
-        "poblacion": 4810,
-        "vivienda": 1300,
-        "escenario": "1158"
-      },
-      "131003": {
-        "nivel": "MA",
-        "poblacion": 5319,
-        "vivienda": 1395,
-        "escenario": "1158"
-      },
-      "131004": {
-        "nivel": "MA",
-        "poblacion": 1734,
-        "vivienda": 496,
-        "escenario": "1158"
-      },
-      "131005": {
-        "nivel": "MA",
-        "poblacion": 2339,
-        "vivienda": 716,
-        "escenario": "1158"
-      },
-      "131006": {
-        "nivel": "MA",
-        "poblacion": 12291,
-        "vivienda": 2978,
-        "escenario": "1158"
-      },
-      "131007": {
-        "nivel": "MA",
-        "poblacion": 2852,
-        "vivienda": 829,
-        "escenario": "1158"
+      "130705": {
+        "nivel": "M",
+        "poblacion": 11948,
+        "vivienda": 3560,
+        "escenario": "1160"
       },
       "131101": {
         "nivel": "A",
         "poblacion": 13374,
         "vivienda": 3945,
-        "escenario": "1158"
-      },
-      "131102": {
-        "nivel": "MA",
-        "poblacion": 4725,
-        "vivienda": 1446,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "131103": {
         "nivel": "MA",
         "poblacion": 2407,
         "vivienda": 709,
-        "escenario": "1158"
-      },
-      "131104": {
-        "nivel": "MA",
-        "poblacion": 6386,
-        "vivienda": 1677,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "140102": {
         "nivel": "A",
         "poblacion": 18364,
         "vivienda": 5205,
-        "escenario": "1158"
+        "escenario": "1160"
       },
-      "140109": {
+      "140107": {
         "nivel": "M",
-        "poblacion": 2458,
-        "vivienda": 808,
-        "escenario": "1158"
+        "poblacion": 9986,
+        "vivienda": 2814,
+        "escenario": "1160"
       },
       "140110": {
         "nivel": "A",
         "poblacion": 8201,
         "vivienda": 2589,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "140115": {
+        "nivel": "M",
+        "poblacion": 11617,
+        "vivienda": 3401,
+        "escenario": "1160"
+      },
+      "140116": {
+        "nivel": "M",
+        "poblacion": 14809,
+        "vivienda": 4452,
+        "escenario": "1160"
+      },
+      "140117": {
+        "nivel": "A",
+        "poblacion": 22624,
+        "vivienda": 5863,
+        "escenario": "1161"
+      },
+      "140119": {
+        "nivel": "A",
+        "poblacion": 8701,
+        "vivienda": 2511,
+        "escenario": "1161"
+      },
+      "140120": {
+        "nivel": "M",
+        "poblacion": 27782,
+        "vivienda": 7401,
+        "escenario": "1160"
       },
       "140202": {
-        "nivel": "A",
+        "nivel": "MA",
         "poblacion": 11366,
         "vivienda": 2733,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "140203": {
         "nivel": "MA",
         "poblacion": 13858,
         "vivienda": 3436,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "140204": {
+        "nivel": "A",
+        "poblacion": 3808,
+        "vivienda": 1019,
+        "escenario": "1161"
       },
       "140205": {
         "nivel": "A",
         "poblacion": 19651,
         "vivienda": 5328,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "140206": {
+        "nivel": "M",
+        "poblacion": 14503,
+        "vivienda": 3515,
+        "escenario": "1160"
       },
       "140302": {
         "nivel": "A",
         "poblacion": 1407,
         "vivienda": 396,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "140303": {
+        "nivel": "M",
+        "poblacion": 8856,
+        "vivienda": 2190,
+        "escenario": "1160"
       },
       "140304": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 17204,
         "vivienda": 4423,
-        "escenario": "1158"
+        "escenario": "1161"
+      },
+      "140306": {
+        "nivel": "A",
+        "poblacion": 48209,
+        "vivienda": 10009,
+        "escenario": "1161"
       },
       "140307": {
         "nivel": "A",
         "poblacion": 29836,
         "vivienda": 7416,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "140308": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 46484,
         "vivienda": 11513,
-        "escenario": "1158"
+        "escenario": "1161"
+      },
+      "140309": {
+        "nivel": "M",
+        "poblacion": 8060,
+        "vivienda": 2164,
+        "escenario": "1160"
       },
       "140310": {
         "nivel": "MA",
         "poblacion": 12595,
         "vivienda": 3509,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "140312": {
+        "nivel": "M",
+        "poblacion": 21847,
+        "vivienda": 4867,
+        "escenario": "1160"
+      },
+      "200101": {
+        "nivel": "M",
+        "poblacion": 158495,
+        "vivienda": 33987,
+        "escenario": "1160"
       },
       "200104": {
         "nivel": "M",
         "poblacion": 160201,
         "vivienda": 38185,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200105": {
         "nivel": "M",
         "poblacion": 75870,
         "vivienda": 18280,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200107": {
         "nivel": "A",
         "poblacion": 18671,
         "vivienda": 5733,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200108": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 5387,
         "vivienda": 1408,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "200109": {
         "nivel": "A",
         "poblacion": 38734,
         "vivienda": 9569,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200110": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 41742,
         "vivienda": 10413,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "200111": {
         "nivel": "MA",
         "poblacion": 26947,
         "vivienda": 7353,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200114": {
         "nivel": "A",
         "poblacion": 107495,
         "vivienda": 27755,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "200115": {
+        "nivel": "M",
+        "poblacion": 165779,
+        "vivienda": 41208,
+        "escenario": "1160"
       },
       "200201": {
         "nivel": "MA",
         "poblacion": 30852,
         "vivienda": 7996,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200202": {
         "nivel": "MA",
         "poblacion": 19896,
         "vivienda": 5053,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200203": {
         "nivel": "MA",
         "poblacion": 2405,
         "vivienda": 665,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200204": {
         "nivel": "MA",
         "poblacion": 5734,
         "vivienda": 1307,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200205": {
         "nivel": "MA",
         "poblacion": 6179,
         "vivienda": 1673,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200206": {
         "nivel": "MA",
         "poblacion": 21257,
         "vivienda": 5189,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200207": {
         "nivel": "MA",
         "poblacion": 9621,
         "vivienda": 2474,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200208": {
         "nivel": "MA",
         "poblacion": 10510,
         "vivienda": 2551,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200209": {
         "nivel": "MA",
         "poblacion": 1654,
         "vivienda": 480,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200210": {
         "nivel": "A",
         "poblacion": 11179,
         "vivienda": 3074,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200301": {
         "nivel": "MA",
         "poblacion": 27599,
         "vivienda": 7804,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200302": {
         "nivel": "MA",
         "poblacion": 7317,
         "vivienda": 2189,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200303": {
         "nivel": "MA",
         "poblacion": 11186,
         "vivienda": 3164,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200304": {
         "nivel": "MA",
         "poblacion": 35548,
         "vivienda": 9665,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200305": {
         "nivel": "MA",
         "poblacion": 3871,
         "vivienda": 1253,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200306": {
         "nivel": "MA",
         "poblacion": 8678,
         "vivienda": 2446,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200308": {
-        "nivel": "A",
+        "nivel": "MA",
         "poblacion": 10162,
         "vivienda": 2800,
-        "escenario": "1158"
+        "escenario": "1161"
       },
       "200401": {
         "nivel": "A",
         "poblacion": 82521,
         "vivienda": 21683,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200402": {
         "nivel": "MA",
         "poblacion": 9410,
         "vivienda": 2764,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200403": {
         "nivel": "MA",
         "poblacion": 7789,
         "vivienda": 2274,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200404": {
         "nivel": "MA",
         "poblacion": 13997,
         "vivienda": 3793,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200405": {
         "nivel": "A",
         "poblacion": 15239,
         "vivienda": 4394,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200406": {
         "nivel": "MA",
         "poblacion": 8527,
         "vivienda": 2552,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200407": {
         "nivel": "MA",
         "poblacion": 6433,
         "vivienda": 2043,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200408": {
         "nivel": "A",
         "poblacion": 3650,
         "vivienda": 1075,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200409": {
         "nivel": "MA",
         "poblacion": 5960,
         "vivienda": 1943,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200410": {
         "nivel": "MA",
         "poblacion": 8501,
         "vivienda": 2423,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200501": {
         "nivel": "A",
         "poblacion": 87979,
         "vivienda": 22579,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200502": {
         "nivel": "A",
         "poblacion": 2413,
         "vivienda": 673,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200503": {
         "nivel": "M",
         "poblacion": 1136,
         "vivienda": 332,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200504": {
         "nivel": "A",
         "poblacion": 14869,
         "vivienda": 3704,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200505": {
         "nivel": "A",
         "poblacion": 12950,
         "vivienda": 3343,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200506": {
-        "nivel": "A",
+        "nivel": "MA",
         "poblacion": 4923,
         "vivienda": 1440,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200507": {
-        "nivel": "A",
+        "nivel": "MA",
         "poblacion": 5622,
         "vivienda": 1547,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200601": {
         "nivel": "M",
         "poblacion": 169335,
         "vivienda": 41441,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200602": {
         "nivel": "M",
         "poblacion": 37530,
         "vivienda": 8711,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200603": {
         "nivel": "A",
         "poblacion": 20423,
         "vivienda": 5457,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200604": {
         "nivel": "A",
         "poblacion": 12119,
         "vivienda": 3567,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200605": {
         "nivel": "A",
         "poblacion": 29569,
         "vivienda": 8110,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200606": {
         "nivel": "A",
         "poblacion": 9036,
         "vivienda": 2305,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200607": {
         "nivel": "A",
         "poblacion": 26395,
         "vivienda": 7230,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200608": {
         "nivel": "M",
         "poblacion": 7047,
         "vivienda": 1883,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200701": {
         "nivel": "A",
         "poblacion": 98309,
         "vivienda": 24206,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200702": {
         "nivel": "A",
         "poblacion": 8316,
         "vivienda": 2318,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200703": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 12486,
         "vivienda": 3301,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200704": {
         "nivel": "A",
         "poblacion": 1312,
         "vivienda": 355,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200705": {
         "nivel": "A",
         "poblacion": 10699,
         "vivienda": 2909,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200706": {
         "nivel": "A",
         "poblacion": 13028,
         "vivienda": 3498,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200801": {
         "nivel": "M",
         "poblacion": 44590,
         "vivienda": 11264,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200802": {
         "nivel": "M",
         "poblacion": 4798,
         "vivienda": 1206,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200803": {
         "nivel": "M",
         "poblacion": 6855,
         "vivienda": 1849,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200804": {
         "nivel": "M",
         "poblacion": 4300,
         "vivienda": 1036,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "200805": {
         "nivel": "M",
         "poblacion": 15630,
         "vivienda": 3619,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240101": {
         "nivel": "A",
         "poblacion": 102306,
         "vivienda": 26748,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240102": {
         "nivel": "A",
         "poblacion": 23337,
         "vivienda": 6409,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240103": {
         "nivel": "A",
         "poblacion": 9507,
         "vivienda": 2628,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240104": {
         "nivel": "A",
         "poblacion": 6728,
         "vivienda": 1942,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240105": {
         "nivel": "A",
         "poblacion": 8512,
         "vivienda": 2503,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240106": {
         "nivel": "A",
         "poblacion": 4572,
         "vivienda": 1361,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240201": {
         "nivel": "A",
         "poblacion": 12371,
         "vivienda": 3300,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240202": {
         "nivel": "A",
         "poblacion": 2350,
         "vivienda": 739,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240203": {
         "nivel": "A",
         "poblacion": 6336,
         "vivienda": 1584,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240301": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 21776,
         "vivienda": 6065,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240302": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 17366,
         "vivienda": 4947,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240303": {
         "nivel": "M",
         "poblacion": 3428,
         "vivienda": 905,
-        "escenario": "1158"
+        "escenario": "1160"
       },
       "240304": {
-        "nivel": "M",
+        "nivel": "A",
         "poblacion": 6274,
         "vivienda": 1771,
-        "escenario": "1158"
+        "escenario": "1160"
+      },
+      "020101": {
+        "nivel": "A",
+        "poblacion": 60896,
+        "vivienda": 14093,
+        "escenario": "1161"
+      },
+      "020105": {
+        "nivel": "A",
+        "poblacion": 76088,
+        "vivienda": 19637,
+        "escenario": "1161"
+      },
+      "020106": {
+        "nivel": "MA",
+        "poblacion": 4781,
+        "vivienda": 1340,
+        "escenario": "1161"
+      },
+      "020108": {
+        "nivel": "MA",
+        "poblacion": 2351,
+        "vivienda": 704,
+        "escenario": "1161"
+      },
+      "020111": {
+        "nivel": "MA",
+        "poblacion": 3321,
+        "vivienda": 1000,
+        "escenario": "1161"
+      },
+      "020112": {
+        "nivel": "A",
+        "poblacion": 6338,
+        "vivienda": 1775,
+        "escenario": "1161"
+      },
+      "020601": {
+        "nivel": "MA",
+        "poblacion": 15122,
+        "vivienda": 4183,
+        "escenario": "1161"
+      },
+      "020602": {
+        "nivel": "A",
+        "poblacion": 2472,
+        "vivienda": 723,
+        "escenario": "1161"
+      },
+      "020603": {
+        "nivel": "MA",
+        "poblacion": 1431,
+        "vivienda": 479,
+        "escenario": "1161"
+      },
+      "020604": {
+        "nivel": "MA",
+        "poblacion": 2365,
+        "vivienda": 728,
+        "escenario": "1161"
+      },
+      "020605": {
+        "nivel": "MA",
+        "poblacion": 1469,
+        "vivienda": 465,
+        "escenario": "1161"
+      },
+      "020606": {
+        "nivel": "MA",
+        "poblacion": 9478,
+        "vivienda": 2651,
+        "escenario": "1161"
+      },
+      "020607": {
+        "nivel": "MA",
+        "poblacion": 1381,
+        "vivienda": 423,
+        "escenario": "1161"
+      },
+      "020608": {
+        "nivel": "MA",
+        "poblacion": 2350,
+        "vivienda": 695,
+        "escenario": "1161"
+      },
+      "020609": {
+        "nivel": "MA",
+        "poblacion": 2789,
+        "vivienda": 904,
+        "escenario": "1161"
+      },
+      "020610": {
+        "nivel": "A",
+        "poblacion": 3335,
+        "vivienda": 925,
+        "escenario": "1161"
+      },
+      "020611": {
+        "nivel": "MA",
+        "poblacion": 2992,
+        "vivienda": 827,
+        "escenario": "1161"
+      },
+      "021201": {
+        "nivel": "A",
+        "poblacion": 24128,
+        "vivienda": 6449,
+        "escenario": "1161"
+      },
+      "021202": {
+        "nivel": "A",
+        "poblacion": 960,
+        "vivienda": 328,
+        "escenario": "1161"
+      },
+      "021203": {
+        "nivel": "MA",
+        "poblacion": 1344,
+        "vivienda": 364,
+        "escenario": "1161"
+      },
+      "021204": {
+        "nivel": "A",
+        "poblacion": 1614,
+        "vivienda": 635,
+        "escenario": "1161"
+      },
+      "021205": {
+        "nivel": "MA",
+        "poblacion": 1849,
+        "vivienda": 553,
+        "escenario": "1161"
+      },
+      "021207": {
+        "nivel": "MA",
+        "poblacion": 6371,
+        "vivienda": 1808,
+        "escenario": "1161"
+      },
+      "021208": {
+        "nivel": "MA",
+        "poblacion": 4229,
+        "vivienda": 1222,
+        "escenario": "1161"
+      },
+      "021209": {
+        "nivel": "MA",
+        "poblacion": 1055,
+        "vivienda": 359,
+        "escenario": "1161"
+      },
+      "021210": {
+        "nivel": "MA",
+        "poblacion": 1980,
+        "vivienda": 564,
+        "escenario": "1161"
+      },
+      "021701": {
+        "nivel": "A",
+        "poblacion": 4406,
+        "vivienda": 1299,
+        "escenario": "1161"
+      },
+      "021702": {
+        "nivel": "A",
+        "poblacion": 3907,
+        "vivienda": 950,
+        "escenario": "1161"
+      },
+      "021703": {
+        "nivel": "A",
+        "poblacion": 409,
+        "vivienda": 118,
+        "escenario": "1161"
+      },
+      "021707": {
+        "nivel": "A",
+        "poblacion": 923,
+        "vivienda": 349,
+        "escenario": "1161"
+      },
+      "021710": {
+        "nivel": "A",
+        "poblacion": 2462,
+        "vivienda": 728,
+        "escenario": "1161"
+      },
+      "022001": {
+        "nivel": "MA",
+        "poblacion": 20070,
+        "vivienda": 5495,
+        "escenario": "1161"
+      },
+      "022002": {
+        "nivel": "A",
+        "poblacion": 1674,
+        "vivienda": 470,
+        "escenario": "1161"
+      },
+      "022003": {
+        "nivel": "A",
+        "poblacion": 6336,
+        "vivienda": 1976,
+        "escenario": "1161"
+      },
+      "022004": {
+        "nivel": "A",
+        "poblacion": 1343,
+        "vivienda": 372,
+        "escenario": "1161"
+      },
+      "022006": {
+        "nivel": "MA",
+        "poblacion": 2657,
+        "vivienda": 761,
+        "escenario": "1161"
+      },
+      "022007": {
+        "nivel": "A",
+        "poblacion": 1840,
+        "vivienda": 493,
+        "escenario": "1161"
+      },
+      "060101": {
+        "nivel": "A",
+        "poblacion": 218741,
+        "vivienda": 51111,
+        "escenario": "1161"
+      },
+      "060102": {
+        "nivel": "MA",
+        "poblacion": 7939,
+        "vivienda": 2377,
+        "escenario": "1161"
+      },
+      "060103": {
+        "nivel": "MA",
+        "poblacion": 3660,
+        "vivienda": 1023,
+        "escenario": "1161"
+      },
+      "060104": {
+        "nivel": "MA",
+        "poblacion": 6760,
+        "vivienda": 1839,
+        "escenario": "1161"
+      },
+      "060105": {
+        "nivel": "A",
+        "poblacion": 19175,
+        "vivienda": 5947,
+        "escenario": "1161"
+      },
+      "060106": {
+        "nivel": "MA",
+        "poblacion": 15020,
+        "vivienda": 4067,
+        "escenario": "1161"
+      },
+      "060107": {
+        "nivel": "MA",
+        "poblacion": 5639,
+        "vivienda": 1637,
+        "escenario": "1161"
+      },
+      "060108": {
+        "nivel": "A",
+        "poblacion": 46149,
+        "vivienda": 11922,
+        "escenario": "1161"
+      },
+      "060109": {
+        "nivel": "MA",
+        "poblacion": 8271,
+        "vivienda": 2393,
+        "escenario": "1161"
+      },
+      "060111": {
+        "nivel": "A",
+        "poblacion": 9267,
+        "vivienda": 2731,
+        "escenario": "1161"
+      },
+      "060112": {
+        "nivel": "MA",
+        "poblacion": 4343,
+        "vivienda": 1273,
+        "escenario": "1161"
+      },
+      "060202": {
+        "nivel": "MA",
+        "poblacion": 23524,
+        "vivienda": 5771,
+        "escenario": "1161"
+      },
+      "060401": {
+        "nivel": "A",
+        "poblacion": 47279,
+        "vivienda": 13424,
+        "escenario": "1161"
+      },
+      "060407": {
+        "nivel": "MA",
+        "poblacion": 5546,
+        "vivienda": 1735,
+        "escenario": "1161"
+      },
+      "060409": {
+        "nivel": "MA",
+        "poblacion": 7972,
+        "vivienda": 2468,
+        "escenario": "1161"
+      },
+      "060410": {
+        "nivel": "MA",
+        "poblacion": 11093,
+        "vivienda": 3544,
+        "escenario": "1161"
+      },
+      "060601": {
+        "nivel": "MA",
+        "poblacion": 50905,
+        "vivienda": 15430,
+        "escenario": "1161"
+      },
+      "060607": {
+        "nivel": "MA",
+        "poblacion": 12987,
+        "vivienda": 3749,
+        "escenario": "1161"
+      },
+      "060701": {
+        "nivel": "MA",
+        "poblacion": 59913,
+        "vivienda": 19982,
+        "escenario": "1161"
+      },
+      "060702": {
+        "nivel": "A",
+        "poblacion": 2920,
+        "vivienda": 848,
+        "escenario": "1161"
+      },
+      "060703": {
+        "nivel": "MA",
+        "poblacion": 15111,
+        "vivienda": 4223,
+        "escenario": "1161"
+      },
+      "060807": {
+        "nivel": "MA",
+        "poblacion": 8344,
+        "vivienda": 2424,
+        "escenario": "1161"
+      },
+      "060808": {
+        "nivel": "A",
+        "poblacion": 6834,
+        "vivienda": 1970,
+        "escenario": "1161"
+      },
+      "060809": {
+        "nivel": "MA",
+        "poblacion": 7033,
+        "vivienda": 1805,
+        "escenario": "1161"
+      },
+      "060810": {
+        "nivel": "MA",
+        "poblacion": 4693,
+        "vivienda": 1425,
+        "escenario": "1161"
+      },
+      "060905": {
+        "nivel": "MA",
+        "poblacion": 9098,
+        "vivienda": 2417,
+        "escenario": "1161"
+      },
+      "060907": {
+        "nivel": "MA",
+        "poblacion": 17651,
+        "vivienda": 4877,
+        "escenario": "1161"
+      },
+      "061104": {
+        "nivel": "MA",
+        "poblacion": 2747,
+        "vivienda": 857,
+        "escenario": "1161"
+      },
+      "061107": {
+        "nivel": "MA",
+        "poblacion": 4481,
+        "vivienda": 1470,
+        "escenario": "1161"
+      },
+      "061111": {
+        "nivel": "MA",
+        "poblacion": 3652,
+        "vivienda": 1183,
+        "escenario": "1161"
+      },
+      "061112": {
+        "nivel": "MA",
+        "poblacion": 2688,
+        "vivienda": 854,
+        "escenario": "1161"
+      },
+      "061201": {
+        "nivel": "MA",
+        "poblacion": 12463,
+        "vivienda": 3842,
+        "escenario": "1161"
+      },
+      "061202": {
+        "nivel": "MA",
+        "poblacion": 4294,
+        "vivienda": 1306,
+        "escenario": "1161"
+      },
+      "061203": {
+        "nivel": "MA",
+        "poblacion": 958,
+        "vivienda": 327,
+        "escenario": "1161"
+      },
+      "061204": {
+        "nivel": "MA",
+        "poblacion": 3387,
+        "vivienda": 933,
+        "escenario": "1161"
+      },
+      "061301": {
+        "nivel": "A",
+        "poblacion": 9226,
+        "vivienda": 2902,
+        "escenario": "1161"
+      },
+      "061302": {
+        "nivel": "MA",
+        "poblacion": 1337,
+        "vivienda": 438,
+        "escenario": "1161"
+      },
+      "061304": {
+        "nivel": "MA",
+        "poblacion": 3355,
+        "vivienda": 1001,
+        "escenario": "1161"
+      },
+      "061305": {
+        "nivel": "MA",
+        "poblacion": 2321,
+        "vivienda": 796,
+        "escenario": "1161"
+      },
+      "061306": {
+        "nivel": "MA",
+        "poblacion": 2097,
+        "vivienda": 656,
+        "escenario": "1161"
+      },
+      "061307": {
+        "nivel": "MA",
+        "poblacion": 3896,
+        "vivienda": 1281,
+        "escenario": "1161"
+      },
+      "061308": {
+        "nivel": "MA",
+        "poblacion": 1446,
+        "vivienda": 494,
+        "escenario": "1161"
+      },
+      "061310": {
+        "nivel": "MA",
+        "poblacion": 1259,
+        "vivienda": 372,
+        "escenario": "1161"
+      },
+      "061311": {
+        "nivel": "MA",
+        "poblacion": 2844,
+        "vivienda": 808,
+        "escenario": "1161"
+      },
+      "130106": {
+        "nivel": "M",
+        "poblacion": 37206,
+        "vivienda": 9293,
+        "escenario": "1161"
+      },
+      "130108": {
+        "nivel": "A",
+        "poblacion": 3586,
+        "vivienda": 930,
+        "escenario": "1161"
+      },
+      "130110": {
+        "nivel": "MA",
+        "poblacion": 4061,
+        "vivienda": 1128,
+        "escenario": "1161"
+      },
+      "130201": {
+        "nivel": "A",
+        "poblacion": 6462,
+        "vivienda": 1776,
+        "escenario": "1161"
+      },
+      "130205": {
+        "nivel": "M",
+        "poblacion": 25913,
+        "vivienda": 6691,
+        "escenario": "1161"
+      },
+      "130208": {
+        "nivel": "M",
+        "poblacion": 28492,
+        "vivienda": 7186,
+        "escenario": "1161"
+      },
+      "130403": {
+        "nivel": "M",
+        "poblacion": 11629,
+        "vivienda": 3378,
+        "escenario": "1161"
+      },
+      "130501": {
+        "nivel": "MA",
+        "poblacion": 11505,
+        "vivienda": 3839,
+        "escenario": "1161"
+      },
+      "130502": {
+        "nivel": "MA",
+        "poblacion": 4866,
+        "vivienda": 1594,
+        "escenario": "1161"
+      },
+      "130503": {
+        "nivel": "MA",
+        "poblacion": 6221,
+        "vivienda": 1879,
+        "escenario": "1161"
+      },
+      "130504": {
+        "nivel": "MA",
+        "poblacion": 5432,
+        "vivienda": 1562,
+        "escenario": "1161"
+      },
+      "130601": {
+        "nivel": "MA",
+        "poblacion": 24169,
+        "vivienda": 6933,
+        "escenario": "1161"
+      },
+      "130602": {
+        "nivel": "MA",
+        "poblacion": 9252,
+        "vivienda": 2642,
+        "escenario": "1161"
+      },
+      "130604": {
+        "nivel": "MA",
+        "poblacion": 2420,
+        "vivienda": 846,
+        "escenario": "1161"
+      },
+      "130605": {
+        "nivel": "MA",
+        "poblacion": 3940,
+        "vivienda": 1153,
+        "escenario": "1161"
+      },
+      "130606": {
+        "nivel": "MA",
+        "poblacion": 614,
+        "vivienda": 214,
+        "escenario": "1161"
+      },
+      "130608": {
+        "nivel": "MA",
+        "poblacion": 2693,
+        "vivienda": 826,
+        "escenario": "1161"
+      },
+      "130610": {
+        "nivel": "MA",
+        "poblacion": 523,
+        "vivienda": 146,
+        "escenario": "1161"
+      },
+      "130611": {
+        "nivel": "MA",
+        "poblacion": 5831,
+        "vivienda": 1865,
+        "escenario": "1161"
+      },
+      "130614": {
+        "nivel": "MA",
+        "poblacion": 21388,
+        "vivienda": 6349,
+        "escenario": "1161"
+      },
+      "130701": {
+        "nivel": "M",
+        "poblacion": 17637,
+        "vivienda": 4730,
+        "escenario": "1161"
+      },
+      "130703": {
+        "nivel": "M",
+        "poblacion": 4136,
+        "vivienda": 1157,
+        "escenario": "1161"
+      },
+      "130906": {
+        "nivel": "MA",
+        "poblacion": 12922,
+        "vivienda": 3424,
+        "escenario": "1161"
+      },
+      "131001": {
+        "nivel": "MA",
+        "poblacion": 18311,
+        "vivienda": 5052,
+        "escenario": "1161"
+      },
+      "131003": {
+        "nivel": "MA",
+        "poblacion": 5319,
+        "vivienda": 1395,
+        "escenario": "1161"
+      },
+      "131006": {
+        "nivel": "MA",
+        "poblacion": 12291,
+        "vivienda": 2978,
+        "escenario": "1161"
+      },
+      "131007": {
+        "nivel": "MA",
+        "poblacion": 2852,
+        "vivienda": 829,
+        "escenario": "1161"
+      },
+      "131102": {
+        "nivel": "MA",
+        "poblacion": 4725,
+        "vivienda": 1446,
+        "escenario": "1161"
+      },
+      "131104": {
+        "nivel": "MA",
+        "poblacion": 6386,
+        "vivienda": 1677,
+        "escenario": "1161"
+      },
+      "131201": {
+        "nivel": "M",
+        "poblacion": 52407,
+        "vivienda": 12036,
+        "escenario": "1161"
+      },
+      "131202": {
+        "nivel": "A",
+        "poblacion": 32842,
+        "vivienda": 8050,
+        "escenario": "1161"
+      },
+      "140103": {
+        "nivel": "M",
+        "poblacion": 11993,
+        "vivienda": 3002,
+        "escenario": "1161"
+      },
+      "140108": {
+        "nivel": "M",
+        "poblacion": 32225,
+        "vivienda": 7443,
+        "escenario": "1161"
+      },
+      "140109": {
+        "nivel": "A",
+        "poblacion": 2458,
+        "vivienda": 808,
+        "escenario": "1161"
+      },
+      "140114": {
+        "nivel": "M",
+        "poblacion": 12350,
+        "vivienda": 2931,
+        "escenario": "1161"
+      },
+      "140201": {
+        "nivel": "M",
+        "poblacion": 34229,
+        "vivienda": 8276,
+        "escenario": "1161"
+      },
+      "140311": {
+        "nivel": "M",
+        "poblacion": 15846,
+        "vivienda": 3714,
+        "escenario": "1161"
+      },
+      "200307": {
+        "nivel": "MA",
+        "poblacion": 7140,
+        "vivienda": 1948,
+        "escenario": "1161"
+      },
+      "200806": {
+        "nivel": "M",
+        "poblacion": 3004,
+        "vivienda": 823,
+        "escenario": "1161"
       },
       "040202": {
         "nivel": "M",
         "poblacion": 4641,
         "vivienda": 1393,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040204": {
         "nivel": "M",
         "poblacion": 6195,
         "vivienda": 1775,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040205": {
         "nivel": "M",
         "poblacion": 7106,
         "vivienda": 2255,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040206": {
         "nivel": "M",
         "poblacion": 4171,
         "vivienda": 1344,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040207": {
         "nivel": "M",
         "poblacion": 943,
         "vivienda": 313,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040208": {
         "nivel": "M",
         "poblacion": 15950,
         "vivienda": 4755,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040303": {
         "nivel": "M",
         "poblacion": 5215,
         "vivienda": 1451,
-        "escenario": "1159"
+        "escenario": "1162"
+      },
+      "040308": {
+        "nivel": "M",
+        "poblacion": 3685,
+        "vivienda": 950,
+        "escenario": "1162"
       },
       "040701": {
         "nivel": "M",
         "poblacion": 24073,
         "vivienda": 6706,
-        "escenario": "1159"
-      },
-      "040702": {
-        "nivel": "M",
-        "poblacion": 8347,
-        "vivienda": 2690,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040703": {
         "nivel": "M",
         "poblacion": 6854,
         "vivienda": 2065,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "040704": {
         "nivel": "M",
         "poblacion": 5132,
         "vivienda": 1461,
-        "escenario": "1159"
-      },
-      "180301": {
-        "nivel": "M",
-        "poblacion": 66479,
-        "vivienda": 19975,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "180303": {
         "nivel": "M",
         "poblacion": 4453,
         "vivienda": 1427,
-        "escenario": "1159"
+        "escenario": "1162"
+      },
+      "230104": {
+        "nivel": "M",
+        "poblacion": 31866,
+        "vivienda": 8864,
+        "escenario": "1162"
       },
       "230109": {
         "nivel": "M",
         "poblacion": 3227,
         "vivienda": 1635,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "230301": {
         "nivel": "M",
         "poblacion": 2256,
         "vivienda": 858,
-        "escenario": "1159"
+        "escenario": "1162"
       },
       "230303": {
         "nivel": "M",
         "poblacion": 2822,
         "vivienda": 732,
-        "escenario": "1159"
+        "escenario": "1162"
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-15T01:25:49Z"
+    "leido": "2026-12-15T12:47:55Z"
   },
   "quebradas": {
     "fecha": "2026-12-14",
@@ -2006,7 +2230,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-15T01:25:50Z"
+    "leido": "2026-12-15T12:47:57Z"
   },
   "hidro": {
     "avisos": [
@@ -2072,7 +2296,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-15T01:25:51Z"
+    "leido": "2026-12-15T12:47:57Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -11792,7 +12016,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-15T01:25:52Z"
+    "leido": "2026-12-15T12:47:58Z"
   },
   "agua": {
     "total": 60,
@@ -12642,10 +12866,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-15T01:26:02Z"
+    "leido": "2026-12-15T12:47:59Z"
   },
   "incendios": {
-    "total": 287,
+    "total": 300,
     "lista": [
       {
         "fecha": "2026-12-14",
@@ -12664,6 +12888,78 @@
         "cobertura": "Cobertura Forestal",
         "lat": -16.73666,
         "lon": -69.66363
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.10096,
+        "lon": -74.42663
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09968,
+        "lon": -74.42152
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09706,
+        "lon": -74.43028
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09543,
+        "lon": -74.42309
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huaribamba, Huancavelica",
+        "distrito": "090709",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.25143,
+        "lon": -74.89762
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Pichos, Huancavelica",
+        "distrito": "090722",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -12.24724,
+        "lon": -74.8987
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huaribamba, Huancavelica",
+        "distrito": "090709",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -12.24659,
+        "lon": -74.89498
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Huaribamba, Huancavelica",
+        "distrito": "090709",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.24184,
+        "lon": -74.89285
       },
       {
         "fecha": "2026-12-14",
@@ -12691,6 +12987,51 @@
         "cobertura": "Cobertura Forestal",
         "lat": -16.72112,
         "lon": -70.6574
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "13:06",
+        "lugar": "San Antonio De Cachi, Apurimac",
+        "distrito": "030212",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.7459,
+        "lon": -73.68148
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "13:06",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09822,
+        "lon": -74.42794
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "13:06",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09785,
+        "lon": -74.42513
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "13:06",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09746,
+        "lon": -74.42216
+      },
+      {
+        "fecha": "2026-12-14",
+        "hora": "13:06",
+        "lugar": "Huachocolpa, Huancavelica",
+        "distrito": "090707",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.09382,
+        "lon": -74.42769
       },
       {
         "fecha": "2026-12-14",
@@ -13249,127 +13590,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -12.54947,
         "lon": -74.71423
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:50",
-        "lugar": "Acoria, Huancavelica",
-        "distrito": "090103",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.54585,
-        "lon": -74.70953
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:50",
-        "lugar": "Acoria, Huancavelica",
-        "distrito": "090103",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -12.54533,
-        "lon": -74.71244
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "19:40",
-        "lugar": "Pichari, Cusco",
-        "distrito": "080910",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -12.51077,
-        "lon": -73.79841
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "15:18",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.60532,
-        "lon": -71.34921
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "15:18",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59178,
-        "lon": -71.35152
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61419,
-        "lon": -76.18928
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -12.61173,
-        "lon": -76.19165
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.62389,
-        "lon": -76.17986
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.62019,
-        "lon": -76.18286
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61925,
-        "lon": -76.17846
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61667,
-        "lon": -76.18054
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61768,
-        "lon": -76.18517
-      },
-      {
-        "fecha": "2026-12-12",
-        "hora": "14:40",
-        "lugar": "Tauripampa, Lima",
-        "distrito": "151029",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.61857,
-        "lon": -76.18926
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-15T01:26:04Z"
+    "leido": "2026-12-15T12:48:01Z"
   },
   "phisis": {
     "estaciones": [
@@ -15619,7 +15843,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-15T01:26:06Z"
+    "leido": "2026-12-15T12:48:03Z"
   },
   "dhn": {
     "generado": "2026-12-14T14:55:32Z",
@@ -16131,7 +16355,7 @@
         }
       ]
     },
-    "leido": "2026-12-15T01:26:07Z"
+    "leido": "2026-12-15T12:48:04Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16177,7 +16401,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-15T01:26:07Z"
+    "leido": "2026-12-15T12:48:04Z"
   },
   "enfen_docs": {
     "docs": [
