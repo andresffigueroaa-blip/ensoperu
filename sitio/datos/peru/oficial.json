@@ -1,7 +1,11 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-15T12:47:50Z",
-  "fallas": [],
+  "actualizado": "2026-12-16T06:39:45Z",
+  "fallas": [
+    "coen",
+    "quebradas",
+    "hidro"
+  ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
     "estado": "Alerta de El Niño Costero",
@@ -411,83 +415,84 @@
     ],
     "sin_cruce": 2,
     "url": "https://coen.indeci.gob.pe/mer/",
-    "leido": "2026-12-15T12:47:51Z"
+    "leido": "2026-12-15T12:47:51Z",
+    "atrasado": true
   },
   "indeci_rss": {
     "reportes": [
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17438 – 15/12/2026/ COEN – INDECI / 07:20 HORAS (Reporte N.º 1) INCENDIO URBANO EN EL DISTRITO DE PARACAS – ICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17438-15-12-2026-coen-indeci-0720-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-paracas-ica/",
-        "fecha": "2026-12-15T12:32"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17484 – 16/12/2026 / COEN – INDECI / 01:10 HORAS (Reporte N.° 2) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE PALCAZÚ – PASCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17128-08-12-2026-coen-indeci-1500-horas-reporte-n-1-inundacion-por-desborde-de-rio-en-el-distrito-de-palcazu-pasco/",
+        "fecha": "2026-12-16T06:23"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17437 – 15/12/2026 / COEN – INDECI / 07:14 HORAS (Reporte N.° 1) VIENTOS FUERTES EN EL DISTRITO DE HUAYLLAY GRANDE – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17437-15-12-2026-coen-indeci-0714-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-huayllay-grande-huancavelica/",
-        "fecha": "2026-12-15T12:28"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17483 – 16/12/2026 / COEN – INDECI / 01:00 HORAS (Reporte N.º 2) VIENTOS FUERTES EN EL DISTRITO DE PAROBAMBA – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17413-15-12-2026-coen-indeci-0014-horas-reporte-n-o-1-vientos-fuertes-en-el-distrito-de-parobamba-ancash/",
+        "fecha": "2026-12-16T06:15"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17436- 15/12/2026 / COEN-INDECI / 07:12 HORAS (Reporte N.°2) LLUVIAS INTENSAS EN EL DISTRITO DE TINTAY PUNCU – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1230-11-12-2026-coen-indeci-1825-horas-lluvias-intensas-en-el-distrito-de-tintay-puncu-huancavelica/",
-        "fecha": "2026-12-15T12:18"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17482 – 16/12/2026 / COEN – INDECI / 00:30 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE CONSTITUCIÓN – PASCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17482-16-12-2026-coen-indeci-0030-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-constitucion-pasco/",
+        "fecha": "2026-12-16T06:05"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17435 – 15/12/2026 / COEN – INDECI / 07:10 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE LIRCAY – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17435-15-12-2026-coen-indeci-0710-horas-reporte-n-1-granizada-en-el-distrito-de-lircay-huancavelica/",
-        "fecha": "2026-12-15T12:15"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17481 – 15/12/2026 / COEN – INDECI / 00:10 HORAS (Reporte N.° 2) INUNDACIÓN POR DESBORDE DE CANALES EN EL DISTRITO DE PUERTO BERMÚDEZ – PASCO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16874-3-12-2026-coen-indeci-1425-horas-reporte-n-1-inundacion-por-desborde-de-canales-en-el-distrito-de-puerto-bermudez-pasco/",
+        "fecha": "2026-12-16T05:59"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17434 – 15/12/2026 / COEN – INDECI / 07:02 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE ANTA – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17434-15-12-2026-coen-indeci-0702-horas-reporte-n-1-granizada-en-el-distrito-de-anta-huancavelica/",
-        "fecha": "2026-12-15T12:11"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17480 – 15/12/2026 / COEN – INDECI / 23:40 HORAS (Reporte N.° 1) LLUVIAS INTENSAS EN EL DISTRITO DE LA YARADA DE LOS PALOS – TACNA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17480-15-12-2026-coen-indeci-2340-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-la-yarada-de-los-palos-tacna/",
+        "fecha": "2026-12-16T05:57"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17433 – 15/12/2026 / COEN – INDECI / 07:00 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE ACOBAMBA – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17433-15-12-2026-coen-indeci-0700-horas-reporte-n-1-granizada-en-el-distrito-de-acobamba-huancavelica/",
-        "fecha": "2026-12-15T12:07"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17478 – 15/12/2026 / COEN-INDECI / 23:30 HORAS (Reporte N.º 2) INCENDIO URBANO EN EL DISTRITO DE LURIGANCHO CHOSICA – LIMA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17471-15-12-2026-coen-indeci-2155-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-lurigancho-chosica-lima-metropolitana/",
+        "fecha": "2026-12-16T05:44"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17432 – 15/12/2026 / COEN-INDECI / 06:50 HORAS (Reporte N° 4) OLEAJE ANÓMALO EN EL DISTRITO DE SAN BARTOLO – LIMA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16372-24-11-2026-coen-indeci-0745-horas-reporte-n-1-oleaje-anomalo-en-el-distrito-de-san-bartolo-lima/",
-        "fecha": "2026-12-15T12:04"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17477 – 15/12/2026 / COEN – INDECI / 23:20 HORAS (Reporte N° 01) INCENDIO URBANO EN EL DISTRITO DE ANDAYMARCA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17477-15-12-2026-coen-indeci-2320-horas-reporte-n-01-incendio-urbano-en-el-distrito-de-andaymarca-huancavelica/",
+        "fecha": "2026-12-16T05:43"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17431 – 15/12/2026 / COEN – INDECI / 06:50 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE SAN JUAN DEL ORO – PUNO",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16889-3-12-2026-coen-indeci-2115-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-san-juan-del-oro-puno/",
-        "fecha": "2026-12-15T11:56"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17476 – 15/12/2026 / COEN-INDECI / 22:55 HORAS (Reporte N.° 2) LLUVIAS INTENSAS EN EL DISTRITO DE CORONEL GREGORIO ALBARRACIN LANCHIPA – TACNA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-16902-3-12-2026-coen-indeci-2330-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-coronel-gregorio-albarracin-lanchipa-tacna/",
+        "fecha": "2026-12-16T05:40"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17430 – 15/12/2026/ COEN – INDECI / 06:45 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE MANCOS – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16585-27-11-2026-coen-indeci-2040-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-mancos-ancash/",
-        "fecha": "2026-12-15T11:52"
+        "titulo": "REPORTE PRELIMINAR N.º 1246 – 15/12/2026 / COEN – INDECI / 23:15 HORAS VIENTOS FUERTES EN EL DISTRITO DE CHAVIÑA – AYACUCHO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-o-1246-15-12-2026-coen-indeci-2315-horas-vientos-fuertes-en-el-distrito-de-chavina-ayacucho/",
+        "fecha": "2026-12-16T05:38"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17429 – 15/12/2026/ COEN – INDECI / 06:40 HORAS (Reporte N.º 2) LLUVIAS INTENSAS EN EL DISTRITO DE MANCOS – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16569-27-11-2026-coen-indeci-1720-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-mancos-ancash/",
-        "fecha": "2026-12-15T11:48"
+        "titulo": "REPORTE PRELIMINAR N.° 1245 – 15/12/2026 / COEN – INDECI / 23:10 HORAS GRANIZADA EN EL DISTRITO DE ANDABAMBA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1245-15-12-2026-coen-indeci-2310-horas-granizada-en-el-distrito-de-andabamba-huancavelica/",
+        "fecha": "2026-12-16T04:11"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17428 – 15/12/2026 / COEN – INDECI / 06:30 HORAS (Reporte N.º 2) INCENDIO URBANO EN EL DISTRITO DE PUENTE PIEDRA – LIMA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17050-7-12-2026-coen-indeci-0720-horas-reporte-n-o-1-incendio-urbano-en-el-distrito-de-puente-piedra-lima/",
-        "fecha": "2026-12-15T11:43"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17475 – 15/12/2026 / COEN – INDECI / 22:50 HORAS (Reporte N.° 1) GRANIZADA EN EL DISTRITO DE CHURCAMPA – HUANCAVELICA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1242-15-12-2026-coen-indeci-1055-horas-granizada-en-el-distrito-de-churcampa-huancavelica/",
+        "fecha": "2026-12-16T04:08"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17427 – 15/12/2026 / COEN – INDECI / 06:20 HORAS (Reporte N° 1) INCENDIO FORESTAL EN EL DISTRITO DE ACRAQUIA – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17427-15-12-2026-coen-indeci-0620-horas-reporte-n-1-incendio-forestal-en-el-distrito-de-acraquia-huancavelica/",
-        "fecha": "2026-12-15T11:32"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17474 – 15/12/2026 / COEN – INDECI / 22:35 HORAS (Reporte N.º 3) LLUVIAS INTENSAS EN EL DISTRITO DE SAN GABÁN – PUNO",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17448-15-12-2026-coen-indeci-1555-horas-reporte-n-o-1-lluvias-intensas-en-el-distrito-de-san-gaban-puno/",
+        "fecha": "2026-12-16T04:05"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17426 – 15/12/2026/ COEN – INDECI / 06:20 HORAS (Reporte N.º 2) HUAICO EN EL DISTRITO DE HUASTA – ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16572-27-11-2026-coen-indeci-1800-horas-reporte-n-o-1-huaico-en-el-distrito-de-huasta-ancash/",
-        "fecha": "2026-12-15T11:24"
+        "titulo": "REPORTE COMPLEMENTARIO N.º 17473 – 15/12/2026 / COEN – INDECI / 22:20 HORAS (Reporte N.º 1) INCENDIO FORESTAL EN EL DISTRITO DE SAN CRISTÓBAL – MOQUEGUA",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17473-15-12-2026-coen-indeci-2220-horas-reporte-n-o-1-incendio-forestal-en-el-distrito-de-san-cristobal-moquegua/",
+        "fecha": "2026-12-16T04:04"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.º 17425 – 15/12/2026 / COEN – INDECI / 06:13 HORAS (Reporte N° 2) GRANIZADA EN EL DISTRITO DE RECUAY- ÁNCASH",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-16657-29-11-2026-coen-indeci-0630-horas-reporte-n-1-granizada-en-el-distrito-de-recuay-ancash/",
-        "fecha": "2026-12-15T11:20"
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17472 – 15/12/2026 / COEN – INDECI / 22:00 HORAS (Reporte N° 1) COLAPSO DE ESTRUCTURA POR AGENTE CLIMÁTICO EN EL DISTRITO DE SANTO TORIBIO – ÁNCASH",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17472-15-12-2026-coen-indeci-2200-horas-reporte-n-1-colapso-de-estructura-por-agente-climatico-en-el-distrito-de-santo-toribio-ancash/",
+        "fecha": "2026-12-16T04:02"
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-15T12:47:52Z"
+    "leido": "2026-12-16T06:39:46Z"
   },
   "escenario": {
     "vigente": true,
@@ -2130,7 +2135,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-15T12:47:55Z"
+    "leido": "2026-12-16T06:39:51Z"
   },
   "quebradas": {
     "fecha": "2026-12-14",
@@ -2230,7 +2235,8 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-15T12:47:57Z"
+    "leido": "2026-12-15T12:47:57Z",
+    "atrasado": true
   },
   "hidro": {
     "avisos": [
@@ -2296,7 +2302,8 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-15T12:47:57Z"
+    "leido": "2026-12-15T12:47:57Z",
+    "atrasado": true
   },
   "ana_rios": {
     "estaciones": [
@@ -12016,11 +12023,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-15T12:47:58Z"
+    "leido": "2026-12-16T06:42:53Z"
   },
   "agua": {
-    "total": 60,
-    "conexiones": 372833,
+    "total": 61,
+    "conexiones": 395408,
     "cortes": [
       {
         "eps": "EPS SEDAJULIACA S.A.",
@@ -12063,6 +12070,26 @@
         "distrito": "150103"
       },
       {
+        "eps": "EPS SEDALORETO S.A.",
+        "lugar": "Yurimaguas, Loreto",
+        "conexiones": 19095,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-22",
+        "restablece": "2026-12-22",
+        "distrito": "160201"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "San Martin De Porres, Lima",
+        "conexiones": 19016,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150135"
+      },
+      {
         "eps": "EPS SEDACUSCO S.A.",
         "lugar": "Cusco, Cusco",
         "conexiones": 16000,
@@ -12071,16 +12098,6 @@
         "inicio": "2026-12-17",
         "restablece": "2026-12-18",
         "distrito": "080101"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "San Borja, Lima",
-        "conexiones": 15680,
-        "tipo": "Imprevista",
-        "motivo": "Cambio de grifo contra incendio",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "150130"
       },
       {
         "eps": "SEDAPAL",
@@ -12113,6 +12130,16 @@
         "distrito": "230104"
       },
       {
+        "eps": "EPS EMAPICA S.A.",
+        "lugar": "Ica, Ica",
+        "conexiones": 10214,
+        "tipo": "Programada",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-17",
+        "distrito": "110101"
+      },
+      {
         "eps": "EPS TACNA S.A.",
         "lugar": "Inclan, Tacna",
         "conexiones": 10000,
@@ -12123,14 +12150,14 @@
         "distrito": "230105"
       },
       {
-        "eps": "EMAPA HUARAL S.A",
-        "lugar": "Huaral, Lima",
-        "conexiones": 9849,
+        "eps": "SEDAPAL",
+        "lugar": "Villa Maria Del Triunfo, Lima",
+        "conexiones": 9373,
         "tipo": "Imprevista",
-        "motivo": "Rotura de línea de impulsión",
-        "inicio": "2026-12-13",
-        "restablece": "2026-12-15",
-        "distrito": "150601"
+        "motivo": "Mantenimiento de redes secundarias",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150143"
       },
       {
         "eps": "EPS TACNA S.A.",
@@ -12143,14 +12170,14 @@
         "distrito": "230102"
       },
       {
-        "eps": "EPSEL S.A.",
-        "lugar": "Ferreñafe, Lambayeque",
-        "conexiones": 8000,
+        "eps": "EPS NOR PUNO S.A.",
+        "lugar": "Azangaro, Puno",
+        "conexiones": 8121,
         "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "140201"
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-17",
+        "distrito": "210201"
       },
       {
         "eps": "EPSEL S.A.",
@@ -12201,26 +12228,6 @@
         "inicio": "2026-12-16",
         "restablece": "2026-12-17",
         "distrito": "040103"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Nicolas De Pierola, Arequipa",
-        "conexiones": 5489,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "040205"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Camana, Arequipa",
-        "conexiones": 5489,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "040201"
       },
       {
         "eps": "SEDAPAL",
@@ -12283,14 +12290,14 @@
         "distrito": "070106"
       },
       {
-        "eps": "EPS EMAPICA S.A.",
-        "lugar": "Ica, Ica",
-        "conexiones": 3784,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "110101"
+        "eps": "EPSEL S.A.",
+        "lugar": "Monsefu, Lambayeque",
+        "conexiones": 4000,
+        "tipo": "Imprevista",
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-18",
+        "restablece": "2026-12-19",
+        "distrito": "140108"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -12304,16 +12311,6 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Callao, Callao",
-        "conexiones": 3669,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "070101"
-      },
-      {
-        "eps": "SEDAPAL",
         "lugar": "Lima, Lima",
         "conexiones": 3522,
         "tipo": "Programada",
@@ -12321,6 +12318,16 @@
         "inicio": "2026-12-15",
         "restablece": "2026-12-16",
         "distrito": "150101"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "San Borja, Lima",
+        "conexiones": 3411,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150130"
       },
       {
         "eps": "EPSEL S.A.",
@@ -12331,6 +12338,16 @@
         "inicio": "2026-12-19",
         "restablece": "2026-12-19",
         "distrito": "140308"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Lurin, Lima",
+        "conexiones": 3061,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150119"
       },
       {
         "eps": "SEDAPAL",
@@ -12351,16 +12368,6 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "150108"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Jacobo Hunter, Arequipa",
-        "conexiones": 2652,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "040107"
       },
       {
         "eps": "EPS GRAU S.A.",
@@ -12394,13 +12401,13 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "San Miguel, Lima",
-        "conexiones": 2286,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "150136"
+        "lugar": "San Juan De Miraflores, Lima",
+        "conexiones": 2288,
+        "tipo": "Imprevista",
+        "motivo": "Mantenimiento de redes secundarias",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150133"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -12423,6 +12430,16 @@
         "distrito": "040208"
       },
       {
+        "eps": "EPS CHAVIN S.A.",
+        "lugar": "Huaraz, Ancash",
+        "conexiones": 2002,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-21",
+        "restablece": "2026-12-22",
+        "distrito": "020101"
+      },
+      {
         "eps": "EPS SEDA HUANUCO S.A.",
         "lugar": "Jose Crespo Y Castillo, Huanuco",
         "conexiones": 1955,
@@ -12431,26 +12448,6 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-22",
         "distrito": "100604"
-      },
-      {
-        "eps": "EPSEL S.A.",
-        "lugar": "Jayanca, Lambayeque",
-        "conexiones": 1900,
-        "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-15",
-        "distrito": "140304"
-      },
-      {
-        "eps": "EPS CHAVIN S.A.",
-        "lugar": "Huaraz, Ancash",
-        "conexiones": 1578,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-16",
-        "distrito": "020101"
       },
       {
         "eps": "EPS MARAÑON S.A.",
@@ -12463,44 +12460,64 @@
         "distrito": "060801"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Villa El Salvador, Lima",
+        "conexiones": 1320,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "150142"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "San Miguel, Lima",
+        "conexiones": 1035,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-18",
+        "restablece": "2026-12-19",
+        "distrito": "150136"
+      },
+      {
+        "eps": "EMUSAP S.A.",
+        "lugar": "Chachapoyas, Amazonas",
+        "conexiones": 1000,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "010101"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Miraflores, Arequipa",
+        "conexiones": 996,
+        "tipo": "Programada",
+        "motivo": "Ejecución de empalme",
+        "inicio": "2026-12-23",
+        "restablece": "2026-12-23",
+        "distrito": "040110"
+      },
+      {
         "eps": "EPS EMAPICA S.A.",
         "lugar": "Parcona, Ica",
-        "conexiones": 1333,
+        "conexiones": 995,
         "tipo": "Programada",
         "motivo": "Limpieza y desinfección de reservorio/cisterna",
         "inicio": "2026-12-15",
-        "restablece": "2026-12-15",
+        "restablece": "2026-12-16",
         "distrito": "110106"
       },
       {
-        "eps": "EPS ILO S.A.",
-        "lugar": "Ilo, Moquegua",
-        "conexiones": 1175,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "180301"
-      },
-      {
         "eps": "UE AGUA TUMBES",
-        "lugar": "Canoas De Punta Sal, Tumbes",
-        "conexiones": 1175,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de línea de impulsión",
-        "inicio": "2026-12-11",
-        "restablece": "2026-12-15",
-        "distrito": "240203"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Nuevo Imperial, Lima",
-        "conexiones": 1136,
+        "lugar": "Zarumilla, Tumbes",
+        "conexiones": 982,
         "tipo": "Imprevista",
         "motivo": "Otros",
-        "inicio": "2026-12-09",
-        "restablece": "2026-12-15",
-        "distrito": "150510"
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "240301"
       },
       {
         "eps": "EPS CHAVIN S.A.",
@@ -12533,6 +12550,16 @@
         "distrito": "150139"
       },
       {
+        "eps": "EPS SEMAPACH S.A",
+        "lugar": "Pueblo Nuevo, Ica",
+        "conexiones": 777,
+        "tipo": "Programada",
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-23",
+        "restablece": "2026-12-23",
+        "distrito": "110207"
+      },
+      {
         "eps": "EPS SEDALORETO S.A.",
         "lugar": "Requena, Loreto",
         "conexiones": 687,
@@ -12543,14 +12570,14 @@
         "distrito": "160501"
       },
       {
-        "eps": "EPS TACNA S.A.",
-        "lugar": "Pachia, Tacna",
-        "conexiones": 600,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "230106"
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Punta De Bombon, Arequipa",
+        "conexiones": 540,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-15",
+        "restablece": "2026-12-16",
+        "distrito": "040706"
       },
       {
         "eps": "EPS EMAPA CAÑETE S.A",
@@ -12563,14 +12590,14 @@
         "distrito": "150512"
       },
       {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Jose Luis Bustamante Y Rivero, Arequipa",
-        "conexiones": 322,
+        "eps": "EPS SEMAPACH S.A",
+        "lugar": "Alto Laran, Ica",
+        "conexiones": 446,
         "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "040129"
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-22",
+        "restablece": "2026-12-23",
+        "distrito": "110202"
       },
       {
         "eps": "EPS EMAPA CAÑETE S.A",
@@ -12583,6 +12610,16 @@
         "distrito": "150504"
       },
       {
+        "eps": "EPS MOQUEGUA S.A.",
+        "lugar": "Moquegua, Moquegua",
+        "conexiones": 240,
+        "tipo": "Programada",
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-22",
+        "restablece": "2026-12-22",
+        "distrito": "180101"
+      },
+      {
         "eps": "EPS SEMAPACH S.A",
         "lugar": "Chincha Baja, Ica",
         "conexiones": 238,
@@ -12591,36 +12628,6 @@
         "inicio": "2026-12-14",
         "restablece": "2026-12-17",
         "distrito": "110204"
-      },
-      {
-        "eps": "EMUSAP S.A.",
-        "lugar": "Chachapoyas, Amazonas",
-        "conexiones": 170,
-        "tipo": "Imprevista",
-        "motivo": "Baja producción en planta",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-15",
-        "distrito": "010101"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Santa Cruz De Flores, Lima",
-        "conexiones": 60,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-11",
-        "restablece": "2026-12-16",
-        "distrito": "150515"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Poroy, Cusco",
-        "conexiones": 50,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-15",
-        "restablece": "2026-12-15",
-        "distrito": "080103"
       }
     ],
     "distritos": {
@@ -12640,13 +12647,17 @@
         "cortes": 1,
         "conexiones": 24143
       },
+      "160201": {
+        "cortes": 1,
+        "conexiones": 19095
+      },
+      "150135": {
+        "cortes": 1,
+        "conexiones": 19016
+      },
       "080101": {
         "cortes": 1,
         "conexiones": 16000
-      },
-      "150130": {
-        "cortes": 1,
-        "conexiones": 15680
       },
       "150111": {
         "cortes": 1,
@@ -12660,21 +12671,25 @@
         "cortes": 1,
         "conexiones": 11000
       },
+      "110101": {
+        "cortes": 1,
+        "conexiones": 10214
+      },
       "230105": {
         "cortes": 1,
         "conexiones": 10000
       },
-      "150601": {
+      "150143": {
         "cortes": 1,
-        "conexiones": 9849
+        "conexiones": 9373
       },
       "230102": {
         "cortes": 1,
         "conexiones": 9000
       },
-      "140201": {
+      "210201": {
         "cortes": 1,
-        "conexiones": 8000
+        "conexiones": 8121
       },
       "140301": {
         "cortes": 1,
@@ -12695,14 +12710,6 @@
       "040103": {
         "cortes": 1,
         "conexiones": 5497
-      },
-      "040205": {
-        "cortes": 1,
-        "conexiones": 5489
-      },
-      "040201": {
-        "cortes": 1,
-        "conexiones": 5489
       },
       "150118": {
         "cortes": 1,
@@ -12728,25 +12735,29 @@
         "cortes": 1,
         "conexiones": 4015
       },
-      "110101": {
+      "140108": {
         "cortes": 1,
-        "conexiones": 3784
+        "conexiones": 4000
       },
       "040102": {
         "cortes": 1,
         "conexiones": 3747
       },
-      "070101": {
-        "cortes": 1,
-        "conexiones": 3669
-      },
       "150101": {
         "cortes": 1,
         "conexiones": 3522
       },
+      "150130": {
+        "cortes": 1,
+        "conexiones": 3411
+      },
       "140308": {
         "cortes": 1,
         "conexiones": 3200
+      },
+      "150119": {
+        "cortes": 1,
+        "conexiones": 3061
       },
       "150106": {
         "cortes": 1,
@@ -12755,10 +12766,6 @@
       "150108": {
         "cortes": 1,
         "conexiones": 2800
-      },
-      "040107": {
-        "cortes": 1,
-        "conexiones": 2652
       },
       "200101": {
         "cortes": 1,
@@ -12772,9 +12779,9 @@
         "cortes": 1,
         "conexiones": 2429
       },
-      "150136": {
+      "150133": {
         "cortes": 1,
-        "conexiones": 2286
+        "conexiones": 2288
       },
       "040112": {
         "cortes": 1,
@@ -12784,37 +12791,41 @@
         "cortes": 1,
         "conexiones": 2143
       },
+      "020101": {
+        "cortes": 1,
+        "conexiones": 2002
+      },
       "100604": {
         "cortes": 1,
         "conexiones": 1955
-      },
-      "140304": {
-        "cortes": 1,
-        "conexiones": 1900
-      },
-      "020101": {
-        "cortes": 1,
-        "conexiones": 1578
       },
       "060801": {
         "cortes": 1,
         "conexiones": 1459
       },
+      "150142": {
+        "cortes": 1,
+        "conexiones": 1320
+      },
+      "150136": {
+        "cortes": 1,
+        "conexiones": 1035
+      },
+      "010101": {
+        "cortes": 1,
+        "conexiones": 1000
+      },
+      "040110": {
+        "cortes": 1,
+        "conexiones": 996
+      },
       "110106": {
         "cortes": 1,
-        "conexiones": 1333
+        "conexiones": 995
       },
-      "180301": {
+      "240301": {
         "cortes": 1,
-        "conexiones": 1175
-      },
-      "240203": {
-        "cortes": 1,
-        "conexiones": 1175
-      },
-      "150510": {
-        "cortes": 1,
-        "conexiones": 1136
+        "conexiones": 982
       },
       "020105": {
         "cortes": 1,
@@ -12828,49 +12839,139 @@
         "cortes": 1,
         "conexiones": 878
       },
+      "110207": {
+        "cortes": 1,
+        "conexiones": 777
+      },
       "160501": {
         "cortes": 1,
         "conexiones": 687
       },
-      "230106": {
+      "040706": {
         "cortes": 1,
-        "conexiones": 600
+        "conexiones": 540
       },
       "150512": {
         "cortes": 1,
         "conexiones": 479
       },
-      "040129": {
+      "110202": {
         "cortes": 1,
-        "conexiones": 322
+        "conexiones": 446
       },
       "150504": {
         "cortes": 1,
         "conexiones": 301
       },
+      "180101": {
+        "cortes": 1,
+        "conexiones": 240
+      },
       "110204": {
         "cortes": 1,
         "conexiones": 238
       },
-      "010101": {
-        "cortes": 1,
-        "conexiones": 170
-      },
       "150515": {
         "cortes": 1,
         "conexiones": 60
-      },
-      "080103": {
-        "cortes": 1,
-        "conexiones": 50
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-15T12:47:59Z"
+    "leido": "2026-12-16T06:42:56Z"
   },
   "incendios": {
-    "total": 300,
+    "total": 44,
     "lista": [
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.58977,
+        "lon": -71.36335
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.5894,
+        "lon": -71.36006
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Polobaya, Arequipa",
+        "distrito": "040114",
+        "cobertura": "Cobertura Forestal",
+        "lat": -16.58433,
+        "lon": -71.36101
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Yura, Arequipa",
+        "distrito": "040128",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.93875,
+        "lon": -71.70247
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Yura, Arequipa",
+        "distrito": "040128",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.93839,
+        "lon": -71.69939
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "Yura, Arequipa",
+        "distrito": "040128",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.9346,
+        "lon": -71.69789
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "San Pedro De Palco, Ayacucho",
+        "distrito": "050618",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -14.38488,
+        "lon": -74.63293
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "San Pedro De Palco, Ayacucho",
+        "distrito": "050618",
+        "cobertura": "Cobertura Forestal",
+        "lat": -14.37902,
+        "lon": -74.63632
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:45",
+        "lugar": "San Pedro De Palco, Ayacucho",
+        "distrito": "050618",
+        "cobertura": "Cobertura Forestal",
+        "lat": -14.37836,
+        "lon": -74.6301
+      },
+      {
+        "fecha": "2026-12-15",
+        "hora": "12:10",
+        "lugar": "Ocros, Ancash",
+        "distrito": "021401",
+        "cobertura": "Cobertura Forestal",
+        "lat": -10.3965,
+        "lon": -77.38521
+      },
       {
         "fecha": "2026-12-14",
         "hora": "6:00",
@@ -12963,6 +13064,15 @@
       },
       {
         "fecha": "2026-12-14",
+        "hora": "14:04",
+        "lugar": "Molinos, Junin",
+        "distrito": "120418",
+        "cobertura": "Cobertura Forestal",
+        "lat": -11.69017,
+        "lon": -75.41711
+      },
+      {
+        "fecha": "2026-12-14",
         "hora": "14:02",
         "lugar": "San Cristobal, Moquegua",
         "distrito": "180105",
@@ -13043,24 +13153,6 @@
         "lon": -73.19506
       },
       {
-        "fecha": "2026-12-14",
-        "hora": "01:29",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12789,
-        "lon": -75.00921
-      },
-      {
-        "fecha": "2026-12-14",
-        "hora": "01:29",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12735,
-        "lon": -75.01268
-      },
-      {
         "fecha": "2026-12-13",
         "hora": "18:30",
         "lugar": "Pariahuanca, Junin",
@@ -13068,105 +13160,6 @@
         "cobertura": "Cobertura Agrícola",
         "lat": -12.04237,
         "lon": -74.76611
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57879,
-        "lon": -74.46099
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57843,
-        "lon": -74.46222
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57794,
-        "lon": -74.45669
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57763,
-        "lon": -74.45832
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57354,
-        "lon": -74.46497
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57303,
-        "lon": -74.46243
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.5726,
-        "lon": -74.46323
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57203,
-        "lon": -74.46044
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Talavera, Apurimac",
-        "distrito": "030216",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57723,
-        "lon": -73.41878
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Talavera, Apurimac",
-        "distrito": "030216",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57289,
-        "lon": -73.42117
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:21",
-        "lugar": "Talavera, Apurimac",
-        "distrito": "030216",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57215,
-        "lon": -73.41756
       },
       {
         "fecha": "2026-12-13",
@@ -13215,69 +13208,6 @@
       },
       {
         "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59776,
-        "lon": -71.35984
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59649,
-        "lon": -71.35428
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.59327,
-        "lon": -71.35893
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "Polobaya, Arequipa",
-        "distrito": "040114",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.592,
-        "lon": -71.3532
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "San Cristobal, Moquegua",
-        "distrito": "180105",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.62683,
-        "lon": -70.57746
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "14:19",
-        "lugar": "San Cristobal, Moquegua",
-        "distrito": "180105",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.62626,
-        "lon": -70.57686
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "San Cristobal, Moquegua",
-        "distrito": "180105",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.62848,
-        "lon": -70.57645
-      },
-      {
-        "fecha": "2026-12-13",
         "hora": "13:23",
         "lugar": "Huanipaca, Apurimac",
         "distrito": "030105",
@@ -13306,60 +13236,6 @@
       {
         "fecha": "2026-12-13",
         "hora": "13:23",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57409,
-        "lon": -74.4649
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57246,
-        "lon": -74.46526
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.56906,
-        "lon": -74.46562
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.5775,
-        "lon": -74.46468
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57694,
-        "lon": -74.46079
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
-        "lugar": "Colcabamba, Huancavelica",
-        "distrito": "090705",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.32491,
-        "lon": -74.71519
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "13:23",
         "lugar": "Acraquia, Huancavelica",
         "distrito": "090703",
         "cobertura": "Cobertura Agrícola",
@@ -13377,210 +13253,12 @@
       },
       {
         "fecha": "2026-12-13",
-        "hora": "12:41",
-        "lugar": "San Cristobal, Moquegua",
-        "distrito": "180105",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.62604,
-        "lon": -70.57295
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.90347,
-        "lon": -75.30748
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.89919,
-        "lon": -75.30714
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.578,
-        "lon": -74.46329
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57753,
-        "lon": -74.46692
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57552,
-        "lon": -74.46114
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57498,
-        "lon": -74.46518
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57453,
-        "lon": -74.46852
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57386,
-        "lon": -74.46006
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57334,
-        "lon": -74.46418
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:48",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57077,
-        "lon": -74.46253
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:46",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12901,
-        "lon": -75.01082
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:46",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12551,
-        "lon": -75.00674
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:46",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.12502,
-        "lon": -75.01023
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:46",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -8.08771,
-        "lon": -75.21454
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "01:46",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80647,
-        "lon": -74.68199
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:52",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.90156,
-        "lon": -75.30855
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:52",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57535,
-        "lon": -74.46036
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:52",
-        "lugar": "Totos, Ayacucho",
-        "distrito": "050206",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.57458,
-        "lon": -74.4646
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:52",
-        "lugar": "Salamanca, Arequipa",
-        "distrito": "040607",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.52361,
-        "lon": -72.86666
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:52",
-        "lugar": "Nuñoa, Puno",
-        "distrito": "210806",
-        "cobertura": "Cobertura Forestal",
-        "lat": -14.61784,
-        "lon": -70.59292
-      },
-      {
-        "fecha": "2026-12-13",
         "hora": "00:50",
-        "lugar": "Nueva Requena, Ucayali",
-        "distrito": "250106",
+        "lugar": "Acoria, Huancavelica",
+        "distrito": "090103",
         "cobertura": "Cobertura Forestal",
-        "lat": -8.12638,
-        "lon": -75.00719
-      },
-      {
-        "fecha": "2026-12-13",
-        "hora": "00:50",
-        "lugar": "Padre Marquez, Loreto",
-        "distrito": "160603",
-        "cobertura": "Cobertura Forestal",
-        "lat": -7.80377,
-        "lon": -74.67911
+        "lat": -12.54947,
+        "lon": -74.71423
       },
       {
         "fecha": "2026-12-13",
@@ -13588,12 +13266,21 @@
         "lugar": "Acoria, Huancavelica",
         "distrito": "090103",
         "cobertura": "Cobertura Forestal",
-        "lat": -12.54947,
-        "lon": -74.71423
+        "lat": -12.54585,
+        "lon": -74.70953
+      },
+      {
+        "fecha": "2026-12-13",
+        "hora": "00:50",
+        "lugar": "Acoria, Huancavelica",
+        "distrito": "090103",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -12.54533,
+        "lon": -74.71244
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-15T12:48:01Z"
+    "leido": "2026-12-16T06:42:57Z"
   },
   "phisis": {
     "estaciones": [
@@ -15843,27 +15530,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-15T12:48:03Z"
+    "leido": "2026-12-16T06:42:59Z"
   },
   "dhn": {
-    "generado": "2026-12-14T14:55:32Z",
+    "generado": "2026-12-15T15:57:38Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.8681,
-      "tsm_fecha": "2026-12-13",
-      "atsm_actual": 6.3068,
-      "atsm_fecha": "2026-12-13",
+      "tsm_actual": 28.8355,
+      "tsm_fecha": "2026-12-14",
+      "atsm_actual": 6.2002,
+      "atsm_fecha": "2026-12-14",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.2661,
-        "dias": 13
+        "valor": 6.2614,
+        "dias": 14
       },
       "atsm": [
-        {
-          "fecha": "2026-10-15",
-          "valor": 5.758
-        },
         {
           "fecha": "2026-10-16",
           "valor": 5.7086
@@ -16099,24 +15782,24 @@
         {
           "fecha": "2026-12-13",
           "valor": 6.3068
+        },
+        {
+          "fecha": "2026-12-14",
+          "valor": 6.2002
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.0819,
-      "tsm_fecha": "2026-12-13",
-      "atsm_actual": 3.5044,
-      "atsm_fecha": "2026-12-13",
+      "tsm_actual": 30.0975,
+      "tsm_fecha": "2026-12-14",
+      "atsm_actual": 3.5233,
+      "atsm_fecha": "2026-12-14",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.482,
-        "dias": 13
+        "valor": 3.485,
+        "dias": 14
       },
       "atsm": [
-        {
-          "fecha": "2026-10-15",
-          "valor": 3.1618
-        },
         {
           "fecha": "2026-10-16",
           "valor": 3.2502
@@ -16352,10 +16035,14 @@
         {
           "fecha": "2026-12-13",
           "valor": 3.5044
+        },
+        {
+          "fecha": "2026-12-14",
+          "valor": 3.5233
         }
       ]
     },
-    "leido": "2026-12-15T12:48:04Z"
+    "leido": "2026-12-16T06:43:00Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16401,7 +16088,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-15T12:48:04Z"
+    "leido": "2026-12-16T06:43:01Z"
   },
   "enfen_docs": {
     "docs": [

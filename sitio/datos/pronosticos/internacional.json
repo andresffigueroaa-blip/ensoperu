@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-15T12:48:04Z",
+  "actualizado": "2026-12-16T06:43:01Z",
   "fallas": [],
   "cpc": {
     "emitido": "2026-12-10",
@@ -519,18 +519,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-10",
-      "pc1": 0.278,
-      "pc2": -1.239,
-      "amplitud": 1.27
+      "fecha": "2026-12-11",
+      "pc1": 0.285,
+      "pc2": -1.223,
+      "amplitud": 1.26
     },
     "serie": [
-      {
-        "fecha": "2026-10-27",
-        "pc1": 0.264,
-        "pc2": 1.371,
-        "amplitud": 1.4
-      },
       {
         "fecha": "2026-10-28",
         "pc1": 0.244,
@@ -773,27 +767,33 @@
       },
       {
         "fecha": "2026-12-07",
-        "pc1": 0.043,
-        "pc2": -1.112,
-        "amplitud": 1.11
+        "pc1": 0.052,
+        "pc2": -1.129,
+        "amplitud": 1.13
       },
       {
         "fecha": "2026-12-08",
-        "pc1": 0.169,
-        "pc2": -1.177,
-        "amplitud": 1.19
+        "pc1": 0.159,
+        "pc2": -1.188,
+        "amplitud": 1.2
       },
       {
         "fecha": "2026-12-09",
-        "pc1": 0.217,
-        "pc2": -1.243,
+        "pc1": 0.197,
+        "pc2": -1.246,
         "amplitud": 1.26
       },
       {
         "fecha": "2026-12-10",
-        "pc1": 0.278,
-        "pc2": -1.239,
-        "amplitud": 1.27
+        "pc1": 0.243,
+        "pc2": -1.241,
+        "amplitud": 1.26
+      },
+      {
+        "fecha": "2026-12-11",
+        "pc1": 0.285,
+        "pc2": -1.223,
+        "amplitud": 1.26
       }
     ],
     "activa": true,
@@ -810,28 +810,71 @@
             "ciudades": [
               "Cajamarca",
               "Chiclayo",
+              "Huaraz",
+              "Lima",
               "Piura",
               "Trujillo",
               "Tumbes"
             ]
+          },
+          {
+            "tipo": "DRY",
+            "ciudades": [
+              "Puerto Maldonado"
+            ]
+          },
+          {
+            "tipo": "WARM",
+            "ciudades": [
+              "Cusco",
+              "Iquitos",
+              "Pucallpa",
+              "Puerto Maldonado",
+              "Puno"
+            ]
           }
         ],
-        "emitido": "2026-12-08",
-        "desde": "2026-12-16",
-        "hasta": "2026-12-22"
+        "emitido": "2026-12-15",
+        "desde": "2026-12-23",
+        "hasta": "2026-12-29"
       },
       "W3": {
         "zonas": [
           {
             "tipo": "WET",
             "ciudades": [
+              "Cajamarca",
+              "Chiclayo",
+              "Huaraz",
+              "Lima",
+              "Piura",
+              "Trujillo",
               "Tumbes"
+            ]
+          },
+          {
+            "tipo": "DRY",
+            "ciudades": [
+              "Puerto Maldonado"
+            ]
+          },
+          {
+            "tipo": "WARM",
+            "ciudades": [
+              "Arequipa",
+              "Ayacucho",
+              "Cusco",
+              "Iquitos",
+              "Pucallpa",
+              "Puerto Maldonado",
+              "Puno",
+              "Tacna"
             ]
           }
         ],
-        "emitido": "2026-12-08",
-        "desde": "2026-12-23",
-        "hasta": "2026-12-29"
+        "emitido": "2026-12-15",
+        "desde": "2026-12-30",
+        "hasta": "2027-01-05"
       }
     }
   },
@@ -918,18 +961,18 @@
       "titulo": "Zonas de riesgo tropical, semanas 2 y 3",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghaz/gth_full.png",
-      "huella": "a07db973b343",
+      "huella": "c3ec2c3b08ac",
       "archivo": "gth.png",
-      "fecha": "2026-12-08"
+      "fecha": "2026-12-15"
     },
     {
       "id": "chirps10",
       "titulo": "Lluvia pronosticada a 10 días, Sudamérica",
       "fuente": "CIIFEN (CHIRPS-GEFS)",
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
-      "huella": "b029399dbab2",
+      "huella": "801b47cedf39",
       "archivo": "chirps10.png",
-      "fecha": "2026-12-12"
+      "fecha": "2026-12-15"
     }
   ]
 }
