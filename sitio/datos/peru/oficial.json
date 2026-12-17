@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-17T19:23:57Z",
+  "actualizado": "2026-12-17T19:31:26Z",
   "fallas": [
     "coen",
     "quebradas",
@@ -492,7 +492,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-17T19:23:57Z"
+    "leido": "2026-12-17T19:31:27Z"
   },
   "escenario": {
     "vigente": true,
@@ -2135,7 +2135,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-17T19:23:59Z"
+    "leido": "2026-12-17T19:31:32Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -11797,11 +11797,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-17T19:24:10Z"
+    "leido": "2026-12-17T19:34:33Z"
   },
   "agua": {
-    "total": 67,
-    "conexiones": 377364,
+    "total": 68,
+    "conexiones": 383012,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -11992,6 +11992,16 @@
         "inicio": "2026-12-16",
         "restablece": "2026-12-17",
         "distrito": "070101"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Surquillo, Lima",
+        "conexiones": 5648,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-18",
+        "distrito": "150141"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -12392,16 +12402,6 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "110202"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Cerro Azul, Lima",
-        "conexiones": 301,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-11",
-        "restablece": "2027-01-11",
-        "distrito": "150504"
       }
     ],
     "distritos": {
@@ -12480,6 +12480,10 @@
       "070101": {
         "cortes": 1,
         "conexiones": 5889
+      },
+      "150141": {
+        "cortes": 1,
+        "conexiones": 5648
       },
       "040104": {
         "cortes": 1,
@@ -12675,7 +12679,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-17T19:24:11Z"
+    "leido": "2026-12-17T19:35:15Z"
   },
   "incendios": {
     "total": 132,
@@ -13402,7 +13406,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-17T19:24:11Z"
+    "leido": "2026-12-17T19:35:16Z"
   },
   "phisis": {
     "estaciones": [
@@ -15662,7 +15666,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-17T19:24:28Z"
+    "leido": "2026-12-17T19:35:18Z"
   },
   "dhn": {
     "generado": "2026-12-17T14:36:38Z",
@@ -16174,7 +16178,7 @@
         }
       ]
     },
-    "leido": "2026-12-17T19:24:28Z"
+    "leido": "2026-12-17T19:35:20Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16212,7 +16216,7 @@
       },
       {
         "nombre": "Upiscocha",
-        "semaforo": "verde",
+        "semaforo": "amarillo",
         "altitud": 4700.0,
         "lat": -13.774011,
         "lon": -71.25605,
@@ -16220,7 +16224,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-17T19:24:29Z"
+    "leido": "2026-12-17T19:35:20Z"
   },
   "enfen_docs": {
     "docs": [
