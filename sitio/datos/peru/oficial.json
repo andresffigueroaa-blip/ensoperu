@@ -1,11 +1,11 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-17T20:24:05Z",
+  "actualizado": "2026-12-17T20:27:33Z",
   "fallas": [
     "coen",
     "quebradas",
     "hidro",
-    "prono"
+    "agua"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -493,7 +493,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-17T20:24:06Z"
+    "leido": "2026-12-17T20:27:35Z"
   },
   "escenario": {
     "vigente": true,
@@ -2136,7 +2136,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-17T20:24:07Z"
+    "leido": "2026-12-17T20:27:40Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -11814,7 +11814,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-17T20:24:21Z"
+    "leido": "2026-12-17T20:30:41Z"
   },
   "agua": {
     "total": 69,
@@ -12700,11 +12700,66 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-17T20:24:22Z"
+    "leido": "2026-12-17T20:24:22Z",
+    "atrasado": false
   },
   "incendios": {
-    "total": 132,
+    "total": 138,
     "lista": [
+      {
+        "fecha": "2026-12-17",
+        "hora": "13:40",
+        "lugar": "Puyusca, Ayacucho",
+        "distrito": "050706",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.19051,
+        "lon": -73.6888
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora": "13:40",
+        "lugar": "Chumpi, Ayacucho",
+        "distrito": "050702",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.19051,
+        "lon": -73.70677
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora": "13:30",
+        "lugar": "Chumpi, Ayacucho",
+        "distrito": "050702",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.17255,
+        "lon": -73.70677
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora": "13:20",
+        "lugar": "Chumpi, Ayacucho",
+        "distrito": "050702",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.17255,
+        "lon": -73.6888
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora": "13:10",
+        "lugar": "Chumpi, Ayacucho",
+        "distrito": "050702",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.17255,
+        "lon": -73.72474
+      },
+      {
+        "fecha": "2026-12-17",
+        "hora": "12:40",
+        "lugar": "Chumpi, Ayacucho",
+        "distrito": "050702",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -15.13661,
+        "lon": -73.70677
+      },
       {
         "fecha": "2026-12-16",
         "hora": "16:20",
@@ -13370,64 +13425,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -16.38766,
         "lon": -69.70222
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "12:26",
-        "lugar": "Ilave, Puno",
-        "distrito": "210501",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.3872,
-        "lon": -69.69769
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "12:26",
-        "lugar": "Ilave, Puno",
-        "distrito": "210501",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -16.3811,
-        "lon": -69.69946
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "12:26",
-        "lugar": "Ilave, Puno",
-        "distrito": "210501",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.38061,
-        "lon": -69.6946
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "12:20",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.48409,
-        "lon": -71.31725
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "12:00",
-        "lugar": "San Cristobal, Moquegua",
-        "distrito": "090707",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.74703,
-        "lon": -70.69151
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "11:00",
-        "lugar": "Putina, Puno",
-        "distrito": "211001",
-        "cobertura": "Cobertura Forestal",
-        "lat": -14.81457,
-        "lon": -69.77697
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-17T20:24:23Z"
+    "leido": "2026-12-17T20:32:13Z"
   },
   "phisis": {
     "estaciones": [
@@ -15688,7 +15689,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-17T20:24:45Z"
+    "leido": "2026-12-17T20:32:14Z"
   },
   "dhn": {
     "generado": "2026-12-17T14:36:38Z",
@@ -16200,7 +16201,7 @@
         }
       ]
     },
-    "leido": "2026-12-17T20:24:45Z"
+    "leido": "2026-12-17T20:32:16Z"
   },
   "inaigem": {
     "estaciones": [
@@ -16246,7 +16247,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-17T20:24:46Z"
+    "leido": "2026-12-17T20:32:17Z"
   },
   "enfen_docs": {
     "docs": [
