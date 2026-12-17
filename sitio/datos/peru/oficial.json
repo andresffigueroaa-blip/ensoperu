@@ -1,9 +1,8 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-17T12:37:46Z",
+  "actualizado": "2026-12-17T13:13:01Z",
   "fallas": [
     "coen",
-    "indeci_rss",
     "quebradas",
     "hidro"
   ],
@@ -493,8 +492,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-17T12:31:14Z",
-    "atrasado": false
+    "leido": "2026-12-17T13:13:02Z"
   },
   "escenario": {
     "vigente": true,
@@ -2137,7 +2135,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-17T12:39:21Z"
+    "leido": "2026-12-17T13:13:08Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -11399,11 +11397,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-17T12:42:23Z"
+    "leido": "2026-12-17T13:16:09Z"
   },
   "agua": {
-    "total": 56,
-    "conexiones": 298275,
+    "total": 58,
+    "conexiones": 302572,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -11676,6 +11674,26 @@
         "distrito": "150108"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Rimac, Lima",
+        "conexiones": 2742,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-17",
+        "distrito": "150128"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 2580,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-17",
+        "distrito": "150114"
+      },
+      {
         "eps": "EPS EMAPAT S.A._",
         "lugar": "Las Piedras, Madre De Dios",
         "conexiones": 2500,
@@ -11684,16 +11702,6 @@
         "inicio": "2026-12-17",
         "restablece": "2026-12-18",
         "distrito": "170103"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "La Molina, Lima",
-        "conexiones": 2429,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-22",
-        "restablece": "2026-12-23",
-        "distrito": "150114"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -11754,6 +11762,16 @@
         "inicio": "2026-12-16",
         "restablece": "2026-12-17",
         "distrito": "150143"
+      },
+      {
+        "eps": "EPS SEMAPACH S.A",
+        "lugar": "Chincha Baja, Ica",
+        "conexiones": 1542,
+        "tipo": "Imprevista",
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-16",
+        "restablece": "2026-12-18",
+        "distrito": "110204"
       },
       {
         "eps": "EPS MARAÑON S.A.",
@@ -11946,16 +11964,6 @@
         "distrito": "150504"
       },
       {
-        "eps": "EPS SEMAPACH S.A",
-        "lugar": "Chincha Baja, Ica",
-        "conexiones": 238,
-        "tipo": "Programada",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-14",
-        "restablece": "2026-12-17",
-        "distrito": "110204"
-      },
-      {
         "eps": "EPS MUNICIPAL MANTARO S.A.",
         "lugar": "Yauyos, Junin",
         "conexiones": 100,
@@ -11964,6 +11972,16 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "120434"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "Paucartambo, Cusco",
+        "conexiones": 100,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-17",
+        "restablece": "2026-12-17",
+        "distrito": "081101"
       }
     ],
     "distritos": {
@@ -12075,13 +12093,17 @@
         "cortes": 1,
         "conexiones": 2800
       },
-      "170103": {
+      "150128": {
         "cortes": 1,
-        "conexiones": 2500
+        "conexiones": 2742
       },
       "150114": {
         "cortes": 1,
-        "conexiones": 2429
+        "conexiones": 2580
+      },
+      "170103": {
+        "cortes": 1,
+        "conexiones": 2500
       },
       "040112": {
         "cortes": 1,
@@ -12106,6 +12128,10 @@
       "150143": {
         "cortes": 1,
         "conexiones": 1786
+      },
+      "110204": {
+        "cortes": 1,
+        "conexiones": 1542
       },
       "060801": {
         "cortes": 1,
@@ -12183,17 +12209,17 @@
         "cortes": 1,
         "conexiones": 301
       },
-      "110204": {
-        "cortes": 1,
-        "conexiones": 238
-      },
       "120434": {
+        "cortes": 1,
+        "conexiones": 100
+      },
+      "081101": {
         "cortes": 1,
         "conexiones": 100
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-17T12:42:26Z"
+    "leido": "2026-12-17T13:16:12Z"
   },
   "incendios": {
     "total": 128,
@@ -12920,7 +12946,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-17T12:42:27Z"
+    "leido": "2026-12-17T13:16:13Z"
   },
   "phisis": {
     "estaciones": [
@@ -15180,7 +15206,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-17T12:42:30Z"
+    "leido": "2026-12-17T13:16:17Z"
   },
   "dhn": {
     "generado": "2026-12-16T14:28:35Z",
@@ -15692,7 +15718,7 @@
         }
       ]
     },
-    "leido": "2026-12-17T12:42:31Z"
+    "leido": "2026-12-17T13:16:18Z"
   },
   "inaigem": {
     "estaciones": [
@@ -15738,7 +15764,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-17T12:42:32Z"
+    "leido": "2026-12-17T13:16:19Z"
   },
   "enfen_docs": {
     "docs": [
