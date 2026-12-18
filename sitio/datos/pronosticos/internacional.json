@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-18T14:29:06Z",
-  "fallas": [],
+  "actualizado": "2026-12-18T20:42:35Z",
+  "fallas": [
+    "ciifen"
+  ],
   "cpc": {
     "emitido": "2026-12-10",
     "estado": "El Niño Advisory",
@@ -519,18 +521,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-13",
-      "pc1": 0.18,
-      "pc2": -1.214,
-      "amplitud": 1.23
+      "fecha": "2026-12-14",
+      "pc1": 0.156,
+      "pc2": -0.988,
+      "amplitud": 1.0
     },
     "serie": [
-      {
-        "fecha": "2026-10-30",
-        "pc1": 0.228,
-        "pc2": 0.773,
-        "amplitud": 0.81
-      },
       {
         "fecha": "2026-10-31",
         "pc1": 0.27,
@@ -773,27 +769,33 @@
       },
       {
         "fecha": "2026-12-10",
-        "pc1": 0.162,
-        "pc2": -1.222,
-        "amplitud": 1.23
+        "pc1": 0.168,
+        "pc2": -1.102,
+        "amplitud": 1.12
       },
       {
         "fecha": "2026-12-11",
-        "pc1": 0.182,
-        "pc2": -1.205,
-        "amplitud": 1.22
+        "pc1": 0.185,
+        "pc2": -1.072,
+        "amplitud": 1.09
       },
       {
         "fecha": "2026-12-12",
-        "pc1": 0.147,
-        "pc2": -1.178,
-        "amplitud": 1.19
+        "pc1": 0.155,
+        "pc2": -1.029,
+        "amplitud": 1.04
       },
       {
         "fecha": "2026-12-13",
-        "pc1": 0.18,
-        "pc2": -1.214,
-        "amplitud": 1.23
+        "pc1": 0.182,
+        "pc2": -1.033,
+        "amplitud": 1.05
+      },
+      {
+        "fecha": "2026-12-14",
+        "pc1": 0.156,
+        "pc2": -0.988,
+        "amplitud": 1.0
       }
     ],
     "activa": true,
@@ -894,7 +896,8 @@
       "titulo": "Boletin_oceano_septiembre_2026",
       "fecha": "2026-10-02",
       "url": "https://ciifen.org/wp-content/uploads/2026/10/Boletin_oceano_septiembre_2026.pdf"
-    }
+    },
+    "atrasado": true
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (November 2026)",
