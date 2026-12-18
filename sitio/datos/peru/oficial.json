@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-18T13:39:30Z",
+  "actualizado": "2026-12-18T13:41:35Z",
   "fallas": [
     "coen",
     "quebradas",
@@ -492,7 +492,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-18T13:39:30Z"
+    "leido": "2026-12-18T13:41:36Z"
   },
   "escenario": {
     "vigente": true,
@@ -1894,7 +1894,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-18T13:39:31Z"
+    "leido": "2026-12-18T13:41:39Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -11396,11 +11396,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-18T13:39:41Z"
+    "leido": "2026-12-18T13:44:40Z"
   },
   "agua": {
     "total": 59,
-    "conexiones": 338628,
+    "conexiones": 339932,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -11743,6 +11743,16 @@
         "distrito": "100111"
       },
       {
+        "eps": "EPS SEMAPACH S.A",
+        "lugar": "Chincha Baja, Ica",
+        "conexiones": 1542,
+        "tipo": "Imprevista",
+        "motivo": "Trabajos de mejoramiento/rehabilitación",
+        "inicio": "2026-12-18",
+        "restablece": "2026-12-19",
+        "distrito": "110204"
+      },
+      {
         "eps": "EPS MARAÑON S.A.",
         "lugar": "Jaen, Cajamarca",
         "conexiones": 1459,
@@ -11953,16 +11963,6 @@
         "distrito": "150504"
       },
       {
-        "eps": "EPS SEMAPACH S.A",
-        "lugar": "Chincha Baja, Ica",
-        "conexiones": 238,
-        "tipo": "Imprevista",
-        "motivo": "Trabajos de mejoramiento/rehabilitación",
-        "inicio": "2026-12-16",
-        "restablece": "2026-12-18",
-        "distrito": "110204"
-      },
-      {
         "eps": "EPS MUNICIPAL MANTARO S.A.",
         "lugar": "Yauyos, Junin",
         "conexiones": 100,
@@ -12130,6 +12130,10 @@
         "cortes": 1,
         "conexiones": 1652
       },
+      "110204": {
+        "cortes": 1,
+        "conexiones": 1542
+      },
       "060801": {
         "cortes": 1,
         "conexiones": 1459
@@ -12214,10 +12218,6 @@
         "cortes": 1,
         "conexiones": 301
       },
-      "110204": {
-        "cortes": 1,
-        "conexiones": 238
-      },
       "120434": {
         "cortes": 1,
         "conexiones": 100
@@ -12232,7 +12232,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-18T13:39:41Z"
+    "leido": "2026-12-18T13:44:43Z"
   },
   "incendios": {
     "total": 176,
@@ -12959,7 +12959,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-18T13:39:42Z"
+    "leido": "2026-12-18T13:44:44Z"
   },
   "phisis": {
     "estaciones": [
@@ -15219,7 +15219,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-18T13:39:44Z"
+    "leido": "2026-12-18T13:44:46Z"
   },
   "dhn": {
     "generado": "2026-12-17T14:36:38Z",
@@ -15731,7 +15731,7 @@
         }
       ]
     },
-    "leido": "2026-12-18T13:39:44Z"
+    "leido": "2026-12-18T13:44:47Z"
   },
   "inaigem": {
     "estaciones": [
@@ -15777,7 +15777,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-18T13:39:44Z"
+    "leido": "2026-12-18T13:44:48Z"
   },
   "enfen_docs": {
     "docs": [
