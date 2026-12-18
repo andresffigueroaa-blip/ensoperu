@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-18T14:24:47Z",
+  "generado": "2026-12-18T14:29:52Z",
   "fecha": "2026-12-18",
   "lectura": [
     {
@@ -22,15 +22,15 @@
       "url": "https://open-meteo.com/en/docs"
     },
     {
-      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 6, entre ellos La Leche, Piura, Chancay-Lambayeque, Marañón; es orientativo. En la última lectura, 1 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
+      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 7, entre ellos La Leche, Piura, Chancay-Lambayeque, Marañón; es orientativo. En la última lectura, 1 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-18T14:24:47Z",
+      "fecha": "2026-12-18T14:29:52Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 104 distritos en riesgo muy alto por lluvia, hasta el 20 de diciembre; en ellos viven 749 229 personas (suma ENSO Perú de los 2 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-18T14:24:01Z",
+      "fecha": "2026-12-18T14:25:58Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -347,7 +347,8 @@
       "estacional": 204,
       "rios_altos": [
         "La Leche",
-        "Chancay-Lambayeque"
+        "Chancay-Lambayeque",
+        "Zaña"
       ]
     },
     "15": {
@@ -1874,8 +1875,8 @@
       "lugar": "Puente Sánchez Cerro",
       "region": "20",
       "hoy": 381.82,
-      "pico": 508.33,
-      "fecha_pico": "2026-12-29",
+      "pico": 500.19,
+      "fecha_pico": "2027-01-01",
       "p90": 230.7,
       "p99": 1204.6,
       "nivel": "elevado"
@@ -1886,8 +1887,8 @@
       "lugar": "Racarrumi",
       "region": "14",
       "hoy": 106.4,
-      "pico": 205.54,
-      "fecha_pico": "2026-12-27",
+      "pico": 210.84,
+      "fecha_pico": "2027-01-01",
       "p90": 103.0,
       "p99": 217.3,
       "nivel": "elevado"
@@ -1898,8 +1899,8 @@
       "lugar": "Borja",
       "region": "16",
       "hoy": 6697.85,
-      "pico": 9014.71,
-      "fecha_pico": "2026-12-24",
+      "pico": 10231.94,
+      "fecha_pico": "2027-01-01",
       "p90": 7978.9,
       "p99": 10913.4,
       "nivel": "elevado"
@@ -1910,8 +1911,8 @@
       "lugar": "El Tigre",
       "region": "24",
       "hoy": 517.8,
-      "pico": 628.51,
-      "fecha_pico": "2026-12-30",
+      "pico": 671.98,
+      "fecha_pico": "2027-01-01",
       "p90": 591.9,
       "p99": 1409.6,
       "nivel": "elevado"
@@ -1922,10 +1923,22 @@
       "lugar": "Yurimaguas",
       "region": "16",
       "hoy": 4708.77,
-      "pico": 5983.12,
+      "pico": 6193.41,
       "fecha_pico": "2027-01-01",
       "p90": 5806.6,
       "p99": 7453.2,
+      "nivel": "elevado"
+    },
+    {
+      "id": "zana",
+      "nombre": "Zaña",
+      "lugar": "Batán",
+      "region": "14",
+      "hoy": 42.95,
+      "pico": 46.53,
+      "fecha_pico": "2027-01-01",
+      "p90": 45.1,
+      "p99": 111.9,
       "nivel": "elevado"
     }
   ],
@@ -2044,7 +2057,7 @@
   "totales": {
     "avisos": 0,
     "rojos": 0,
-    "rios_altos": 6,
+    "rios_altos": 7,
     "focos": 622,
     "distritos_riesgo_alto": 766
   }
