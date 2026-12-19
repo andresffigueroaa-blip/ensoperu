@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-19T12:34:43Z",
+  "actualizado": "2026-12-19T17:41:45Z",
   "fallas": [
     "coen",
     "quebradas",
@@ -492,7 +492,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-19T12:34:44Z"
+    "leido": "2026-12-19T17:41:46Z"
   },
   "escenario": {
     "vigente": true,
@@ -3329,7 +3329,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-19T12:34:49Z"
+    "leido": "2026-12-19T17:41:52Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -19358,12 +19358,22 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-19T12:37:51Z"
+    "leido": "2026-12-19T17:44:53Z"
   },
   "agua": {
-    "total": 52,
-    "conexiones": 262112,
+    "total": 57,
+    "conexiones": 416169,
     "cortes": [
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Comas, Lima",
+        "conexiones": 48112,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-20",
+        "distrito": "150110"
+      },
       {
         "eps": "SEDAPAL",
         "lugar": "San Juan De Lurigancho, Lima",
@@ -19376,6 +19386,26 @@
       },
       {
         "eps": "SEDAPAL",
+        "lugar": "Carabayllo, Lima",
+        "conexiones": 37083,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "150106"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Puente Piedra, Lima",
+        "conexiones": 29818,
+        "tipo": "Imprevista",
+        "motivo": "Problemas en colectores",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "150125"
+      },
+      {
+        "eps": "SEDAPAL",
         "lugar": "Independencia, Lima",
         "conexiones": 27920,
         "tipo": "Programada",
@@ -19383,6 +19413,16 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "150112"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa El Salvador, Lima",
+        "conexiones": 26114,
+        "tipo": "Imprevista",
+        "motivo": "Problemas en colectores",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "150142"
       },
       {
         "eps": "EPS SEDALORETO S.A.",
@@ -19403,6 +19443,16 @@
         "inicio": "2026-12-18",
         "restablece": "2026-12-19",
         "distrito": "040101"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Ate, Lima",
+        "conexiones": 18079,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-20",
+        "distrito": "150103"
       },
       {
         "eps": "SEDAPAL",
@@ -19435,6 +19485,16 @@
         "distrito": "230104"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Lurigancho, Lima",
+        "conexiones": 9635,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "150118"
+      },
+      {
         "eps": "EPS TACNA S.A.",
         "lugar": "Alto De La Alianza, Tacna",
         "conexiones": 9000,
@@ -19445,14 +19505,14 @@
         "distrito": "230102"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Puente Piedra, Lima",
-        "conexiones": 8210,
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Jacobo Hunter, Arequipa",
+        "conexiones": 8541,
         "tipo": "Imprevista",
         "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-18",
+        "inicio": "2026-12-19",
         "restablece": "2026-12-19",
-        "distrito": "150125"
+        "distrito": "040107"
       },
       {
         "eps": "EPSEL S.A.",
@@ -19463,16 +19523,6 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "140301"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Ate, Lima",
-        "conexiones": 7038,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-22",
-        "restablece": "2026-12-23",
-        "distrito": "150103"
       },
       {
         "eps": "EPS SEDACUSCO S.A.",
@@ -19503,16 +19553,6 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "230108"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Lurigancho, Lima",
-        "conexiones": 5267,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-23",
-        "restablece": "2026-12-24",
-        "distrito": "150118"
       },
       {
         "eps": "EPSEL S.A.",
@@ -19573,16 +19613,6 @@
         "inicio": "2026-12-19",
         "restablece": "2026-12-19",
         "distrito": "140308"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Carabayllo, Lima",
-        "conexiones": 3012,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-19",
-        "restablece": "2026-12-20",
-        "distrito": "150106"
       },
       {
         "eps": "SEDAPAL",
@@ -19765,16 +19795,6 @@
         "distrito": "160501"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Villa El Salvador, Lima",
-        "conexiones": 780,
-        "tipo": "Imprevista",
-        "motivo": "Fuga en conexión",
-        "inicio": "2026-12-18",
-        "restablece": "2026-12-19",
-        "distrito": "150142"
-      },
-      {
         "eps": "EPS SEMAPACH S.A",
         "lugar": "Pueblo Nuevo, Ica",
         "conexiones": 777,
@@ -19845,6 +19865,26 @@
         "distrito": "110202"
       },
       {
+        "eps": "EPS ILO S.A.",
+        "lugar": "Ilo, Moquegua",
+        "conexiones": 416,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "180301"
+      },
+      {
+        "eps": "EPS ILO S.A.",
+        "lugar": "Pacocha, Moquegua",
+        "conexiones": 366,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "180303"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Santiago De Surco, Lima",
         "conexiones": 347,
@@ -19863,6 +19903,16 @@
         "inicio": "2026-12-11",
         "restablece": "2027-01-11",
         "distrito": "150504"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "Santiago, Cusco",
+        "conexiones": 200,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "080106"
       },
       {
         "eps": "EPS MUNICIPAL MANTARO S.A.",
@@ -19886,13 +19936,29 @@
       }
     ],
     "distritos": {
+      "150110": {
+        "cortes": 1,
+        "conexiones": 48112
+      },
       "150132": {
         "cortes": 1,
         "conexiones": 39932
       },
+      "150106": {
+        "cortes": 1,
+        "conexiones": 37083
+      },
+      "150125": {
+        "cortes": 1,
+        "conexiones": 29818
+      },
       "150112": {
         "cortes": 1,
         "conexiones": 27920
+      },
+      "150142": {
+        "cortes": 1,
+        "conexiones": 26114
       },
       "160201": {
         "cortes": 1,
@@ -19901,6 +19967,10 @@
       "040101": {
         "cortes": 1,
         "conexiones": 18571
+      },
+      "150103": {
+        "cortes": 1,
+        "conexiones": 18079
       },
       "150111": {
         "cortes": 1,
@@ -19914,21 +19984,21 @@
         "cortes": 1,
         "conexiones": 11000
       },
+      "150118": {
+        "cortes": 1,
+        "conexiones": 9635
+      },
       "230102": {
         "cortes": 1,
         "conexiones": 9000
       },
-      "150125": {
+      "040107": {
         "cortes": 1,
-        "conexiones": 8210
+        "conexiones": 8541
       },
       "140301": {
         "cortes": 1,
         "conexiones": 8000
-      },
-      "150103": {
-        "cortes": 1,
-        "conexiones": 7038
       },
       "080101": {
         "cortes": 1,
@@ -19941,10 +20011,6 @@
       "230108": {
         "cortes": 1,
         "conexiones": 6100
-      },
-      "150118": {
-        "cortes": 1,
-        "conexiones": 5267
       },
       "140108": {
         "cortes": 1,
@@ -19969,10 +20035,6 @@
       "140308": {
         "cortes": 1,
         "conexiones": 3200
-      },
-      "150106": {
-        "cortes": 1,
-        "conexiones": 3012
       },
       "150108": {
         "cortes": 1,
@@ -20046,10 +20108,6 @@
         "cortes": 1,
         "conexiones": 855
       },
-      "150142": {
-        "cortes": 1,
-        "conexiones": 780
-      },
       "110207": {
         "cortes": 1,
         "conexiones": 777
@@ -20078,6 +20136,14 @@
         "cortes": 1,
         "conexiones": 446
       },
+      "180301": {
+        "cortes": 1,
+        "conexiones": 416
+      },
+      "180303": {
+        "cortes": 1,
+        "conexiones": 366
+      },
       "150140": {
         "cortes": 1,
         "conexiones": 347
@@ -20085,6 +20151,10 @@
       "150504": {
         "cortes": 1,
         "conexiones": 301
+      },
+      "080106": {
+        "cortes": 1,
+        "conexiones": 200
       },
       "120434": {
         "cortes": 1,
@@ -20096,11 +20166,83 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-19T12:37:52Z"
+    "leido": "2026-12-19T17:44:55Z"
   },
   "incendios": {
-    "total": 195,
+    "total": 94,
     "lista": [
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:35",
+        "lugar": "Huamatambo, Huancavelica",
+        "distrito": "090408",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.13858,
+        "lon": -75.68805
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:35",
+        "lugar": "Huamatambo, Huancavelica",
+        "distrito": "090408",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.13456,
+        "lon": -75.69145
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:35",
+        "lugar": "Huamatambo, Huancavelica",
+        "distrito": "090408",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -13.1352,
+        "lon": -75.68707
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:33",
+        "lugar": "Yarumayo, Huanuco",
+        "distrito": "100110",
+        "cobertura": "Cobertura Forestal",
+        "lat": -9.92786,
+        "lon": -76.42098
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:33",
+        "lugar": "Chingalpo, Ancash",
+        "distrito": "021905",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.39738,
+        "lon": -77.59789
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "01:33",
+        "lugar": "Chingalpo, Ancash",
+        "distrito": "021905",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.39685,
+        "lon": -77.60119
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "00:37",
+        "lugar": "Huamatambo, Huancavelica",
+        "distrito": "090408",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.14044,
+        "lon": -75.68974
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "00:37",
+        "lugar": "Huamatambo, Huancavelica",
+        "distrito": "090408",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.13443,
+        "lon": -75.69053
+      },
       {
         "fecha": "2026-12-18",
         "hora": "15:53",
@@ -20118,6 +20260,33 @@
         "cobertura": "Cobertura Forestal",
         "lat": -15.23624,
         "lon": -73.04958
+      },
+      {
+        "fecha": "2026-12-18",
+        "hora": "15:53",
+        "lugar": "Yarumayo, Huanuco",
+        "distrito": "100110",
+        "cobertura": "Cobertura Forestal",
+        "lat": -9.92726,
+        "lon": -76.42942
+      },
+      {
+        "fecha": "2026-12-18",
+        "hora": "15:53",
+        "lugar": "Yarumayo, Huanuco",
+        "distrito": "100110",
+        "cobertura": "Cobertura Forestal",
+        "lat": -9.92571,
+        "lon": -76.41801
+      },
+      {
+        "fecha": "2026-12-18",
+        "hora": "15:53",
+        "lugar": "Chingalpo, Ancash",
+        "distrito": "021905",
+        "cobertura": "Cobertura Forestal",
+        "lat": -8.39332,
+        "lon": -77.60258
       },
       {
         "fecha": "2026-12-18",
@@ -20193,6 +20362,15 @@
       },
       {
         "fecha": "2026-12-18",
+        "hora": "14:27",
+        "lugar": "Chaca, Ayacucho",
+        "distrito": "050412",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.80278,
+        "lon": -74.17442
+      },
+      {
+        "fecha": "2026-12-18",
         "hora": "13:32",
         "lugar": "Ayahuanco, Ayacucho",
         "distrito": "050402",
@@ -20208,6 +20386,15 @@
         "cobertura": "Cobertura Forestal",
         "lat": -12.59101,
         "lon": -74.32009
+      },
+      {
+        "fecha": "2026-12-18",
+        "hora": "13:30",
+        "lugar": "Chaca, Ayacucho",
+        "distrito": "050412",
+        "cobertura": "Cobertura Agrícola",
+        "lat": -12.80252,
+        "lon": -74.17088
       },
       {
         "fecha": "2026-12-18",
@@ -20599,15 +20786,6 @@
       {
         "fecha": "2026-12-17",
         "hora": "13:06",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.48145,
-        "lon": -71.33018
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "13:06",
         "lugar": "Tauripampa, Lima",
         "distrito": "151029",
         "cobertura": "Cobertura Forestal",
@@ -20662,24 +20840,6 @@
       {
         "fecha": "2026-12-16",
         "hora": "16:14",
-        "lugar": "Lambras, Huancavelica",
-        "distrito": "090724",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.06711,
-        "lon": -74.63995
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Los Chankas, Apurimac",
-        "distrito": "030611",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.42397,
-        "lon": -73.82777
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
         "lugar": "Santiago De Chocorvos, Huancavelica",
         "distrito": "090613",
         "cobertura": "Cobertura Forestal",
@@ -20716,15 +20876,6 @@
       {
         "fecha": "2026-12-16",
         "hora": "16:14",
-        "lugar": "Lambras, Huancavelica",
-        "distrito": "090724",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -12.06949,
-        "lon": -74.64529
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
         "lugar": "Santiago De Chocorvos, Huancavelica",
         "distrito": "090613",
         "cobertura": "Cobertura Agrícola",
@@ -20739,91 +20890,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.92125,
         "lon": -75.25933
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:12",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.48052,
-        "lon": -71.34073
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:12",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.47766,
-        "lon": -71.32442
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:30",
-        "lugar": "Ilave, Puno",
-        "distrito": "210501",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.39425,
-        "lon": -69.70028
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Lambras, Huancavelica",
-        "distrito": "090724",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.06958,
-        "lon": -74.63971
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Lambras, Huancavelica",
-        "distrito": "090724",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -12.06897,
-        "lon": -74.63647
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Lambras, Huancavelica",
-        "distrito": "090724",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.06418,
-        "lon": -74.64062
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.47225,
-        "lon": -71.32951
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.47138,
-        "lon": -71.32545
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "14:08",
-        "lugar": "Pocsi, Arequipa",
-        "distrito": "040113",
-        "cobertura": "Cobertura Forestal",
-        "lat": -16.47051,
-        "lon": -71.32142
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-19T12:37:54Z"
+    "leido": "2026-12-19T17:44:56Z"
   },
   "phisis": {
     "estaciones": [
@@ -23083,27 +23153,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-19T12:37:55Z"
+    "leido": "2026-12-19T17:44:58Z"
   },
   "dhn": {
-    "generado": "2026-12-18T15:09:45Z",
+    "generado": "2026-12-19T14:20:31Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.553,
-      "tsm_fecha": "2026-12-17",
-      "atsm_actual": 5.7333,
-      "atsm_fecha": "2026-12-17",
+      "tsm_actual": 28.3303,
+      "tsm_fecha": "2026-12-18",
+      "atsm_actual": 5.4466,
+      "atsm_fecha": "2026-12-18",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.2061,
-        "dias": 17
+        "valor": 6.1639,
+        "dias": 18
       },
       "atsm": [
-        {
-          "fecha": "2026-10-19",
-          "valor": 5.6862
-        },
         {
           "fecha": "2026-10-20",
           "valor": 5.6429
@@ -23339,24 +23405,24 @@
         {
           "fecha": "2026-12-17",
           "valor": 5.7333
+        },
+        {
+          "fecha": "2026-12-18",
+          "valor": 5.4466
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.0978,
-      "tsm_fecha": "2026-12-17",
-      "atsm_actual": 3.5347,
-      "atsm_fecha": "2026-12-17",
+      "tsm_actual": 30.0982,
+      "tsm_fecha": "2026-12-18",
+      "atsm_actual": 3.5322,
+      "atsm_fecha": "2026-12-18",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.4945,
-        "dias": 17
+        "valor": 3.4966,
+        "dias": 18
       },
       "atsm": [
-        {
-          "fecha": "2026-10-19",
-          "valor": 3.3062
-        },
         {
           "fecha": "2026-10-20",
           "valor": 3.2615
@@ -23592,10 +23658,14 @@
         {
           "fecha": "2026-12-17",
           "valor": 3.5347
+        },
+        {
+          "fecha": "2026-12-18",
+          "valor": 3.5322
         }
       ]
     },
-    "leido": "2026-12-19T12:37:56Z"
+    "leido": "2026-12-19T17:45:00Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23641,7 +23711,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-19T12:37:56Z"
+    "leido": "2026-12-19T17:45:00Z"
   },
   "enfen_docs": {
     "docs": [
