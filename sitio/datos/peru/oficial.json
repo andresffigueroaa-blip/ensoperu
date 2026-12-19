@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-19T17:41:45Z",
+  "actualizado": "2026-12-19T21:28:43Z",
   "fallas": [
     "coen",
     "quebradas",
@@ -421,6 +421,11 @@
   "indeci_rss": {
     "reportes": [
       {
+        "titulo": "REPORTE COMPLEMENTARIO N.° 17620 – 19/12/2026 / COEN – INDECI / 13:20 HORAS (Reporte N.° 10) DESLIZAMIENTO EN EL DISTRITO DE ASCENSIÓN – HUANCAVELICA 1. ANTECEDENTE:",
+        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1249-16-12-2026-coen-indeci-2030-horas-deslizamiento-en-el-distrito-del-ascension-huancavelica/",
+        "fecha": "2026-12-19T21:23"
+      },
+      {
         "titulo": "REPORTE COMPLEMENTARIO N.° 17619 – 19/12/2026/ COEN – INDECI / 07:20 HORAS (Reporte N. °2) VIENTOS FUERTES EN EL DISTRITO DE PALCA – HUANCAVELICA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1171-25-11-2026-coen-indeci-1215-horas-vientos-fuertes-en-el-distrito-de-palca-huancavelica/",
         "fecha": "2026-12-19T12:23"
@@ -466,11 +471,6 @@
         "fecha": "2026-12-19T11:20"
       },
       {
-        "titulo": "REPORTE COMPLEMENTARIO N.° 17610 – 19/12/2026 / COEN – INDECI / 05:40 HORAS (Reporte N.° 9) DESLIZAMIENTO EN EL DISTRITO DE ASCENSIÓN – HUANCAVELICA",
-        "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1249-16-12-2026-coen-indeci-2030-horas-deslizamiento-en-el-distrito-del-ascension-huancavelica/",
-        "fecha": "2026-12-19T11:12"
-      },
-      {
         "titulo": "REPORTE COMPLEMENTARIO N.° 17608 – 19/12/2026 / COEN – INDECI / 04:50 HORAS (Reporte N.° 1) VIENTOS FUERTES EN EL DISTRITO DE EL CARMEN – HUANCAVELICA",
         "enlace": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-17608-19-12-2026-coen-indeci-0450-horas-reporte-n-1-vientos-fuertes-en-el-distrito-de-el-carmen-huancavelica/",
         "fecha": "2026-12-19T10:22"
@@ -492,7 +492,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-19T17:41:46Z"
+    "leido": "2026-12-19T21:28:45Z"
   },
   "escenario": {
     "vigente": true,
@@ -3329,7 +3329,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-19T17:41:52Z"
+    "leido": "2026-12-19T21:28:49Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -19358,11 +19358,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-19T17:44:53Z"
+    "leido": "2026-12-19T21:31:50Z"
   },
   "agua": {
-    "total": 57,
-    "conexiones": 416169,
+    "total": 59,
+    "conexiones": 416705,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -19865,6 +19865,16 @@
         "distrito": "110202"
       },
       {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Punta De Bombon, Arequipa",
+        "conexiones": 436,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-19",
+        "distrito": "040706"
+      },
+      {
         "eps": "EPS ILO S.A.",
         "lugar": "Ilo, Moquegua",
         "conexiones": 416,
@@ -19923,6 +19933,16 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "120434"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "San Sebastian, Cusco",
+        "conexiones": 100,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-19",
+        "restablece": "2026-12-20",
+        "distrito": "080105"
       },
       {
         "eps": "EPS MUNICIPAL MANTARO S.A.",
@@ -20136,6 +20156,10 @@
         "cortes": 1,
         "conexiones": 446
       },
+      "040706": {
+        "cortes": 1,
+        "conexiones": 436
+      },
       "180301": {
         "cortes": 1,
         "conexiones": 416
@@ -20160,17 +20184,39 @@
         "cortes": 1,
         "conexiones": 100
       },
+      "080105": {
+        "cortes": 1,
+        "conexiones": 100
+      },
       "120401": {
         "cortes": 1,
         "conexiones": 60
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-19T17:44:55Z"
+    "leido": "2026-12-19T21:31:51Z"
   },
   "incendios": {
-    "total": 94,
+    "total": 70,
     "lista": [
+      {
+        "fecha": "2026-12-19",
+        "hora": "13:20",
+        "lugar": "Chucuito, Puno",
+        "distrito": "210106",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.9451,
+        "lon": -69.89791
+      },
+      {
+        "fecha": "2026-12-19",
+        "hora": "13:10",
+        "lugar": "Plateria, Puno",
+        "distrito": "210112",
+        "cobertura": "Cobertura Forestal",
+        "lat": -15.96306,
+        "lon": -69.89791
+      },
       {
         "fecha": "2026-12-19",
         "hora": "01:35",
@@ -20615,15 +20661,6 @@
       {
         "fecha": "2026-12-17",
         "hora": "13:49",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.91025,
-        "lon": -75.28744
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "13:49",
         "lugar": "Tomepampa, Arequipa",
         "distrito": "040810",
         "cobertura": "Cobertura Forestal",
@@ -20750,24 +20787,6 @@
       {
         "fecha": "2026-12-17",
         "hora": "13:06",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.9324,
-        "lon": -75.26195
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "13:06",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.91399,
-        "lon": -75.28703
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "13:06",
         "lugar": "Paucarcolla, Puno",
         "distrito": "210110",
         "cobertura": "Cobertura Forestal",
@@ -20809,91 +20828,10 @@
         "cobertura": "Cobertura Agrícola",
         "lat": -15.13661,
         "lon": -73.70677
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "12:30",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.9149,
-        "lon": -75.2878
-      },
-      {
-        "fecha": "2026-12-17",
-        "hora": "01:16",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -13.92392,
-        "lon": -75.26002
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:20",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.9149,
-        "lon": -75.26984
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.92944,
-        "lon": -75.27169
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.9229,
-        "lon": -75.26994
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Acobamba, Huancavelica",
-        "distrito": "090201",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.84381,
-        "lon": -74.61066
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "San Lorenzo De Quinti, Lima",
-        "distrito": "150721",
-        "cobertura": "Cobertura Forestal",
-        "lat": -12.15756,
-        "lon": -76.17786
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Agrícola",
-        "lat": -13.92779,
-        "lon": -75.26141
-      },
-      {
-        "fecha": "2026-12-16",
-        "hora": "16:14",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "distrito": "090613",
-        "cobertura": "Cobertura Forestal",
-        "lat": -13.92125,
-        "lon": -75.25933
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-19T17:44:56Z"
+    "leido": "2026-12-19T21:31:52Z"
   },
   "phisis": {
     "estaciones": [
@@ -23153,7 +23091,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-19T17:44:58Z"
+    "leido": "2026-12-19T21:31:54Z"
   },
   "dhn": {
     "generado": "2026-12-19T14:20:31Z",
@@ -23665,7 +23603,7 @@
         }
       ]
     },
-    "leido": "2026-12-19T17:45:00Z"
+    "leido": "2026-12-19T21:31:54Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23711,7 +23649,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-19T17:45:00Z"
+    "leido": "2026-12-19T21:31:55Z"
   },
   "enfen_docs": {
     "docs": [
