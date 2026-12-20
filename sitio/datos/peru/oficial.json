@@ -1,8 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-20T00:14:26Z",
+  "actualizado": "2026-12-20T00:23:59Z",
   "fallas": [
     "coen",
+    "escenario",
     "quebradas",
     "hidro"
   ],
@@ -12,7 +13,7 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-20T00:14:27Z"
+    "leido": "2026-12-20T00:23:59Z"
   },
   "coen": {
     "dias": 7,
@@ -492,7 +493,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-20T00:14:27Z"
+    "leido": "2026-12-20T00:23:59Z"
   },
   "escenario": {
     "vigente": true,
@@ -3329,7 +3330,8 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-20T00:14:28Z"
+    "leido": "2026-12-20T00:14:28Z",
+    "atrasado": false
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -3497,12 +3499,12 @@
         "rio": "Chipillico",
         "estacion": "Lagartera",
         "lugar": "Las Lomas, Piura",
-        "valor": 5.01,
+        "valor": 5.31,
         "unidad": "m³/s",
         "alerta": 280.0,
         "emergencia": 430.0,
-        "tendencia": "Descendente",
-        "hora": "18:00",
+        "tendencia": "Ascendente",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.7285,
@@ -3513,12 +3515,12 @@
         "rio": "Chira",
         "estacion": "Pte. Simón Rodríguez",
         "lugar": "Amotape, Piura",
-        "valor": 536.06,
+        "valor": 498.64,
         "unidad": "m³/s",
         "alerta": 1000.0,
         "emergencia": 1300.0,
         "tendencia": "Descendente",
-        "hora": "18:00",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.8801,
@@ -3545,12 +3547,12 @@
         "rio": "Chira",
         "estacion": "El Ciruelo",
         "lugar": "Suyo, Piura",
-        "valor": 78.75,
+        "valor": 77.65,
         "unidad": "m³/s",
         "alerta": 800.0,
         "emergencia": 1000.0,
         "tendencia": "Descendente",
-        "hora": "18:00",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.299054,
@@ -3769,12 +3771,12 @@
         "rio": "Checras",
         "estacion": "Picoy",
         "lugar": "Pachangara, Lima",
-        "valor": 3.24,
+        "valor": 3.12,
         "unidad": "m³/s",
         "alerta": 17.3,
         "emergencia": 23.0,
-        "tendencia": "Ascendente",
-        "hora": "18:00",
+        "tendencia": "Descendente",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -10.9216,
@@ -3897,12 +3899,12 @@
         "rio": "Rímac",
         "estacion": "San Mateo",
         "lugar": "San Mateo, Lima",
-        "valor": 9.14,
+        "valor": 11.6,
         "unidad": "m³/s",
         "alerta": 34.0,
         "emergencia": 41.0,
-        "tendencia": "Descendente",
-        "hora": "18:00",
+        "tendencia": "Ascendente",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.7601,
@@ -3982,7 +3984,7 @@
         "alerta": 140.0,
         "emergencia": 250.0,
         "tendencia": "Ascendente",
-        "hora": "18:00",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.9248,
@@ -4030,7 +4032,7 @@
         "alerta": null,
         "emergencia": null,
         "tendencia": "Estable",
-        "hora": "18:00",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.218517,
@@ -4185,12 +4187,12 @@
         "rio": "Locumba",
         "estacion": "TICAPAMPA",
         "lugar": "Ilabaya, Tacna",
-        "valor": 1.94,
+        "valor": 1.99,
         "unidad": "m³/s",
         "alerta": 20.0,
         "emergencia": 40.0,
         "tendencia": "Descendente",
-        "hora": "18:00",
+        "hora": "19:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.47659,
@@ -5086,7 +5088,7 @@
         "alerta": 17000.0,
         "emergencia": 21000.0,
         "tendencia": "Ascendente",
-        "hora": "16:00",
+        "hora": "16:15",
         "estado": "normal",
         "estiaje": false,
         "lat": -12.60033,
@@ -5353,7 +5355,7 @@
     "en_alerta": 0,
     "en_emergencia": 0,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-20T00:14:37Z"
+    "leido": "2026-12-20T00:25:37Z"
   },
   "ana_embalses": {
     "embalses": [
@@ -5590,7 +5592,7 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-20T00:14:38Z"
+    "leido": "2026-12-20T00:25:37Z"
   },
   "ana_pc": {
     "total": 536,
@@ -5602,7 +5604,7 @@
     },
     "avance_medio": 75.0,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-20T00:14:38Z"
+    "leido": "2026-12-20T00:25:37Z"
   },
   "emergencia": {
     "decretos": {
@@ -11947,7 +11949,7 @@
       "ONRH/DEE_DS_158_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-20T00:14:44Z"
+    "leido": "2026-12-20T00:25:39Z"
   },
   "preparacion": {
     "conteo": {
@@ -19103,7 +19105,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-20T00:14:45Z"
+    "leido": "2026-12-20T00:25:40Z"
   },
   "agua": {
     "total": 43,
@@ -19715,7 +19717,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-20T00:14:46Z"
+    "leido": "2026-12-20T00:25:40Z"
   },
   "incendios": {
     "total": 122,
@@ -20442,7 +20444,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-20T00:14:46Z"
+    "leido": "2026-12-20T00:25:41Z"
   },
   "phisis": {
     "estaciones": [
@@ -20549,7 +20551,7 @@
       {
         "estacion": "Pte. Simón Rodríguez",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "amarillo",
         "variable": "caudal",
         "lugar": "Amotape, Piura",
@@ -20579,7 +20581,7 @@
       {
         "estacion": "Lagartera",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Las Lomas, Piura",
@@ -20589,7 +20591,7 @@
       {
         "estacion": "El Ciruelo",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -20829,7 +20831,7 @@
       {
         "estacion": "Picoy",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pachangara, Lima",
@@ -20859,7 +20861,7 @@
       {
         "estacion": "San Mateo",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Mateo, Lima",
@@ -21019,7 +21021,7 @@
       {
         "estacion": "Los Molinos",
         "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jose De Los Molinos, Ica",
@@ -21059,7 +21061,7 @@
       {
         "estacion": "Cuyau",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cotahuasi, Arequipa",
@@ -21129,7 +21131,7 @@
       {
         "estacion": "Sibayo",
         "cuenca": "Cuenca Camaná",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Callalli, Arequipa",
@@ -21219,7 +21221,7 @@
       {
         "estacion": "Ticapampa",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-19T23:00:00Z",
+        "fecha": "2026-12-20T00:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Ilabaya, Tacna",
@@ -21747,16 +21749,6 @@
         "lon": -69.21467
       },
       {
-        "estacion": "Tamshiyacu",
-        "cuenca": "Intercuenca 49797",
-        "fecha": "2026-12-09T11:00:00Z",
-        "nivel": "normal",
-        "variable": "A",
-        "lugar": "Fernando Lores, Loreto",
-        "lat": -4.00316,
-        "lon": -73.1614
-      },
-      {
         "estacion": "Puente Ayaviri",
         "cuenca": "Cuenca Pucará",
         "fecha": "2026-12-19T23:00:00Z",
@@ -21895,11 +21887,21 @@
         "lugar": "Ilave, Puno",
         "lat": -16.0883,
         "lon": -69.6312
+      },
+      {
+        "estacion": "Tamshiyacu",
+        "cuenca": "Intercuenca 49797",
+        "fecha": "2026-12-09T11:00:00Z",
+        "nivel": "normal",
+        "variable": "A",
+        "lugar": "Fernando Lores, Loreto",
+        "lat": -4.00316,
+        "lon": -73.1614
       }
     ],
     "sobre_umbral": 2,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-20T00:14:47Z"
+    "leido": "2026-12-20T00:25:41Z"
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -22497,7 +22499,7 @@
         ]
       ]
     },
-    "leido": "2026-12-20T00:14:48Z"
+    "leido": "2026-12-20T00:25:43Z"
   },
   "igp": {
     "e": [
@@ -22702,7 +22704,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-20T00:14:48Z"
+    "leido": "2026-12-20T00:25:43Z"
   },
   "dhn": {
     "generado": "2026-12-19T14:20:31Z",
@@ -23214,7 +23216,7 @@
         }
       ]
     },
-    "leido": "2026-12-20T00:14:49Z"
+    "leido": "2026-12-20T00:25:43Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23260,7 +23262,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-20T00:14:49Z"
+    "leido": "2026-12-20T00:25:44Z"
   },
   "enfen_docs": {
     "docs": [
@@ -23326,6 +23328,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-20T00:14:50Z"
+    "leido": "2026-12-20T00:25:44Z"
   }
 }
