@@ -1,8 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-20T04:23:55Z",
+  "actualizado": "2026-12-20T04:27:34Z",
   "fallas": [
     "coen",
+    "indeci_rss",
     "quebradas",
     "hidro"
   ],
@@ -492,7 +493,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-20T04:23:55Z"
+    "leido": "2026-12-20T04:23:55Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -3329,7 +3331,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-20T04:23:56Z"
+    "leido": "2026-12-20T04:29:09Z"
   },
   "quebradas": {
     "fecha": "2026-12-16",
@@ -19135,7 +19137,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-20T04:24:06Z"
+    "leido": "2026-12-20T04:32:12Z"
   },
   "agua": {
     "total": 43,
@@ -19747,10 +19749,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-20T04:24:07Z"
+    "leido": "2026-12-20T04:32:14Z"
   },
   "incendios": {
-    "total": 133,
+    "total": 134,
     "lista": [
       {
         "fecha": "2026-12-19",
@@ -20438,6 +20440,15 @@
       },
       {
         "fecha": "2026-12-18",
+        "hora": "15:10",
+        "lugar": "Sarhua, Ayacucho",
+        "distrito": "051011",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.67456,
+        "lon": -74.30957
+      },
+      {
+        "fecha": "2026-12-18",
         "hora": "14:30",
         "lugar": "Ayacucho, Ayacucho",
         "distrito": "050501",
@@ -20462,19 +20473,10 @@
         "cobertura": "Cobertura Forestal",
         "lat": -5.81779,
         "lon": -78.38038
-      },
-      {
-        "fecha": "2026-12-18",
-        "hora": "14:29",
-        "lugar": "Bagua Grande, Amazonas",
-        "distrito": "010701",
-        "cobertura": "Cobertura Forestal",
-        "lat": -5.8164,
-        "lon": -78.37966
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-20T04:24:07Z"
+    "leido": "2026-12-20T04:32:15Z"
   },
   "phisis": {
     "estaciones": [
@@ -22734,7 +22736,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-20T04:24:09Z"
+    "leido": "2026-12-20T04:32:18Z"
   },
   "dhn": {
     "generado": "2026-12-19T14:20:31Z",
@@ -23246,7 +23248,7 @@
         }
       ]
     },
-    "leido": "2026-12-20T04:24:09Z"
+    "leido": "2026-12-20T04:32:19Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23292,7 +23294,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-20T04:24:09Z"
+    "leido": "2026-12-20T04:32:20Z"
   },
   "enfen_docs": {
     "docs": [
