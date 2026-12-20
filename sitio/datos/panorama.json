@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-20T03:24:41Z",
+  "generado": "2026-12-20T03:30:57Z",
   "fecha": "2026-12-20",
   "lectura": [
     {
@@ -22,15 +22,15 @@
       "url": "https://open-meteo.com/en/docs"
     },
     {
-      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 5, entre ellos La Leche, Piura, Chancay-Lambayeque, Marañón; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
+      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 6, entre ellos Chancay-Lambayeque, La Leche, Piura, Tumbes; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-20T03:24:41Z",
+      "fecha": "2026-12-20T03:30:57Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 146 distritos en riesgo muy alto por lluvia, con vigencias hasta el 20 de diciembre y el 21 de diciembre; en ellos viven 1 208 358 personas (suma ENSO Perú de los 3 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-20T03:23:55Z",
+      "fecha": "2026-12-20T03:26:51Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -563,7 +563,9 @@
       "lluvia16": 299.2,
       "spi3": null,
       "estacional": 436,
-      "rios_altos": []
+      "rios_altos": [
+        "Tumbes"
+      ]
     },
     "25": {
       "nombre": "Ucayali",
@@ -1855,13 +1857,25 @@
   ],
   "rios_altos": [
     {
+      "id": "chancay-lamb",
+      "nombre": "Chancay-Lambayeque",
+      "lugar": "Racarrumi",
+      "region": "14",
+      "hoy": 100.62,
+      "pico": 226.51,
+      "fecha_pico": "2027-01-03",
+      "p90": 103.0,
+      "p99": 217.3,
+      "nivel": "muy alto"
+    },
+    {
       "id": "la-leche",
       "nombre": "La Leche",
       "lugar": "Puchaca",
       "region": "14",
-      "hoy": 102.04,
-      "pico": 102.04,
-      "fecha_pico": "2026-12-19",
+      "hoy": 100.16,
+      "pico": 100.16,
+      "fecha_pico": "2026-12-20",
       "p90": 39.7,
       "p99": 172.9,
       "nivel": "elevado"
@@ -1871,7 +1885,7 @@
       "nombre": "Piura",
       "lugar": "Puente Sánchez Cerro",
       "region": "20",
-      "hoy": 355.45,
+      "hoy": 324.09,
       "pico": 434.51,
       "fecha_pico": "2026-12-29",
       "p90": 230.7,
@@ -1879,15 +1893,15 @@
       "nivel": "elevado"
     },
     {
-      "id": "chancay-lamb",
-      "nombre": "Chancay-Lambayeque",
-      "lugar": "Racarrumi",
-      "region": "14",
-      "hoy": 108.4,
-      "pico": 178.89,
-      "fecha_pico": "2027-01-02",
-      "p90": 103.0,
-      "p99": 217.3,
+      "id": "tumbes",
+      "nombre": "Tumbes",
+      "lugar": "El Tigre",
+      "region": "24",
+      "hoy": 519.0,
+      "pico": 681.34,
+      "fecha_pico": "2027-01-03",
+      "p90": 591.9,
+      "p99": 1409.6,
       "nivel": "elevado"
     },
     {
@@ -1895,7 +1909,7 @@
       "nombre": "Marañón",
       "lugar": "Borja",
       "region": "16",
-      "hoy": 6917.31,
+      "hoy": 6337.7,
       "pico": 8850.16,
       "fecha_pico": "2026-12-24",
       "p90": 7978.9,
@@ -1907,7 +1921,7 @@
       "nombre": "Huallaga",
       "lugar": "Yurimaguas",
       "region": "16",
-      "hoy": 4590.98,
+      "hoy": 4465.84,
       "pico": 5928.25,
       "fecha_pico": "2027-01-02",
       "p90": 5806.6,
@@ -2030,7 +2044,7 @@
   "totales": {
     "avisos": 0,
     "rojos": 0,
-    "rios_altos": 5,
+    "rios_altos": 6,
     "focos": 708,
     "distritos_riesgo_alto": 766
   }
