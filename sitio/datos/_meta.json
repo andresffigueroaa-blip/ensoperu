@@ -2,8 +2,8 @@
   "fuentes": {
     "catalogo": {
       "estado": "ok",
-      "corrida": "2026-12-21T21:29:56Z",
-      "actualizado": "2026-12-21T21:29:56Z",
+      "corrida": "2026-12-21T22:33:32Z",
+      "actualizado": "2026-12-21T22:33:32Z",
       "regiones": 25,
       "capas_demo": [
         "lluvia",
@@ -23,8 +23,8 @@
     },
     "oisst": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-21T21:25:48Z",
-      "actualizado": "2026-12-21T21:25:48Z",
+      "corrida": "2026-12-21T22:25:39Z",
+      "actualizado": "2026-12-21T22:25:39Z",
       "ultimo_dato": "2026-12-20",
       "archivos": {
         "2026": "Mon, 21 Dec 2026 17:30:42 GMT",
@@ -46,15 +46,15 @@
     },
     "serie_tsm": {
       "estado": "ok",
-      "corrida": "2026-12-21T21:29:56Z",
-      "actualizado": "2026-12-21T21:29:56Z",
+      "corrida": "2026-12-21T22:33:31Z",
+      "actualizado": "2026-12-21T22:33:31Z",
       "ultimo_dato": "2026-12-20",
       "analogos_sin_datos": []
     },
     "estado": {
       "estado": "ok",
-      "corrida": "2026-12-21T22:24:56Z",
-      "actualizado": "2026-12-21T22:24:56Z",
+      "corrida": "2026-12-21T22:33:32Z",
+      "actualizado": "2026-12-21T22:33:32Z",
       "comunicado": "N° 22-2026",
       "ultimo_dato": "2026-12-14",
       "aviso": null
@@ -75,14 +75,14 @@
     },
     "mapa_tsm": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-21T21:29:56Z",
-      "actualizado": "2026-12-21T21:29:56Z",
+      "corrida": "2026-12-21T22:33:31Z",
+      "actualizado": "2026-12-21T22:33:31Z",
       "ultimo_dato": "2026-12-20"
     },
     "ia": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-21T21:29:58Z",
-      "actualizado": "2026-12-21T21:29:58Z",
+      "corrida": "2026-12-21T22:33:34Z",
+      "actualizado": "2026-12-21T22:33:34Z",
       "modelo": "simulado:openai/gpt-4o-mini",
       "generados": 2,
       "rechazados": 0,
@@ -92,26 +92,27 @@
     },
     "serie_indices": {
       "estado": "ok",
-      "corrida": "2026-12-21T21:29:56Z",
-      "actualizado": "2026-12-21T21:29:56Z",
+      "corrida": "2026-12-21T22:33:31Z",
+      "actualizado": "2026-12-21T22:33:31Z",
       "ultimo_dato": "2026-10",
       "meses": 922
     },
     "openmeteo": {
-      "estado": "sin_cambios",
-      "corrida": "2026-12-21T21:25:55Z",
+      "estado": "fallo",
+      "corrida": "2026-12-21T22:28:40Z",
       "actualizado": "2026-12-21T21:25:55Z",
       "ultimo_dato": "2026-12-21",
       "unidades": 220,
       "emitido": "2026-12-21T15:28:49Z",
-      "fuente": "Open-Meteo (modelos globales)"
+      "fuente": "Open-Meteo (modelos globales)",
+      "error": "Open-Meteo: límite de uso alcanzado"
     },
     "firms": {
       "estado": "ok",
-      "corrida": "2026-12-21T21:25:55Z",
-      "actualizado": "2026-12-21T21:25:55Z",
+      "corrida": "2026-12-21T22:25:40Z",
+      "actualizado": "2026-12-21T22:25:40Z",
       "ultimo_dato": "2026-12-21",
-      "focos_7d": 534,
+      "focos_7d": 557,
       "fuente": "NASA FIRMS, VIIRS NOAA-20"
     },
     "senamhi": {
@@ -141,8 +142,8 @@
     },
     "noticias": {
       "estado": "ok",
-      "corrida": "2026-12-21T22:24:37Z",
-      "actualizado": "2026-12-21T22:24:37Z",
+      "corrida": "2026-12-21T22:28:48Z",
+      "actualizado": "2026-12-21T22:28:48Z",
       "ultimo_dato": "2026-12-21",
       "fuente": "Google Noticias (RSS), titulares"
     },
@@ -179,24 +180,24 @@
     },
     "clima": {
       "estado": "sin_cambios",
-      "corrida": "2026-12-21T21:25:56Z",
-      "actualizado": "2026-12-21T21:25:56Z",
+      "corrida": "2026-12-21T22:28:40Z",
+      "actualizado": "2026-12-21T22:28:40Z",
       "ultimo_dato": "2026-10",
       "fuente": "NASA POWER",
       "mes": "2026-12"
     },
     "panorama": {
       "estado": "ok",
-      "corrida": "2026-12-21T22:24:56Z",
-      "actualizado": "2026-12-21T22:24:56Z",
+      "corrida": "2026-12-21T22:33:34Z",
+      "actualizado": "2026-12-21T22:33:34Z",
       "ultimo_dato": "2026-12-21"
     },
     "peru_oficial": {
       "estado": "ok",
-      "corrida": "2026-12-21T22:24:14Z",
-      "actualizado": "2026-12-21T22:24:14Z",
+      "corrida": "2026-12-21T22:33:31Z",
+      "actualizado": "2026-12-21T22:33:31Z",
       "ultimo_dato": "2026-12-21",
-      "aviso": "fallaron: coen"
+      "aviso": "fallaron: coen, indeci_rss, quebradas, hidro"
     },
     "internacional": {
       "estado": "ok",
@@ -207,18 +208,18 @@
     },
     "rios_monitoreo": {
       "estado": "ok",
-      "corrida": "2026-12-21T22:24:56Z",
-      "actualizado": "2026-12-21T22:24:56Z",
+      "corrida": "2026-12-21T22:33:34Z",
+      "actualizado": "2026-12-21T22:33:34Z",
       "ultimo_dato": "2026-12-21"
     },
     "dengue": {
       "estado": "fallo",
-      "corrida": "2026-12-21T22:24:37Z",
+      "corrida": "2026-12-21T22:28:50Z",
       "actualizado": "2026-12-12T21:24:31Z",
       "ultimo_dato": "2026-12-10",
       "fuente": "CDC Perú (MINSA), Sala Situacional Diaria de Dengue",
       "error": "dengue: no encontré la fecha de corte; ¿cambió la página del CDC?"
     }
   },
-  "generado": "2026-12-21T22:24:56Z"
+  "generado": "2026-12-21T22:33:34Z"
 }

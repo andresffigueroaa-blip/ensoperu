@@ -1,8 +1,11 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-21T22:23:57Z",
+  "actualizado": "2026-12-21T22:28:50Z",
   "fallas": [
-    "coen"
+    "coen",
+    "indeci_rss",
+    "quebradas",
+    "hidro"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -490,7 +493,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-21T22:23:58Z"
+    "leido": "2026-12-21T22:23:58Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -6320,19 +6324,21 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-21T22:24:00Z"
+    "leido": "2026-12-21T22:30:25Z"
   },
   "quebradas": {
     "fecha": null,
     "distritos": {},
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-21T22:24:01Z"
+    "leido": "2026-12-21T22:24:01Z",
+    "atrasado": false
   },
   "hidro": {
     "avisos": [],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-21T22:24:01Z"
+    "leido": "2026-12-21T22:24:01Z",
+    "atrasado": false
   },
   "ana_rios": {
     "estaciones": [
@@ -22268,7 +22274,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-21T22:24:09Z"
+    "leido": "2026-12-21T22:33:27Z"
   },
   "agua": {
     "total": 66,
@@ -23142,19 +23148,91 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-21T22:24:10Z"
+    "leido": "2026-12-21T22:33:28Z"
   },
   "incendios": {
-    "total": 51,
+    "total": 59,
     "lista": [
       {
         "fecha": "2026-12-21",
-        "hora": "13:40",
+        "hora": "14:14",
         "lugar": "Chinchihuasi, Huancavelica",
         "distrito": "090503",
         "cobertura": "Cobertura Forestal",
-        "lat": -12.45963,
-        "lon": -74.55119
+        "lat": -12.48044,
+        "lon": -74.53654
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "14:14",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47456,
+        "lon": -74.53807
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.48174,
+        "lon": -74.53709
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.48124,
+        "lon": -74.53362
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47832,
+        "lon": -74.53735
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47781,
+        "lon": -74.53389
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47488,
+        "lon": -74.53752
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47438,
+        "lon": -74.53409
+      },
+      {
+        "fecha": "2026-12-21",
+        "hora": "13:32",
+        "lugar": "Chinchihuasi, Huancavelica",
+        "distrito": "090503",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.47197,
+        "lon": -74.54128
       },
       {
         "fecha": "2026-12-21",
@@ -23608,7 +23686,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-21T22:24:10Z"
+    "leido": "2026-12-21T22:33:29Z"
   },
   "phisis": {
     "estaciones": [
@@ -25868,7 +25946,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-21T22:24:12Z"
+    "leido": "2026-12-21T22:33:30Z"
   },
   "dhn": {
     "generado": "2026-12-21T14:28:23Z",
@@ -26380,7 +26458,7 @@
         }
       ]
     },
-    "leido": "2026-12-21T22:24:13Z"
+    "leido": "2026-12-21T22:33:31Z"
   },
   "inaigem": {
     "estaciones": [
@@ -26426,7 +26504,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-21T22:24:13Z"
+    "leido": "2026-12-21T22:33:31Z"
   },
   "enfen_docs": {
     "docs": [
