@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-22T10:31:33Z",
-  "fallas": [],
+  "actualizado": "2026-12-22T16:30:38Z",
+  "fallas": [
+    "ciifen"
+  ],
   "cpc": {
     "emitido": "2026-12-10",
     "estado": "El Niño Advisory",
@@ -894,7 +896,8 @@
       "titulo": "Boletin_oceano_septiembre_2026",
       "fecha": "2026-10-02",
       "url": "https://ciifen.org/wp-content/uploads/2026/10/Boletin_oceano_septiembre_2026.pdf"
-    }
+    },
+    "atrasado": true
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (November 2026)",
@@ -954,9 +957,9 @@
       "titulo": "Pronóstico de la MJO, ECMWF corregido",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/ECMF_BC.png",
-      "huella": "4a518abaed76",
+      "huella": "276a3e486f85",
       "archivo": "mjo.png",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-22"
     },
     {
       "id": "gth",
@@ -974,7 +977,8 @@
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
       "huella": "a1f7273ee968",
       "archivo": "chirps10.png",
-      "fecha": "2026-12-21"
+      "fecha": "2026-12-21",
+      "atrasada": true
     }
   ]
 }
