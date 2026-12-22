@@ -1,11 +1,8 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-22T04:32:02Z",
+  "actualizado": "2026-12-22T05:25:34Z",
   "fallas": [
-    "coen",
-    "indeci_rss",
-    "quebradas",
-    "hidro"
+    "coen"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -13,7 +10,7 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-22T04:25:37Z"
+    "leido": "2026-12-22T05:25:34Z"
   },
   "coen": {
     "dias": 7,
@@ -493,19 +490,11 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-22T04:25:38Z",
-    "atrasado": false
+    "leido": "2026-12-22T05:25:35Z"
   },
   "escenario": {
     "vigente": true,
     "escenarios": [
-      {
-        "id": "1165",
-        "inicio_vigencia": "2026-12-19 00:00:10",
-        "fin_vigencia": "2026-12-21 23:59:10",
-        "ambito": "SELVA",
-        "distritos": 245
-      },
       {
         "id": "1166",
         "inicio_vigencia": "2026-12-21 00:00:30",
@@ -516,1456 +505,22 @@
     ],
     "resumen": {
       "MA": {
-        "distritos": 415,
-        "poblacion": 2394843,
-        "vivienda": 685266
+        "distritos": 373,
+        "poblacion": 1935714,
+        "vivienda": 562495
       },
       "A": {
-        "distritos": 434,
-        "poblacion": 3848123,
-        "vivienda": 1041382
+        "distritos": 303,
+        "poblacion": 2323278,
+        "vivienda": 638456
       },
       "M": {
-        "distritos": 116,
-        "poblacion": 2305141,
-        "vivienda": 569255
+        "distritos": 52,
+        "poblacion": 1094877,
+        "vivienda": 285887
       }
     },
     "distritos": {
-      "010201": {
-        "nivel": "M",
-        "poblacion": 27102,
-        "vivienda": 6906,
-        "escenario": "1165"
-      },
-      "010202": {
-        "nivel": "MA",
-        "poblacion": 9765,
-        "vivienda": 2844,
-        "escenario": "1165"
-      },
-      "010203": {
-        "nivel": "A",
-        "poblacion": 4595,
-        "vivienda": 1425,
-        "escenario": "1165"
-      },
-      "010204": {
-        "nivel": "A",
-        "poblacion": 1216,
-        "vivienda": 376,
-        "escenario": "1165"
-      },
-      "010205": {
-        "nivel": "MA",
-        "poblacion": 25162,
-        "vivienda": 6138,
-        "escenario": "1165"
-      },
-      "010206": {
-        "nivel": "MA",
-        "poblacion": 6260,
-        "vivienda": 1831,
-        "escenario": "1165"
-      },
-      "010312": {
-        "nivel": "MA",
-        "poblacion": 5577,
-        "vivienda": 1618,
-        "escenario": "1165"
-      },
-      "010401": {
-        "nivel": "MA",
-        "poblacion": 18626,
-        "vivienda": 4581,
-        "escenario": "1165"
-      },
-      "010402": {
-        "nivel": "MA",
-        "poblacion": 9891,
-        "vivienda": 2070,
-        "escenario": "1165"
-      },
-      "010403": {
-        "nivel": "A",
-        "poblacion": 13953,
-        "vivienda": 3065,
-        "escenario": "1165"
-      },
-      "010701": {
-        "nivel": "A",
-        "poblacion": 50841,
-        "vivienda": 14083,
-        "escenario": "1165"
-      },
-      "010702": {
-        "nivel": "MA",
-        "poblacion": 23089,
-        "vivienda": 6796,
-        "escenario": "1165"
-      },
-      "010703": {
-        "nivel": "A",
-        "poblacion": 7855,
-        "vivienda": 2266,
-        "escenario": "1165"
-      },
-      "010704": {
-        "nivel": "M",
-        "poblacion": 5825,
-        "vivienda": 1659,
-        "escenario": "1165"
-      },
-      "010705": {
-        "nivel": "A",
-        "poblacion": 6620,
-        "vivienda": 1830,
-        "escenario": "1165"
-      },
-      "050407": {
-        "nivel": "MA",
-        "poblacion": 10797,
-        "vivienda": 3199,
-        "escenario": "1165"
-      },
-      "050408": {
-        "nivel": "MA",
-        "poblacion": 10058,
-        "vivienda": 2894,
-        "escenario": "1165"
-      },
-      "050409": {
-        "nivel": "MA",
-        "poblacion": 3520,
-        "vivienda": 1041,
-        "escenario": "1165"
-      },
-      "050502": {
-        "nivel": "A",
-        "poblacion": 7969,
-        "vivienda": 2266,
-        "escenario": "1165"
-      },
-      "050503": {
-        "nivel": "MA",
-        "poblacion": 9298,
-        "vivienda": 2535,
-        "escenario": "1165"
-      },
-      "050507": {
-        "nivel": "MA",
-        "poblacion": 11279,
-        "vivienda": 3322,
-        "escenario": "1165"
-      },
-      "050509": {
-        "nivel": "MA",
-        "poblacion": 9410,
-        "vivienda": 2749,
-        "escenario": "1165"
-      },
-      "050510": {
-        "nivel": "MA",
-        "poblacion": 4039,
-        "vivienda": 1129,
-        "escenario": "1165"
-      },
-      "060603": {
-        "nivel": "MA",
-        "poblacion": 2878,
-        "vivienda": 857,
-        "escenario": "1165"
-      },
-      "060801": {
-        "nivel": "A",
-        "poblacion": 94153,
-        "vivienda": 23582,
-        "escenario": "1165"
-      },
-      "060802": {
-        "nivel": "A",
-        "poblacion": 15447,
-        "vivienda": 4494,
-        "escenario": "1165"
-      },
-      "060805": {
-        "nivel": "MA",
-        "poblacion": 7642,
-        "vivienda": 2129,
-        "escenario": "1165"
-      },
-      "060806": {
-        "nivel": "MA",
-        "poblacion": 4275,
-        "vivienda": 1338,
-        "escenario": "1165"
-      },
-      "060811": {
-        "nivel": "A",
-        "poblacion": 6960,
-        "vivienda": 1964,
-        "escenario": "1165"
-      },
-      "060812": {
-        "nivel": "A",
-        "poblacion": 10003,
-        "vivienda": 2953,
-        "escenario": "1165"
-      },
-      "060901": {
-        "nivel": "A",
-        "poblacion": 34659,
-        "vivienda": 9426,
-        "escenario": "1165"
-      },
-      "060902": {
-        "nivel": "MA",
-        "poblacion": 14592,
-        "vivienda": 4018,
-        "escenario": "1165"
-      },
-      "060903": {
-        "nivel": "MA",
-        "poblacion": 18012,
-        "vivienda": 5197,
-        "escenario": "1165"
-      },
-      "060904": {
-        "nivel": "A",
-        "poblacion": 19562,
-        "vivienda": 5424,
-        "escenario": "1165"
-      },
-      "060905": {
-        "nivel": "MA",
-        "poblacion": 9098,
-        "vivienda": 2417,
-        "escenario": "1165"
-      },
-      "060906": {
-        "nivel": "MA",
-        "poblacion": 17046,
-        "vivienda": 4645,
-        "escenario": "1165"
-      },
-      "080902": {
-        "nivel": "A",
-        "poblacion": 23214,
-        "vivienda": 7134,
-        "escenario": "1165"
-      },
-      "080906": {
-        "nivel": "A",
-        "poblacion": 13311,
-        "vivienda": 4801,
-        "escenario": "1165"
-      },
-      "080907": {
-        "nivel": "A",
-        "poblacion": 15962,
-        "vivienda": 4237,
-        "escenario": "1165"
-      },
-      "080909": {
-        "nivel": "M",
-        "poblacion": 9557,
-        "vivienda": 3001,
-        "escenario": "1165"
-      },
-      "080910": {
-        "nivel": "A",
-        "poblacion": 22691,
-        "vivienda": 5764,
-        "escenario": "1165"
-      },
-      "080912": {
-        "nivel": "M",
-        "poblacion": 1980,
-        "vivienda": 480,
-        "escenario": "1165"
-      },
-      "080913": {
-        "nivel": "A",
-        "poblacion": 1974,
-        "vivienda": 530,
-        "escenario": "1165"
-      },
-      "080914": {
-        "nivel": "M",
-        "poblacion": 6969,
-        "vivienda": 1168,
-        "escenario": "1165"
-      },
-      "081106": {
-        "nivel": "A",
-        "poblacion": 4403,
-        "vivienda": 1247,
-        "escenario": "1165"
-      },
-      "081203": {
-        "nivel": "A",
-        "poblacion": 2219,
-        "vivienda": 521,
-        "escenario": "1165"
-      },
-      "100507": {
-        "nivel": "A",
-        "poblacion": 12368,
-        "vivienda": 3790,
-        "escenario": "1165"
-      },
-      "100601": {
-        "nivel": "M",
-        "poblacion": 53066,
-        "vivienda": 11990,
-        "escenario": "1165"
-      },
-      "100602": {
-        "nivel": "A",
-        "poblacion": 6142,
-        "vivienda": 1844,
-        "escenario": "1165"
-      },
-      "100603": {
-        "nivel": "A",
-        "poblacion": 3475,
-        "vivienda": 1010,
-        "escenario": "1165"
-      },
-      "100604": {
-        "nivel": "A",
-        "poblacion": 22149,
-        "vivienda": 6056,
-        "escenario": "1165"
-      },
-      "100605": {
-        "nivel": "A",
-        "poblacion": 8951,
-        "vivienda": 2334,
-        "escenario": "1165"
-      },
-      "100606": {
-        "nivel": "A",
-        "poblacion": 10048,
-        "vivienda": 2945,
-        "escenario": "1165"
-      },
-      "100607": {
-        "nivel": "A",
-        "poblacion": 3724,
-        "vivienda": 1119,
-        "escenario": "1165"
-      },
-      "100608": {
-        "nivel": "A",
-        "poblacion": 13568,
-        "vivienda": 3516,
-        "escenario": "1165"
-      },
-      "100609": {
-        "nivel": "A",
-        "poblacion": 4143,
-        "vivienda": 1249,
-        "escenario": "1165"
-      },
-      "100610": {
-        "nivel": "A",
-        "poblacion": 2527,
-        "vivienda": 854,
-        "escenario": "1165"
-      },
-      "100702": {
-        "nivel": "A",
-        "poblacion": 5372,
-        "vivienda": 1506,
-        "escenario": "1165"
-      },
-      "100704": {
-        "nivel": "A",
-        "poblacion": 2790,
-        "vivienda": 816,
-        "escenario": "1165"
-      },
-      "100705": {
-        "nivel": "M",
-        "poblacion": 2199,
-        "vivienda": 621,
-        "escenario": "1165"
-      },
-      "100802": {
-        "nivel": "A",
-        "poblacion": 10103,
-        "vivienda": 2826,
-        "escenario": "1165"
-      },
-      "100901": {
-        "nivel": "A",
-        "poblacion": 9407,
-        "vivienda": 2509,
-        "escenario": "1165"
-      },
-      "100902": {
-        "nivel": "A",
-        "poblacion": 7101,
-        "vivienda": 1961,
-        "escenario": "1165"
-      },
-      "100903": {
-        "nivel": "M",
-        "poblacion": 4814,
-        "vivienda": 1298,
-        "escenario": "1165"
-      },
-      "100904": {
-        "nivel": "M",
-        "poblacion": 5447,
-        "vivienda": 1397,
-        "escenario": "1165"
-      },
-      "100905": {
-        "nivel": "A",
-        "poblacion": 5769,
-        "vivienda": 1566,
-        "escenario": "1165"
-      },
-      "120301": {
-        "nivel": "A",
-        "poblacion": 27790,
-        "vivienda": 7464,
-        "escenario": "1165"
-      },
-      "120302": {
-        "nivel": "A",
-        "poblacion": 52874,
-        "vivienda": 14482,
-        "escenario": "1165"
-      },
-      "120303": {
-        "nivel": "A",
-        "poblacion": 39054,
-        "vivienda": 10702,
-        "escenario": "1165"
-      },
-      "120304": {
-        "nivel": "A",
-        "poblacion": 4157,
-        "vivienda": 1387,
-        "escenario": "1165"
-      },
-      "120305": {
-        "nivel": "M",
-        "poblacion": 25800,
-        "vivienda": 7165,
-        "escenario": "1165"
-      },
-      "120601": {
-        "nivel": "A",
-        "poblacion": 37075,
-        "vivienda": 10174,
-        "escenario": "1165"
-      },
-      "120602": {
-        "nivel": "A",
-        "poblacion": 5778,
-        "vivienda": 1419,
-        "escenario": "1165"
-      },
-      "120603": {
-        "nivel": "M",
-        "poblacion": 6544,
-        "vivienda": 1924,
-        "escenario": "1165"
-      },
-      "120605": {
-        "nivel": "A",
-        "poblacion": 3690,
-        "vivienda": 1204,
-        "escenario": "1165"
-      },
-      "120607": {
-        "nivel": "A",
-        "poblacion": 30651,
-        "vivienda": 5913,
-        "escenario": "1165"
-      },
-      "120608": {
-        "nivel": "A",
-        "poblacion": 26036,
-        "vivienda": 6863,
-        "escenario": "1165"
-      },
-      "120609": {
-        "nivel": "A",
-        "poblacion": 4252,
-        "vivienda": 1486,
-        "escenario": "1165"
-      },
-      "120699": {
-        "nivel": "MA",
-        "poblacion": 54240,
-        "vivienda": 13786,
-        "escenario": "1165"
-      },
-      "160102": {
-        "nivel": "M",
-        "poblacion": 2855,
-        "vivienda": 628,
-        "escenario": "1165"
-      },
-      "160103": {
-        "nivel": "M",
-        "poblacion": 13875,
-        "vivienda": 3135,
-        "escenario": "1165"
-      },
-      "160104": {
-        "nivel": "M",
-        "poblacion": 10134,
-        "vivienda": 2172,
-        "escenario": "1165"
-      },
-      "160105": {
-        "nivel": "A",
-        "poblacion": 8032,
-        "vivienda": 1680,
-        "escenario": "1165"
-      },
-      "160106": {
-        "nivel": "M",
-        "poblacion": 12181,
-        "vivienda": 2843,
-        "escenario": "1165"
-      },
-      "160107": {
-        "nivel": "M",
-        "poblacion": 15003,
-        "vivienda": 2929,
-        "escenario": "1165"
-      },
-      "160108": {
-        "nivel": "M",
-        "poblacion": 75210,
-        "vivienda": 15698,
-        "escenario": "1165"
-      },
-      "160110": {
-        "nivel": "M",
-        "poblacion": 4230,
-        "vivienda": 837,
-        "escenario": "1165"
-      },
-      "160112": {
-        "nivel": "M",
-        "poblacion": 64488,
-        "vivienda": 13467,
-        "escenario": "1165"
-      },
-      "160201": {
-        "nivel": "M",
-        "poblacion": 83554,
-        "vivienda": 19412,
-        "escenario": "1165"
-      },
-      "160202": {
-        "nivel": "MA",
-        "poblacion": 13707,
-        "vivienda": 2921,
-        "escenario": "1165"
-      },
-      "160205": {
-        "nivel": "A",
-        "poblacion": 3900,
-        "vivienda": 821,
-        "escenario": "1165"
-      },
-      "160206": {
-        "nivel": "A",
-        "poblacion": 12033,
-        "vivienda": 2572,
-        "escenario": "1165"
-      },
-      "160210": {
-        "nivel": "M",
-        "poblacion": 3967,
-        "vivienda": 858,
-        "escenario": "1165"
-      },
-      "160211": {
-        "nivel": "M",
-        "poblacion": 5564,
-        "vivienda": 1383,
-        "escenario": "1165"
-      },
-      "160301": {
-        "nivel": "M",
-        "poblacion": 29963,
-        "vivienda": 6628,
-        "escenario": "1165"
-      },
-      "160302": {
-        "nivel": "A",
-        "poblacion": 6085,
-        "vivienda": 1234,
-        "escenario": "1165"
-      },
-      "160303": {
-        "nivel": "M",
-        "poblacion": 6448,
-        "vivienda": 1447,
-        "escenario": "1165"
-      },
-      "160304": {
-        "nivel": "M",
-        "poblacion": 8396,
-        "vivienda": 1687,
-        "escenario": "1165"
-      },
-      "160305": {
-        "nivel": "A",
-        "poblacion": 11545,
-        "vivienda": 2556,
-        "escenario": "1165"
-      },
-      "160401": {
-        "nivel": "M",
-        "poblacion": 19178,
-        "vivienda": 4051,
-        "escenario": "1165"
-      },
-      "160402": {
-        "nivel": "M",
-        "poblacion": 11079,
-        "vivienda": 2210,
-        "escenario": "1165"
-      },
-      "160403": {
-        "nivel": "M",
-        "poblacion": 8366,
-        "vivienda": 1770,
-        "escenario": "1165"
-      },
-      "160404": {
-        "nivel": "M",
-        "poblacion": 10449,
-        "vivienda": 2328,
-        "escenario": "1165"
-      },
-      "160501": {
-        "nivel": "M",
-        "poblacion": 25313,
-        "vivienda": 5232,
-        "escenario": "1165"
-      },
-      "160502": {
-        "nivel": "M",
-        "poblacion": 1515,
-        "vivienda": 305,
-        "escenario": "1165"
-      },
-      "160503": {
-        "nivel": "M",
-        "poblacion": 2566,
-        "vivienda": 574,
-        "escenario": "1165"
-      },
-      "160504": {
-        "nivel": "A",
-        "poblacion": 6089,
-        "vivienda": 1243,
-        "escenario": "1165"
-      },
-      "160505": {
-        "nivel": "A",
-        "poblacion": 7304,
-        "vivienda": 1487,
-        "escenario": "1165"
-      },
-      "160506": {
-        "nivel": "A",
-        "poblacion": 4372,
-        "vivienda": 934,
-        "escenario": "1165"
-      },
-      "160507": {
-        "nivel": "M",
-        "poblacion": 3365,
-        "vivienda": 716,
-        "escenario": "1165"
-      },
-      "160508": {
-        "nivel": "A",
-        "poblacion": 569,
-        "vivienda": 139,
-        "escenario": "1165"
-      },
-      "160509": {
-        "nivel": "M",
-        "poblacion": 881,
-        "vivienda": 188,
-        "escenario": "1165"
-      },
-      "160510": {
-        "nivel": "A",
-        "poblacion": 4608,
-        "vivienda": 885,
-        "escenario": "1165"
-      },
-      "160601": {
-        "nivel": "A",
-        "poblacion": 23883,
-        "vivienda": 5093,
-        "escenario": "1165"
-      },
-      "160602": {
-        "nivel": "A",
-        "poblacion": 1738,
-        "vivienda": 387,
-        "escenario": "1165"
-      },
-      "160603": {
-        "nivel": "A",
-        "poblacion": 3697,
-        "vivienda": 904,
-        "escenario": "1165"
-      },
-      "160604": {
-        "nivel": "A",
-        "poblacion": 5388,
-        "vivienda": 1322,
-        "escenario": "1165"
-      },
-      "160605": {
-        "nivel": "A",
-        "poblacion": 13464,
-        "vivienda": 2937,
-        "escenario": "1165"
-      },
-      "160606": {
-        "nivel": "A",
-        "poblacion": 6467,
-        "vivienda": 1313,
-        "escenario": "1165"
-      },
-      "160701": {
-        "nivel": "A",
-        "poblacion": 12742,
-        "vivienda": 2729,
-        "escenario": "1165"
-      },
-      "160702": {
-        "nivel": "A",
-        "poblacion": 6336,
-        "vivienda": 1281,
-        "escenario": "1165"
-      },
-      "160703": {
-        "nivel": "A",
-        "poblacion": 8421,
-        "vivienda": 1790,
-        "escenario": "1165"
-      },
-      "160704": {
-        "nivel": "A",
-        "poblacion": 4191,
-        "vivienda": 897,
-        "escenario": "1165"
-      },
-      "160705": {
-        "nivel": "M",
-        "poblacion": 5078,
-        "vivienda": 1058,
-        "escenario": "1165"
-      },
-      "160706": {
-        "nivel": "M",
-        "poblacion": 11714,
-        "vivienda": 2316,
-        "escenario": "1165"
-      },
-      "160801": {
-        "nivel": "M",
-        "poblacion": 3666,
-        "vivienda": 795,
-        "escenario": "1165"
-      },
-      "160802": {
-        "nivel": "A",
-        "poblacion": 520,
-        "vivienda": 128,
-        "escenario": "1165"
-      },
-      "160803": {
-        "nivel": "M",
-        "poblacion": 2317,
-        "vivienda": 523,
-        "escenario": "1165"
-      },
-      "160804": {
-        "nivel": "M",
-        "poblacion": 1277,
-        "vivienda": 252,
-        "escenario": "1165"
-      },
-      "170102": {
-        "nivel": "M",
-        "poblacion": 11570,
-        "vivienda": 3417,
-        "escenario": "1165"
-      },
-      "170201": {
-        "nivel": "M",
-        "poblacion": 2356,
-        "vivienda": 763,
-        "escenario": "1165"
-      },
-      "170202": {
-        "nivel": "M",
-        "poblacion": 1402,
-        "vivienda": 340,
-        "escenario": "1165"
-      },
-      "170203": {
-        "nivel": "M",
-        "poblacion": 6217,
-        "vivienda": 1737,
-        "escenario": "1165"
-      },
-      "170204": {
-        "nivel": "M",
-        "poblacion": 8574,
-        "vivienda": 2652,
-        "escenario": "1165"
-      },
-      "190301": {
-        "nivel": "A",
-        "poblacion": 15677,
-        "vivienda": 4401,
-        "escenario": "1165"
-      },
-      "190304": {
-        "nivel": "MA",
-        "poblacion": 7130,
-        "vivienda": 1971,
-        "escenario": "1165"
-      },
-      "190306": {
-        "nivel": "MA",
-        "poblacion": 17249,
-        "vivienda": 4322,
-        "escenario": "1165"
-      },
-      "190307": {
-        "nivel": "A",
-        "poblacion": 17274,
-        "vivienda": 4335,
-        "escenario": "1165"
-      },
-      "190308": {
-        "nivel": "A",
-        "poblacion": 13634,
-        "vivienda": 3642,
-        "escenario": "1165"
-      },
-      "210303": {
-        "nivel": "MA",
-        "poblacion": 9299,
-        "vivienda": 3708,
-        "escenario": "1165"
-      },
-      "210304": {
-        "nivel": "MA",
-        "poblacion": 6433,
-        "vivienda": 2507,
-        "escenario": "1165"
-      },
-      "210309": {
-        "nivel": "A",
-        "poblacion": 6832,
-        "vivienda": 1817,
-        "escenario": "1165"
-      },
-      "211203": {
-        "nivel": "A",
-        "poblacion": 2970,
-        "vivienda": 1228,
-        "escenario": "1165"
-      },
-      "211205": {
-        "nivel": "A",
-        "poblacion": 5091,
-        "vivienda": 2208,
-        "escenario": "1165"
-      },
-      "211207": {
-        "nivel": "A",
-        "poblacion": 3733,
-        "vivienda": 1584,
-        "escenario": "1165"
-      },
-      "211208": {
-        "nivel": "A",
-        "poblacion": 1936,
-        "vivienda": 834,
-        "escenario": "1165"
-      },
-      "211209": {
-        "nivel": "A",
-        "poblacion": 6604,
-        "vivienda": 2752,
-        "escenario": "1165"
-      },
-      "211210": {
-        "nivel": "A",
-        "poblacion": 9124,
-        "vivienda": 3569,
-        "escenario": "1165"
-      },
-      "220101": {
-        "nivel": "A",
-        "poblacion": 76325,
-        "vivienda": 19896,
-        "escenario": "1165"
-      },
-      "220102": {
-        "nivel": "A",
-        "poblacion": 4609,
-        "vivienda": 1247,
-        "escenario": "1165"
-      },
-      "220103": {
-        "nivel": "A",
-        "poblacion": 1675,
-        "vivienda": 509,
-        "escenario": "1165"
-      },
-      "220104": {
-        "nivel": "A",
-        "poblacion": 15377,
-        "vivienda": 4105,
-        "escenario": "1165"
-      },
-      "220105": {
-        "nivel": "A",
-        "poblacion": 21514,
-        "vivienda": 5739,
-        "escenario": "1165"
-      },
-      "220106": {
-        "nivel": "A",
-        "poblacion": 2865,
-        "vivienda": 781,
-        "escenario": "1165"
-      },
-      "220201": {
-        "nivel": "A",
-        "poblacion": 16894,
-        "vivienda": 4551,
-        "escenario": "1165"
-      },
-      "220202": {
-        "nivel": "MA",
-        "poblacion": 7639,
-        "vivienda": 1902,
-        "escenario": "1165"
-      },
-      "220203": {
-        "nivel": "A",
-        "poblacion": 13116,
-        "vivienda": 3425,
-        "escenario": "1165"
-      },
-      "220204": {
-        "nivel": "A",
-        "poblacion": 2711,
-        "vivienda": 705,
-        "escenario": "1165"
-      },
-      "220205": {
-        "nivel": "MA",
-        "poblacion": 8640,
-        "vivienda": 2394,
-        "escenario": "1165"
-      },
-      "220206": {
-        "nivel": "A",
-        "poblacion": 6033,
-        "vivienda": 1574,
-        "escenario": "1165"
-      },
-      "220301": {
-        "nivel": "MA",
-        "poblacion": 14639,
-        "vivienda": 3564,
-        "escenario": "1165"
-      },
-      "220302": {
-        "nivel": "A",
-        "poblacion": 2330,
-        "vivienda": 726,
-        "escenario": "1165"
-      },
-      "220303": {
-        "nivel": "MA",
-        "poblacion": 10447,
-        "vivienda": 2466,
-        "escenario": "1165"
-      },
-      "220304": {
-        "nivel": "MA",
-        "poblacion": 6332,
-        "vivienda": 1645,
-        "escenario": "1165"
-      },
-      "220305": {
-        "nivel": "A",
-        "poblacion": 3004,
-        "vivienda": 770,
-        "escenario": "1165"
-      },
-      "220401": {
-        "nivel": "A",
-        "poblacion": 13422,
-        "vivienda": 3683,
-        "escenario": "1165"
-      },
-      "220402": {
-        "nivel": "MA",
-        "poblacion": 4471,
-        "vivienda": 1257,
-        "escenario": "1165"
-      },
-      "220403": {
-        "nivel": "A",
-        "poblacion": 2106,
-        "vivienda": 657,
-        "escenario": "1165"
-      },
-      "220404": {
-        "nivel": "A",
-        "poblacion": 4268,
-        "vivienda": 1155,
-        "escenario": "1165"
-      },
-      "220405": {
-        "nivel": "A",
-        "poblacion": 2450,
-        "vivienda": 724,
-        "escenario": "1165"
-      },
-      "220406": {
-        "nivel": "A",
-        "poblacion": 789,
-        "vivienda": 259,
-        "escenario": "1165"
-      },
-      "220501": {
-        "nivel": "M",
-        "poblacion": 14497,
-        "vivienda": 3959,
-        "escenario": "1165"
-      },
-      "220502": {
-        "nivel": "MA",
-        "poblacion": 13462,
-        "vivienda": 3527,
-        "escenario": "1165"
-      },
-      "220503": {
-        "nivel": "MA",
-        "poblacion": 6429,
-        "vivienda": 1648,
-        "escenario": "1165"
-      },
-      "220504": {
-        "nivel": "A",
-        "poblacion": 9546,
-        "vivienda": 2347,
-        "escenario": "1165"
-      },
-      "220505": {
-        "nivel": "A",
-        "poblacion": 3301,
-        "vivienda": 1015,
-        "escenario": "1165"
-      },
-      "220506": {
-        "nivel": "MA",
-        "poblacion": 8086,
-        "vivienda": 2073,
-        "escenario": "1165"
-      },
-      "220507": {
-        "nivel": "A",
-        "poblacion": 3456,
-        "vivienda": 971,
-        "escenario": "1165"
-      },
-      "220508": {
-        "nivel": "MA",
-        "poblacion": 1635,
-        "vivienda": 415,
-        "escenario": "1165"
-      },
-      "220509": {
-        "nivel": "M",
-        "poblacion": 1975,
-        "vivienda": 518,
-        "escenario": "1165"
-      },
-      "220510": {
-        "nivel": "MA",
-        "poblacion": 13879,
-        "vivienda": 3639,
-        "escenario": "1165"
-      },
-      "220511": {
-        "nivel": "A",
-        "poblacion": 5255,
-        "vivienda": 1378,
-        "escenario": "1165"
-      },
-      "220601": {
-        "nivel": "A",
-        "poblacion": 32444,
-        "vivienda": 8110,
-        "escenario": "1165"
-      },
-      "220602": {
-        "nivel": "A",
-        "poblacion": 12705,
-        "vivienda": 3155,
-        "escenario": "1165"
-      },
-      "220603": {
-        "nivel": "A",
-        "poblacion": 8385,
-        "vivienda": 2093,
-        "escenario": "1165"
-      },
-      "220604": {
-        "nivel": "A",
-        "poblacion": 5747,
-        "vivienda": 1550,
-        "escenario": "1165"
-      },
-      "220605": {
-        "nivel": "A",
-        "poblacion": 5345,
-        "vivienda": 1439,
-        "escenario": "1165"
-      },
-      "220701": {
-        "nivel": "A",
-        "poblacion": 10203,
-        "vivienda": 2446,
-        "escenario": "1165"
-      },
-      "220702": {
-        "nivel": "A",
-        "poblacion": 2924,
-        "vivienda": 815,
-        "escenario": "1165"
-      },
-      "220703": {
-        "nivel": "A",
-        "poblacion": 2126,
-        "vivienda": 560,
-        "escenario": "1165"
-      },
-      "220704": {
-        "nivel": "A",
-        "poblacion": 865,
-        "vivienda": 267,
-        "escenario": "1165"
-      },
-      "220705": {
-        "nivel": "A",
-        "poblacion": 2971,
-        "vivienda": 851,
-        "escenario": "1165"
-      },
-      "220706": {
-        "nivel": "A",
-        "poblacion": 1192,
-        "vivienda": 332,
-        "escenario": "1165"
-      },
-      "220707": {
-        "nivel": "A",
-        "poblacion": 3945,
-        "vivienda": 1023,
-        "escenario": "1165"
-      },
-      "220708": {
-        "nivel": "MA",
-        "poblacion": 8554,
-        "vivienda": 2092,
-        "escenario": "1165"
-      },
-      "220709": {
-        "nivel": "A",
-        "poblacion": 3876,
-        "vivienda": 1084,
-        "escenario": "1165"
-      },
-      "220710": {
-        "nivel": "A",
-        "poblacion": 3889,
-        "vivienda": 1067,
-        "escenario": "1165"
-      },
-      "220801": {
-        "nivel": "A",
-        "poblacion": 25521,
-        "vivienda": 6919,
-        "escenario": "1165"
-      },
-      "220802": {
-        "nivel": "A",
-        "poblacion": 7479,
-        "vivienda": 1871,
-        "escenario": "1165"
-      },
-      "220803": {
-        "nivel": "M",
-        "poblacion": 17661,
-        "vivienda": 3899,
-        "escenario": "1165"
-      },
-      "220804": {
-        "nivel": "A",
-        "poblacion": 43476,
-        "vivienda": 11512,
-        "escenario": "1165"
-      },
-      "220805": {
-        "nivel": "A",
-        "poblacion": 16797,
-        "vivienda": 4462,
-        "escenario": "1165"
-      },
-      "220806": {
-        "nivel": "A",
-        "poblacion": 1919,
-        "vivienda": 538,
-        "escenario": "1165"
-      },
-      "220807": {
-        "nivel": "A",
-        "poblacion": 3413,
-        "vivienda": 922,
-        "escenario": "1165"
-      },
-      "220808": {
-        "nivel": "A",
-        "poblacion": 2446,
-        "vivienda": 726,
-        "escenario": "1165"
-      },
-      "220809": {
-        "nivel": "A",
-        "poblacion": 3832,
-        "vivienda": 1078,
-        "escenario": "1165"
-      },
-      "220901": {
-        "nivel": "M",
-        "poblacion": 76122,
-        "vivienda": 18998,
-        "escenario": "1165"
-      },
-      "220902": {
-        "nivel": "A",
-        "poblacion": 841,
-        "vivienda": 235,
-        "escenario": "1165"
-      },
-      "220903": {
-        "nivel": "M",
-        "poblacion": 3604,
-        "vivienda": 954,
-        "escenario": "1165"
-      },
-      "220904": {
-        "nivel": "MA",
-        "poblacion": 9497,
-        "vivienda": 2121,
-        "escenario": "1165"
-      },
-      "220905": {
-        "nivel": "M",
-        "poblacion": 2249,
-        "vivienda": 509,
-        "escenario": "1165"
-      },
-      "220906": {
-        "nivel": "A",
-        "poblacion": 2399,
-        "vivienda": 604,
-        "escenario": "1165"
-      },
-      "220907": {
-        "nivel": "MA",
-        "poblacion": 4975,
-        "vivienda": 1216,
-        "escenario": "1165"
-      },
-      "220908": {
-        "nivel": "MA",
-        "poblacion": 3907,
-        "vivienda": 1055,
-        "escenario": "1165"
-      },
-      "220909": {
-        "nivel": "A",
-        "poblacion": 43481,
-        "vivienda": 10780,
-        "escenario": "1165"
-      },
-      "220910": {
-        "nivel": "M",
-        "poblacion": 33067,
-        "vivienda": 9007,
-        "escenario": "1165"
-      },
-      "220911": {
-        "nivel": "M",
-        "poblacion": 2073,
-        "vivienda": 538,
-        "escenario": "1165"
-      },
-      "220912": {
-        "nivel": "A",
-        "poblacion": 1674,
-        "vivienda": 478,
-        "escenario": "1165"
-      },
-      "220913": {
-        "nivel": "MA",
-        "poblacion": 7263,
-        "vivienda": 1611,
-        "escenario": "1165"
-      },
-      "220914": {
-        "nivel": "A",
-        "poblacion": 1943,
-        "vivienda": 549,
-        "escenario": "1165"
-      },
-      "221001": {
-        "nivel": "A",
-        "poblacion": 26166,
-        "vivienda": 6794,
-        "escenario": "1165"
-      },
-      "221002": {
-        "nivel": "A",
-        "poblacion": 11456,
-        "vivienda": 3146,
-        "escenario": "1165"
-      },
-      "221003": {
-        "nivel": "A",
-        "poblacion": 10308,
-        "vivienda": 2786,
-        "escenario": "1165"
-      },
-      "221005": {
-        "nivel": "A",
-        "poblacion": 20149,
-        "vivienda": 5039,
-        "escenario": "1165"
-      },
-      "250101": {
-        "nivel": "M",
-        "poblacion": 149999,
-        "vivienda": 35704,
-        "escenario": "1165"
-      },
-      "250102": {
-        "nivel": "M",
-        "poblacion": 16059,
-        "vivienda": 4358,
-        "escenario": "1165"
-      },
-      "250103": {
-        "nivel": "A",
-        "poblacion": 10328,
-        "vivienda": 2324,
-        "escenario": "1165"
-      },
-      "250104": {
-        "nivel": "M",
-        "poblacion": 11147,
-        "vivienda": 2612,
-        "escenario": "1165"
-      },
-      "250105": {
-        "nivel": "M",
-        "poblacion": 103941,
-        "vivienda": 24535,
-        "escenario": "1165"
-      },
-      "250106": {
-        "nivel": "M",
-        "poblacion": 5169,
-        "vivienda": 1285,
-        "escenario": "1165"
-      },
-      "250107": {
-        "nivel": "M",
-        "poblacion": 87525,
-        "vivienda": 19140,
-        "escenario": "1165"
-      },
-      "250201": {
-        "nivel": "M",
-        "poblacion": 32430,
-        "vivienda": 7904,
-        "escenario": "1165"
-      },
-      "250203": {
-        "nivel": "M",
-        "poblacion": 8264,
-        "vivienda": 2028,
-        "escenario": "1165"
-      },
-      "250204": {
-        "nivel": "M",
-        "poblacion": 1975,
-        "vivienda": 487,
-        "escenario": "1165"
-      },
-      "250301": {
-        "nivel": "A",
-        "poblacion": 29440,
-        "vivienda": 7542,
-        "escenario": "1165"
-      },
-      "250302": {
-        "nivel": "A",
-        "poblacion": 10214,
-        "vivienda": 2491,
-        "escenario": "1165"
-      },
-      "250303": {
-        "nivel": "M",
-        "poblacion": 7722,
-        "vivienda": 1840,
-        "escenario": "1165"
-      },
-      "250304": {
-        "nivel": "M",
-        "poblacion": 7594,
-        "vivienda": 1882,
-        "escenario": "1165"
-      },
-      "250305": {
-        "nivel": "M",
-        "poblacion": 5137,
-        "vivienda": 1251,
-        "escenario": "1165"
-      },
       "020101": {
         "nivel": "A",
         "poblacion": 60896,
@@ -4112,6 +2667,18 @@
         "nivel": "MA",
         "poblacion": 4693,
         "vivienda": 1425,
+        "escenario": "1166"
+      },
+      "060811": {
+        "nivel": "A",
+        "poblacion": 6960,
+        "vivienda": 1964,
+        "escenario": "1166"
+      },
+      "060905": {
+        "nivel": "MA",
+        "poblacion": 9098,
+        "vivienda": 2417,
         "escenario": "1166"
       },
       "060907": {
@@ -6324,21 +4891,19 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-22T04:33:36Z"
+    "leido": "2026-12-22T05:25:36Z"
   },
   "quebradas": {
     "fecha": null,
     "distritos": {},
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-22T04:25:40Z",
-    "atrasado": false
+    "leido": "2026-12-22T05:25:37Z"
   },
   "hidro": {
     "avisos": [],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-22T04:25:41Z",
-    "atrasado": false
+    "leido": "2026-12-22T05:25:38Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -6356,7 +4921,7 @@
         "estiaje": false,
         "lat": -3.652913,
         "lon": -80.187063,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Tumbes",
@@ -6367,12 +4932,12 @@
         "alerta": 700.0,
         "emergencia": 1000.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -3.7688,
         "lon": -80.4568,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Tumbes",
@@ -6388,7 +4953,7 @@
         "estiaje": false,
         "lat": -3.9787,
         "lon": -80.3991,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Alamor",
@@ -6399,12 +4964,12 @@
         "alerta": 310.0,
         "emergencia": 423.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.47749,
         "lon": -80.39788,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chira",
@@ -6415,12 +4980,12 @@
         "alerta": 1083.0,
         "emergencia": 1798.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.4899,
         "lon": -80.3906,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chipillico",
@@ -6436,7 +5001,7 @@
         "estiaje": false,
         "lat": -4.7285,
         "lon": -80.06956,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Quiroz",
@@ -6452,7 +5017,7 @@
         "estiaje": false,
         "lat": -4.66397,
         "lon": -79.896929,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chira",
@@ -6468,23 +5033,23 @@
         "estiaje": false,
         "lat": -4.8801,
         "lon": -81.0216,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Macará",
         "estacion": "Pte. Int. Macara",
         "lugar": "Suyo, Piura",
-        "valor": 59.29,
+        "valor": 55.6,
         "unidad": "m³/s",
         "alerta": 500.0,
         "emergencia": 580.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -4.3927,
         "lon": -79.9644,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chira",
@@ -6500,7 +5065,7 @@
         "estiaje": false,
         "lat": -4.299054,
         "lon": -80.16699,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Bigote.",
@@ -6511,28 +5076,28 @@
         "alerta": 300.0,
         "emergencia": 350.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.2899,
         "lon": -79.6992,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Charanal",
         "estacion": "San Pedro",
         "lugar": "Chulucanas, Piura",
-        "valor": 7.9,
+        "valor": 7.77,
         "unidad": "m³/s",
         "alerta": 150.0,
         "emergencia": 200.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.07954,
         "lon": -80.0162,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Piura",
@@ -6543,12 +5108,12 @@
         "alerta": 830.0,
         "emergencia": 1100.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.112894,
         "lon": -80.17297,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Piura",
@@ -6564,7 +5129,7 @@
         "estiaje": false,
         "lat": -5.193627,
         "lon": -80.623549,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "La Leche",
@@ -6580,7 +5145,7 @@
         "estiaje": false,
         "lat": -6.373167,
         "lon": -79.466972,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cañad",
@@ -6591,44 +5156,44 @@
         "alerta": 78.58,
         "emergencia": 122.99,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.649,
         "lon": -78.9973,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chancay Lambayeque",
         "estacion": "Racarumi",
         "lugar": "Llama, Cajamarca",
-        "valor": 32.86,
+        "valor": 31.36,
         "unidad": "m³/s",
         "alerta": 400.0,
         "emergencia": 500.0,
-        "tendencia": "Ascendente",
-        "hora": "23:00",
+        "tendencia": "Descendente",
+        "hora": "23:01",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.625398,
         "lon": -79.305331,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chancay Lambayeque",
         "estacion": "Cirato",
         "lugar": "Catache, Cajamarca",
-        "valor": 25.8,
+        "valor": 26.51,
         "unidad": "m³/s",
         "alerta": 249.29,
         "emergencia": 283.04,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.65583,
         "lon": -79.07384,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Zaña",
@@ -6644,7 +5209,7 @@
         "estiaje": false,
         "lat": -6.803592,
         "lon": -79.289322,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Jequetepeque",
@@ -6660,23 +5225,23 @@
         "estiaje": false,
         "lat": -7.25592,
         "lon": -79.09909,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chicama",
         "estacion": "El Tambo",
         "lugar": "Lucma, La Libertad",
-        "valor": 42.03,
+        "valor": 41.48,
         "unidad": "m³/s",
         "alerta": 180.0,
         "emergencia": 250.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.5742,
         "lon": -78.7069,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ochape",
@@ -6687,44 +5252,44 @@
         "alerta": 30.0,
         "emergencia": 40.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.5492,
         "lon": -78.8105,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chicama",
         "estacion": "Salinar",
         "lugar": "Ascope, La Libertad",
-        "valor": 43.49,
+        "valor": 44.78,
         "unidad": "m³/s",
         "alerta": 250.0,
         "emergencia": 340.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.66069,
         "lon": -78.96109,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Santa",
         "estacion": "Condorcerro",
         "lugar": "Chao, La Libertad",
-        "valor": 126.23,
+        "valor": 124.88,
         "unidad": "m³/s",
         "alerta": 505.0,
         "emergencia": 635.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -8.6579,
         "lon": -78.2617,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Santa",
@@ -6740,7 +5305,7 @@
         "estiaje": false,
         "lat": -9.60776,
         "lon": -77.50963,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Pativilca",
@@ -6756,7 +5321,7 @@
         "estiaje": false,
         "lat": -10.606,
         "lon": -77.343889,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Checras",
@@ -6772,23 +5337,23 @@
         "estiaje": false,
         "lat": -10.9216,
         "lon": -76.7367,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huaura",
         "estacion": "Sayán",
         "lugar": "Sayán, Lima",
-        "valor": 11.47,
+        "valor": 11.15,
         "unidad": "m³/s",
         "alerta": 64.0,
         "emergencia": 75.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.1347,
         "lon": -77.1982,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chancay Huaral",
@@ -6799,12 +5364,12 @@
         "alerta": 112.0,
         "emergencia": 140.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.2989,
         "lon": -76.8518,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chillón",
@@ -6815,12 +5380,12 @@
         "alerta": 10.0,
         "emergencia": 14.3,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.39315,
         "lon": -76.50244,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Rímac",
@@ -6836,7 +5401,7 @@
         "estiaje": false,
         "lat": -12.01283,
         "lon": -76.89542,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chillón",
@@ -6847,12 +5412,12 @@
         "alerta": 20.72,
         "emergencia": 27.45,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.45293,
         "lon": -76.62217,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Rímac",
@@ -6868,7 +5433,7 @@
         "estiaje": false,
         "lat": -11.92986,
         "lon": -76.68964,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Rímac",
@@ -6884,7 +5449,7 @@
         "estiaje": false,
         "lat": -11.7601,
         "lon": -76.3011,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Mala",
@@ -6900,7 +5465,7 @@
         "estiaje": false,
         "lat": -12.52183,
         "lon": -76.49658,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Pisco",
@@ -6911,12 +5476,12 @@
         "alerta": 140.0,
         "emergencia": 250.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.6401,
         "lon": -75.7196,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ica",
@@ -6932,7 +5497,7 @@
         "estiaje": false,
         "lat": -13.925163,
         "lon": -75.677982,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ica",
@@ -6948,7 +5513,7 @@
         "estiaje": false,
         "lat": -13.84386,
         "lon": -75.58944,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Río Santiago",
@@ -6958,13 +5523,13 @@
         "unidad": "m³/s",
         "alerta": 150.0,
         "emergencia": 280.0,
-        "tendencia": "Estable",
-        "hora": "22:00",
+        "tendencia": "Ascendente",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.7905,
         "lon": -75.3821,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ica",
@@ -6980,7 +5545,7 @@
         "estiaje": false,
         "lat": -13.9248,
         "lon": -75.6787,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Palpa",
@@ -6996,7 +5561,7 @@
         "estiaje": false,
         "lat": -14.239975,
         "lon": -74.92134,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "El Ingenio",
@@ -7012,7 +5577,7 @@
         "estiaje": false,
         "lat": -14.6287,
         "lon": -74.955,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Acarí",
@@ -7028,7 +5593,7 @@
         "estiaje": false,
         "lat": -15.327996,
         "lon": -74.584629,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Yauca",
@@ -7044,7 +5609,7 @@
         "estiaje": false,
         "lat": -15.483333,
         "lon": -74.45,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cotahuasi",
@@ -7060,7 +5625,7 @@
         "estiaje": false,
         "lat": -15.218517,
         "lon": -72.93611,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Majes",
@@ -7076,7 +5641,7 @@
         "estiaje": false,
         "lat": -16.008324,
         "lon": -72.48351,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Camaná",
@@ -7092,7 +5657,7 @@
         "estiaje": false,
         "lat": -16.541933,
         "lon": -72.69957,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Llapa",
@@ -7103,12 +5668,12 @@
         "alerta": null,
         "emergencia": null,
         "tendencia": "Estable",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.494169,
         "lon": -71.46369,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chili",
@@ -7124,7 +5689,7 @@
         "estiaje": false,
         "lat": -16.42679,
         "lon": -71.67503,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Socabaya",
@@ -7140,7 +5705,7 @@
         "estiaje": false,
         "lat": -16.45992,
         "lon": -71.57431,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Sumbay",
@@ -7151,28 +5716,28 @@
         "alerta": 60.0,
         "emergencia": 85.0,
         "tendencia": "Estable",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.84122,
         "lon": -71.11446,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Vítor",
         "estacion": "Boyadero",
         "lugar": "Vitor, Arequipa",
-        "valor": 1.15,
+        "valor": 1.17,
         "unidad": "m",
         "alerta": 3.25,
         "emergencia": 3.6,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.590141,
         "lon": -72.00923,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Tambo",
@@ -7188,7 +5753,7 @@
         "estiaje": false,
         "lat": -16.990456,
         "lon": -71.63873,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Otora",
@@ -7204,7 +5769,7 @@
         "estiaje": false,
         "lat": -17.0069,
         "lon": -70.8534,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Tumilaca",
@@ -7220,7 +5785,7 @@
         "estiaje": false,
         "lat": -17.128433,
         "lon": -70.83669,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Locumba",
@@ -7236,7 +5801,7 @@
         "estiaje": false,
         "lat": -17.61756,
         "lon": -70.76097,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Locumba",
@@ -7252,7 +5817,7 @@
         "estiaje": false,
         "lat": -17.47659,
         "lon": -70.54263,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Callazas",
@@ -7263,12 +5828,12 @@
         "alerta": 12.0,
         "emergencia": 20.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.1141,
         "lon": -70.2883,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Sama",
@@ -7279,28 +5844,28 @@
         "alerta": 20.0,
         "emergencia": 40.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.4749,
         "lon": -70.1721,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Sama",
         "estacion": "La Tranca",
         "lugar": "Inclan, Tacna",
-        "valor": 0.48,
+        "valor": 0.55,
         "unidad": "m³/s",
         "alerta": 20.0,
         "emergencia": 40.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.7431,
         "lon": -70.4718,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Sama",
@@ -7316,7 +5881,7 @@
         "estiaje": false,
         "lat": -17.63312,
         "lon": -70.45456,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Caplina",
@@ -7326,13 +5891,13 @@
         "unidad": "m³/s",
         "alerta": 6.0,
         "emergencia": 10.0,
-        "tendencia": "Ascendente",
-        "hora": "22:00",
+        "tendencia": "Estable",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.6907,
         "lon": -69.9166,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Caplina",
@@ -7343,12 +5908,12 @@
         "alerta": 15.0,
         "emergencia": 30.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.8151,
         "lon": -70.0989,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Quilvire",
@@ -7364,7 +5929,7 @@
         "estiaje": false,
         "lat": -17.1198,
         "lon": -70.0565,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Uchusuma",
@@ -7375,12 +5940,12 @@
         "alerta": 2.5,
         "emergencia": 3.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.9684,
         "lon": -70.1522,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Canopampa",
@@ -7391,44 +5956,44 @@
         "alerta": 3.0,
         "emergencia": 5.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.23804,
         "lon": -70.00854,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huancabamba",
         "estacion": "Sauzal",
         "lugar": "San Felipe, Cajamarca",
-        "valor": 3.69,
+        "valor": 3.76,
         "unidad": "m",
         "alerta": 3.7,
         "emergencia": 4.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
-        "estado": "normal",
+        "hora": "23:00",
+        "estado": "alerta",
         "estiaje": false,
         "lat": -5.77168,
         "lon": -79.39769,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Marañón",
         "estacion": "Corral Quemado",
         "lugar": "Bellavista, Cajamarca",
-        "valor": 9.46,
+        "valor": 9.49,
         "unidad": "m",
         "alerta": 12.0,
         "emergencia": 12.8,
-        "tendencia": "Descendente",
-        "hora": "22:00",
+        "tendencia": "Ascendente",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.7511,
         "lon": -78.6906,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chunchuca",
@@ -7444,23 +6009,23 @@
         "estiaje": false,
         "lat": -5.8837,
         "lon": -78.9625,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chinchipe",
         "estacion": "Huallape",
         "lugar": "Santa Rosa, Cajamarca",
-        "valor": 6.87,
+        "valor": 6.89,
         "unidad": "m",
         "alerta": 7.7,
         "emergencia": 8.6,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.45077,
         "lon": -78.69579,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chotano",
@@ -7476,7 +6041,7 @@
         "estiaje": false,
         "lat": -6.55972,
         "lon": -78.74111,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Llaucano",
@@ -7492,7 +6057,7 @@
         "estiaje": false,
         "lat": -6.6866,
         "lon": -78.5182,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chotano",
@@ -7503,12 +6068,12 @@
         "alerta": 24.1,
         "emergencia": 28.59,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.54049,
         "lon": -78.78432,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Utcubamba",
@@ -7524,7 +6089,7 @@
         "estiaje": false,
         "lat": -5.7557,
         "lon": -78.4316,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Marañón",
@@ -7540,7 +6105,7 @@
         "estiaje": false,
         "lat": -6.8448,
         "lon": -78.0301,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cajamarca",
@@ -7556,7 +6121,7 @@
         "estiaje": false,
         "lat": -7.2294,
         "lon": -78.4131,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Mashcon",
@@ -7572,7 +6137,7 @@
         "estiaje": false,
         "lat": -7.165,
         "lon": -78.4783,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Namora",
@@ -7588,7 +6153,7 @@
         "estiaje": false,
         "lat": -7.2426,
         "lon": -78.2947,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Crisnejas",
@@ -7604,7 +6169,7 @@
         "estiaje": false,
         "lat": -7.4639,
         "lon": -78.1131,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Pallanga",
@@ -7620,7 +6185,7 @@
         "estiaje": false,
         "lat": -11.1865,
         "lon": -76.32569,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cunas",
@@ -7631,12 +6196,12 @@
         "alerta": null,
         "emergencia": null,
         "tendencia": "Descendente",
-        "hora": "21:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -12.027251,
         "lon": -75.476239,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Shullcas",
@@ -7647,28 +6212,28 @@
         "alerta": null,
         "emergencia": null,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.995485,
         "lon": -75.116203,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Corpacancha",
         "estacion": "Santa Ana",
         "lugar": "Marcapomacocha, Junin",
-        "valor": 0.26,
+        "valor": 0.25,
         "unidad": "m³/s",
         "alerta": null,
         "emergencia": null,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.357646,
         "lon": -76.186558,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Apurimac",
@@ -7684,23 +6249,23 @@
         "estiaje": false,
         "lat": -13.56213,
         "lon": -72.57525,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Pachachaca",
         "estacion": "Santa Rosa Chapimarca",
         "lugar": "Colcabamba, Apurimac",
-        "valor": 1.89,
+        "valor": 1.88,
         "unidad": "m",
         "alerta": 4.0,
         "emergencia": 4.5,
-        "tendencia": "Ascendente",
-        "hora": "22:00",
+        "tendencia": "Estable",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.9917,
         "lon": -73.1748,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Vilcanota",
@@ -7711,28 +6276,28 @@
         "alerta": 517.33,
         "emergencia": 802.75,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.18517,
         "lon": -72.52319,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Vilcanota",
         "estacion": "Pisac",
         "lugar": "Pisac, Cusco",
-        "valor": 36.06,
+        "valor": 38.01,
         "unidad": "m³/s",
         "alerta": 320.0,
         "emergencia": 400.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.42264,
         "lon": -71.85388,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Mapacho",
@@ -7748,7 +6313,7 @@
         "estiaje": false,
         "lat": -13.3177,
         "lon": -71.5974,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Vilcanota",
@@ -7759,28 +6324,28 @@
         "alerta": 5.5,
         "emergencia": 6.5,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.2235,
         "lon": -72.3405,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Salcca",
         "estacion": "Salcca",
         "lugar": "San Pablo, Cusco",
-        "valor": 0.45,
+        "valor": 0.46,
         "unidad": "m",
         "alerta": 1.74,
         "emergencia": 2.31,
-        "tendencia": "Descendente",
-        "hora": "22:00",
+        "tendencia": "Estable",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -14.16991,
         "lon": -71.23186,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Marañón",
@@ -7796,7 +6361,7 @@
         "estiaje": true,
         "lat": -4.513,
         "lon": -73.907,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Marañón",
@@ -7812,7 +6377,7 @@
         "estiaje": false,
         "lat": -4.5146,
         "lon": -73.5831,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Nanay",
@@ -7828,7 +6393,7 @@
         "estiaje": true,
         "lat": -3.8891,
         "lon": -73.6961,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Itaya",
@@ -7844,7 +6409,7 @@
         "estiaje": false,
         "lat": -3.72722,
         "lon": -73.23694,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Napo",
@@ -7860,7 +6425,7 @@
         "estiaje": true,
         "lat": -3.482,
         "lon": -73.073,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Amazonas",
@@ -7876,7 +6441,7 @@
         "estiaje": false,
         "lat": -4.11491,
         "lon": -70.05391,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Marañón",
@@ -7892,7 +6457,7 @@
         "estiaje": true,
         "lat": -4.4702,
         "lon": -77.5477,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cumbaza",
@@ -7908,7 +6473,7 @@
         "estiaje": false,
         "lat": -6.4667,
         "lon": -76.3833,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Mayo",
@@ -7924,23 +6489,23 @@
         "estiaje": false,
         "lat": -6.41291,
         "lon": -76.60001,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huayabamba",
         "estacion": "Huayabamba",
         "lugar": "Juanjui, San Martin",
-        "valor": 713.46,
+        "valor": 707.11,
         "unidad": "m³/s",
         "alerta": 3329.6,
         "emergencia": 4019.8,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.2689,
         "lon": -76.73698,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
@@ -7956,23 +6521,23 @@
         "estiaje": false,
         "lat": -6.9489,
         "lon": -76.325,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
         "estacion": "Puente Tocache",
         "lugar": "Tocache, San Martin",
-        "valor": 2011.36,
+        "valor": 1983.66,
         "unidad": "m³/s",
         "alerta": 2587.0,
         "emergencia": 3259.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -8.18475,
         "lon": -76.50789,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
@@ -7983,44 +6548,44 @@
         "alerta": 1010.0,
         "emergencia": 1178.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -9.29601,
         "lon": -76.00207,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Monzón",
         "estacion": "Pte. Bella",
         "lugar": "Rupa-Rupa, Huanuco",
-        "valor": 240.89,
+        "valor": 237.81,
         "unidad": "m³/s",
         "alerta": 610.6,
         "emergencia": 759.2,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -9.32,
         "lon": -76.0278,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
         "estacion": "Puente Pérez",
         "lugar": "Mariano Damaso Beraun, Huanuco",
-        "valor": 230.34,
+        "valor": 228.02,
         "unidad": "m³/s",
         "alerta": 846.0,
         "emergencia": 1086.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -9.34694,
         "lon": -75.9825,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huertas",
@@ -8036,7 +6601,7 @@
         "estiaje": false,
         "lat": -10.1265,
         "lon": -76.20511,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
@@ -8052,7 +6617,7 @@
         "estiaje": false,
         "lat": -9.85056,
         "lon": -76.1519,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Higueras",
@@ -8068,7 +6633,7 @@
         "estiaje": false,
         "lat": -9.9222,
         "lon": -76.3094,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Chinchao",
@@ -8084,7 +6649,7 @@
         "estiaje": false,
         "lat": -9.515,
         "lon": -75.9425,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huallaga",
@@ -8100,7 +6665,7 @@
         "estiaje": false,
         "lat": -10.3399,
         "lon": -76.1824,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "San Alejandro",
@@ -8116,7 +6681,7 @@
         "estiaje": false,
         "lat": -8.8309,
         "lon": -75.2128,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ucayali",
@@ -8132,7 +6697,7 @@
         "estiaje": false,
         "lat": -8.38214,
         "lon": -74.52567,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ucayali",
@@ -8148,7 +6713,7 @@
         "estiaje": false,
         "lat": -5.041,
         "lon": -73.84,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ucayali",
@@ -8164,7 +6729,7 @@
         "estiaje": false,
         "lat": -7.3522,
         "lon": -75.0008,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ucayali",
@@ -8180,7 +6745,7 @@
         "estiaje": false,
         "lat": -8.37,
         "lon": -74.52,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Aguaytia",
@@ -8196,7 +6761,7 @@
         "estiaje": false,
         "lat": -9.039,
         "lon": -75.504,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Pachitea",
@@ -8212,7 +6777,7 @@
         "estiaje": false,
         "lat": -9.384,
         "lon": -74.968,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Perené",
@@ -8228,7 +6793,7 @@
         "estiaje": false,
         "lat": -10.86167,
         "lon": -75.00632,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Tulumayo",
@@ -8244,7 +6809,7 @@
         "estiaje": false,
         "lat": -11.209123,
         "lon": -75.33481,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Madre De Dios",
@@ -8260,7 +6825,7 @@
         "estiaje": false,
         "lat": -12.60033,
         "lon": -69.12456,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Inambari",
@@ -8276,7 +6841,7 @@
         "estiaje": false,
         "lat": -13.18638,
         "lon": -70.38401,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Azángaro",
@@ -8292,7 +6857,7 @@
         "estiaje": false,
         "lat": -14.92139,
         "lon": -70.18861,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ayaviri",
@@ -8308,7 +6873,7 @@
         "estiaje": false,
         "lat": -14.89249,
         "lon": -70.58544,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ramis",
@@ -8319,12 +6884,12 @@
         "alerta": 320.0,
         "emergencia": 465.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.2543,
         "lon": -69.8719,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Huancané",
@@ -8340,7 +6905,7 @@
         "estiaje": false,
         "lat": -15.215851,
         "lon": -69.792534,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Suches",
@@ -8351,12 +6916,12 @@
         "alerta": 1.65,
         "emergencia": 1.8,
         "tendencia": "Estable",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.14308,
         "lon": -69.21467,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cabanillas",
@@ -8372,7 +6937,7 @@
         "estiaje": false,
         "lat": -15.684359,
         "lon": -70.5999,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Cabanillas",
@@ -8388,7 +6953,7 @@
         "estiaje": false,
         "lat": -15.4721,
         "lon": -70.2244,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Coata",
@@ -8404,7 +6969,7 @@
         "estiaje": false,
         "lat": -15.4513,
         "lon": -70.1919,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Lampa",
@@ -8420,7 +6985,7 @@
         "estiaje": false,
         "lat": -15.4439,
         "lon": -70.209,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Callaccame",
@@ -8436,7 +7001,7 @@
         "estiaje": false,
         "lat": -16.571,
         "lon": -69.3226,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Desaguadero",
@@ -8452,7 +7017,7 @@
         "estiaje": false,
         "lat": -16.56327,
         "lon": -69.03738,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Zapatilla",
@@ -8468,7 +7033,7 @@
         "estiaje": false,
         "lat": -16.1384,
         "lon": -69.5786,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Ilave",
@@ -8479,28 +7044,28 @@
         "alerta": 520.0,
         "emergencia": 620.0,
         "tendencia": "Descendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.0883,
         "lon": -69.6312,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Titicaca",
         "estacion": "Muelle Enafer",
         "lugar": "Puno, Puno",
-        "valor": 3808.27,
+        "valor": 3808.28,
         "unidad": "m.s.n.m",
         "alerta": 3809.0,
         "emergencia": 3810.25,
-        "tendencia": "Descendente",
-        "hora": "22:00",
+        "tendencia": "Ascendente",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.83647,
         "lon": -70.016,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       },
       {
         "rio": "Mauri",
@@ -8511,18 +7076,18 @@
         "alerta": 5.0,
         "emergencia": 7.0,
         "tendencia": "Ascendente",
-        "hora": "22:00",
+        "hora": "23:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.1997,
         "lon": -69.9392,
-        "reporte": "698-2026"
+        "reporte": "699-2026"
       }
     ],
-    "en_alerta": 2,
+    "en_alerta": 3,
     "en_emergencia": 0,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-22T04:25:45Z"
+    "leido": "2026-12-22T05:25:42Z"
   },
   "ana_embalses": {
     "embalses": [
@@ -8759,7 +7324,7 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-22T04:25:46Z"
+    "leido": "2026-12-22T05:25:43Z"
   },
   "ana_pc": {
     "total": 536,
@@ -8771,7 +7336,7 @@
     },
     "avance_medio": 77.1,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-22T04:25:47Z"
+    "leido": "2026-12-22T05:25:44Z"
   },
   "emergencia": {
     "decretos": {
@@ -15118,7 +13683,7 @@
       "ONRH/DEE_DS_158_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-22T04:25:49Z"
+    "leido": "2026-12-22T05:25:47Z"
   },
   "preparacion": {
     "conteo": {
@@ -22274,7 +20839,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-22T04:36:38Z"
+    "leido": "2026-12-22T05:25:49Z"
   },
   "agua": {
     "total": 57,
@@ -23082,7 +21647,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-22T04:36:39Z"
+    "leido": "2026-12-22T05:26:00Z"
   },
   "incendios": {
     "total": 73,
@@ -23746,144 +22311,14 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-22T04:36:40Z"
+    "leido": "2026-12-22T05:26:01Z"
   },
   "phisis": {
     "estaciones": [
       {
-        "estacion": "Sayán",
-        "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Sayan, Lima",
-        "lat": -11.1347,
-        "lon": -77.1982
-      },
-      {
-        "estacion": "Chosica",
-        "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-22T04:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Lurigancho, Lima",
-        "lat": -11.92983,
-        "lon": -76.68973
-      },
-      {
-        "estacion": "Pariacancha",
-        "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Huaros, Lima",
-        "lat": -11.39315,
-        "lon": -76.50244
-      },
-      {
-        "estacion": "Santo Domingo",
-        "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Huaral, Lima",
-        "lat": -11.3836,
-        "lon": -77.0503
-      },
-      {
-        "estacion": "Puente Callantama",
-        "cuenca": "Cuenca Chancay - Huaral",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Lampian, Lima",
-        "lat": -11.2989,
-        "lon": -76.8518
-      },
-      {
-        "estacion": "Obrajillo",
-        "cuenca": "Cuenca Chillón",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "San Buenaventura, Lima",
-        "lat": -11.45293,
-        "lon": -76.62217
-      },
-      {
-        "estacion": "Conta",
-        "cuenca": "Cuenca San Juan",
-        "fecha": "2026-12-21T15:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Alto Laran, Ica",
-        "lat": -13.4394,
-        "lon": -75.9751
-      },
-      {
-        "estacion": "Letrayoc",
-        "cuenca": "Cuenca Pisco",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Huancano, Ica",
-        "lat": -13.6401,
-        "lon": -75.7196
-      },
-      {
-        "estacion": "El Tambo Huamani",
-        "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-21T15:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "San Jose De Los Molinos, Ica",
-        "lat": -13.84386,
-        "lon": -75.58944
-      },
-      {
-        "estacion": "Los Molinos",
-        "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-22T04:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "San Jose De Los Molinos, Ica",
-        "lat": -13.9102,
-        "lon": -75.66696
-      },
-      {
-        "estacion": "Llauta",
-        "cuenca": "Cuenca Grande",
-        "fecha": "2026-12-21T23:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Llauta, Ayacucho",
-        "lat": -14.239975,
-        "lon": -74.92134
-      },
-      {
-        "estacion": "Huallpoca",
-        "cuenca": "Cuenca Grande",
-        "fecha": "2026-12-21T15:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "El Ingenio, Ica",
-        "lat": -14.6287,
-        "lon": -74.955
-      },
-      {
-        "estacion": "Challaca",
-        "cuenca": "Cuenca Ica",
-        "fecha": "2026-12-22T03:00:00Z",
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Santiago De Chocorvos, Huancavelica",
-        "lat": -13.7898,
-        "lon": -75.417
-      },
-      {
         "estacion": "Cuyau",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cotahuasi, Arequipa",
@@ -23933,7 +22368,7 @@
       {
         "estacion": "Charcani",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cayma, Arequipa",
@@ -23943,7 +22378,7 @@
       {
         "estacion": "Puente Del Diablo",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Uchumayo, Arequipa",
@@ -23953,7 +22388,7 @@
       {
         "estacion": "Sibayo",
         "cuenca": "Cuenca Camaná",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Callalli, Arequipa",
@@ -23963,7 +22398,7 @@
       {
         "estacion": "Sumbay",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Antonio De Chuca, Arequipa",
@@ -23973,7 +22408,7 @@
       {
         "estacion": "Tingo Grande",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jacobo Hunter, Arequipa",
@@ -23983,7 +22418,7 @@
       {
         "estacion": "Boyadero",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Vitor, Arequipa",
@@ -23993,7 +22428,7 @@
       {
         "estacion": "Ancoaque",
         "cuenca": "Cuenca Mauri",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -24043,7 +22478,7 @@
       {
         "estacion": "Ticapampa",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Ilabaya, Tacna",
@@ -24063,7 +22498,7 @@
       {
         "estacion": "La Tranca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Inclan, Tacna",
@@ -24073,7 +22508,7 @@
       {
         "estacion": "Cerro Blanco",
         "cuenca": "Intercuenca 13155",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calana, Tacna",
@@ -24083,7 +22518,7 @@
       {
         "estacion": "Caplina",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Palca, Tacna",
@@ -24093,7 +22528,7 @@
       {
         "estacion": "Puente Talapalca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Heroes Albarracin, Tacna",
@@ -24103,7 +22538,7 @@
       {
         "estacion": "Coranchay",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cairani, Tacna",
@@ -24113,7 +22548,7 @@
       {
         "estacion": "Túnel Kovire",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Susapaya, Tacna",
@@ -24123,7 +22558,7 @@
       {
         "estacion": "Puente Viejo",
         "cuenca": "Cuenca Locumba",
-        "fecha": "2026-12-21T23:00:00Z",
+        "fecha": null,
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Locumba, Tacna",
@@ -24133,7 +22568,7 @@
       {
         "estacion": "Challata",
         "cuenca": "Cuenca Caplina",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Pachia, Tacna",
@@ -24263,7 +22698,7 @@
       {
         "estacion": "Shanao",
         "cuenca": "Cuenca Mayo",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Shanao, San Martin",
@@ -24273,7 +22708,7 @@
       {
         "estacion": "Huayabamba",
         "cuenca": "Cuenca Huayabamba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Juanjui, San Martin",
@@ -24413,7 +22848,7 @@
       {
         "estacion": "Tingo María",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -24423,7 +22858,7 @@
       {
         "estacion": "Puente Pérez",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Mariano Damaso Beraun, Huanuco",
@@ -24433,7 +22868,7 @@
       {
         "estacion": "Pte. Bella",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Rupa-Rupa, Huanuco",
@@ -24443,7 +22878,7 @@
       {
         "estacion": "Puente Tocache",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Tocache, San Martin",
@@ -24483,7 +22918,7 @@
       {
         "estacion": "Salcca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Pablo, Cusco",
@@ -24503,7 +22938,7 @@
       {
         "estacion": "Puente Pampas",
         "cuenca": "Cuenca Pampas",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ocros, Ayacucho",
@@ -24513,7 +22948,7 @@
       {
         "estacion": "Intihuatana Km105",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Machupicchu, Cusco",
@@ -24523,7 +22958,7 @@
       {
         "estacion": "Pisac",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pisac, Cusco",
@@ -24533,7 +22968,7 @@
       {
         "estacion": "Chilca",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ollantaytambo, Cusco",
@@ -24543,7 +22978,7 @@
       {
         "estacion": "Santa Rosa Chapimarca",
         "cuenca": "Intercuenca Alto Apurímac",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Colcabamba, Apurimac",
@@ -24563,7 +22998,7 @@
       {
         "estacion": "Huancasaya",
         "cuenca": "Cuenca Suches",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cojata, Puno",
@@ -24643,7 +23078,7 @@
       {
         "estacion": "Pte. Azángaro",
         "cuenca": "Cuenca Azángaro",
-        "fecha": "2026-12-21T23:00:00Z",
+        "fecha": null,
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Azangaro, Puno",
@@ -24673,7 +23108,7 @@
       {
         "estacion": "Puente Desaguadero",
         "cuenca": "Lago Titicaca",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Desaguadero, Puno",
@@ -24683,7 +23118,7 @@
       {
         "estacion": "Puente Ramis",
         "cuenca": "Intercuenca Ramis",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancane, Puno",
@@ -24693,7 +23128,7 @@
       {
         "estacion": "Muelle Enafer",
         "cuenca": "Intercuenca 0173",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Puno, Puno",
@@ -24703,7 +23138,7 @@
       {
         "estacion": "Pte. Carretera Ilave",
         "cuenca": "Cuenca Ilave",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ilave, Puno",
@@ -24723,7 +23158,7 @@
       {
         "estacion": "Sauzal",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Felipe, Cajamarca",
@@ -24733,7 +23168,7 @@
       {
         "estacion": "Puente Eguiguren",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Piura, Piura",
@@ -24743,7 +23178,7 @@
       {
         "estacion": "El Tigre",
         "cuenca": "Cuenca Tumbes",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Jacinto, Tumbes",
@@ -24763,7 +23198,7 @@
       {
         "estacion": "Puente Ñacara",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chulucanas, Piura",
@@ -24773,7 +23208,7 @@
       {
         "estacion": "Tambogrande",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Tambo Grande, Piura",
@@ -24783,7 +23218,7 @@
       {
         "estacion": "Salitral",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Salitral, Piura",
@@ -24793,7 +23228,7 @@
       {
         "estacion": "Hacienda Barrios",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Juan De Bigote, Piura",
@@ -24803,7 +23238,7 @@
       {
         "estacion": "San Pedro",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Morropon, Piura",
@@ -24813,7 +23248,7 @@
       {
         "estacion": "La Ardilla",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
@@ -24823,7 +23258,7 @@
       {
         "estacion": "Pte. Simón Rodríguez",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Amotape, Piura",
@@ -24833,7 +23268,7 @@
       {
         "estacion": "Pte. Int. Macara",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -24843,7 +23278,7 @@
       {
         "estacion": "Alamor",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lancones, Piura",
@@ -24853,7 +23288,7 @@
       {
         "estacion": "Lagartera",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Las Lomas, Piura",
@@ -24863,7 +23298,7 @@
       {
         "estacion": "El Ciruelo",
         "cuenca": "Cuenca Chira",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Suyo, Piura",
@@ -24883,7 +23318,7 @@
       {
         "estacion": "Puente Lutis",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Miracosta, Cajamarca",
@@ -24953,7 +23388,7 @@
       {
         "estacion": "Cirato",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -24963,7 +23398,7 @@
       {
         "estacion": "Huallape",
         "cuenca": "Cuenca Chinchipe",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Santa Rosa, Cajamarca",
@@ -24973,7 +23408,7 @@
       {
         "estacion": "Corral Quemado",
         "cuenca": "Intercuenca Alto Marañón III",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cumba, Amazonas",
@@ -24983,7 +23418,7 @@
       {
         "estacion": "Cañad",
         "cuenca": "Cuenca Chancay-Lambayeque",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Catache, Cajamarca",
@@ -24993,7 +23428,7 @@
       {
         "estacion": "Túnel Chotano",
         "cuenca": "Cuenca Chamaya",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cochabamba, Cajamarca",
@@ -25003,7 +23438,7 @@
       {
         "estacion": "Salinar",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ascope, La Libertad",
@@ -25073,7 +23508,7 @@
       {
         "estacion": "Pte. Chilete",
         "cuenca": "Cuenca Jequetepeque",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Chilete, Cajamarca",
@@ -25083,7 +23518,7 @@
       {
         "estacion": "Puente Palmira",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cascas, La Libertad",
@@ -25093,7 +23528,7 @@
       {
         "estacion": "El Tambo",
         "cuenca": "Cuenca Chicama",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Marmot, La Libertad",
@@ -25103,7 +23538,7 @@
       {
         "estacion": "Picoy",
         "cuenca": "Cuenca Huaura",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pachangara, Lima",
@@ -25123,7 +23558,7 @@
       {
         "estacion": "Condorcerro",
         "cuenca": "Cuenca Santa",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Chao, La Libertad",
@@ -25133,7 +23568,7 @@
       {
         "estacion": "San Mateo",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Mateo, Lima",
@@ -25143,7 +23578,7 @@
       {
         "estacion": "Puente Huachipa",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Lurigancho, Lima",
@@ -25153,7 +23588,7 @@
       {
         "estacion": "Antapucro",
         "cuenca": "Cuenca Lurín",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Antioquia, Lima",
@@ -25163,7 +23598,7 @@
       {
         "estacion": "La Capilla",
         "cuenca": "Cuenca Mala",
-        "fecha": "2026-12-22T04:00:00Z",
+        "fecha": "2026-12-22T05:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calango, Lima",
@@ -25193,17 +23628,147 @@
       {
         "estacion": "Socsi",
         "cuenca": "Cuenca Cañete",
-        "fecha": "2026-12-22T03:00:00Z",
+        "fecha": "2026-12-22T04:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Lunahuana, Lima",
         "lat": -13.0283,
         "lon": -76.19453
+      },
+      {
+        "estacion": "Sayán",
+        "cuenca": "Cuenca Huaura",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Sayan, Lima",
+        "lat": -11.1347,
+        "lon": -77.1982
+      },
+      {
+        "estacion": "Chosica",
+        "cuenca": "Cuenca Rímac",
+        "fecha": "2026-12-22T05:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Lurigancho, Lima",
+        "lat": -11.92983,
+        "lon": -76.68973
+      },
+      {
+        "estacion": "Pariacancha",
+        "cuenca": "Cuenca Chillón",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Huaros, Lima",
+        "lat": -11.39315,
+        "lon": -76.50244
+      },
+      {
+        "estacion": "Santo Domingo",
+        "cuenca": "Cuenca Chancay - Huaral",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Huaral, Lima",
+        "lat": -11.3836,
+        "lon": -77.0503
+      },
+      {
+        "estacion": "Puente Callantama",
+        "cuenca": "Cuenca Chancay - Huaral",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Lampian, Lima",
+        "lat": -11.2989,
+        "lon": -76.8518
+      },
+      {
+        "estacion": "Obrajillo",
+        "cuenca": "Cuenca Chillón",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "San Buenaventura, Lima",
+        "lat": -11.45293,
+        "lon": -76.62217
+      },
+      {
+        "estacion": "Conta",
+        "cuenca": "Cuenca San Juan",
+        "fecha": "2026-12-21T15:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Alto Laran, Ica",
+        "lat": -13.4394,
+        "lon": -75.9751
+      },
+      {
+        "estacion": "Letrayoc",
+        "cuenca": "Cuenca Pisco",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Huancano, Ica",
+        "lat": -13.6401,
+        "lon": -75.7196
+      },
+      {
+        "estacion": "El Tambo Huamani",
+        "cuenca": "Cuenca Ica",
+        "fecha": "2026-12-21T15:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "San Jose De Los Molinos, Ica",
+        "lat": -13.84386,
+        "lon": -75.58944
+      },
+      {
+        "estacion": "Los Molinos",
+        "cuenca": "Cuenca Ica",
+        "fecha": "2026-12-22T05:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "San Jose De Los Molinos, Ica",
+        "lat": -13.9102,
+        "lon": -75.66696
+      },
+      {
+        "estacion": "Llauta",
+        "cuenca": "Cuenca Grande",
+        "fecha": "2026-12-21T23:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Llauta, Ayacucho",
+        "lat": -14.239975,
+        "lon": -74.92134
+      },
+      {
+        "estacion": "Huallpoca",
+        "cuenca": "Cuenca Grande",
+        "fecha": "2026-12-21T15:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "El Ingenio, Ica",
+        "lat": -14.6287,
+        "lon": -74.955
+      },
+      {
+        "estacion": "Challaca",
+        "cuenca": "Cuenca Ica",
+        "fecha": "2026-12-22T04:00:00Z",
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Santiago De Chocorvos, Huancavelica",
+        "lat": -13.7898,
+        "lon": -75.417
       }
     ],
     "sobre_umbral": 2,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-22T04:27:09Z"
+    "leido": "2026-12-22T05:26:02Z"
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -25801,7 +24366,7 @@
         ]
       ]
     },
-    "leido": "2026-12-22T04:27:19Z"
+    "leido": "2026-12-22T05:26:03Z"
   },
   "igp": {
     "e": [
@@ -26006,7 +24571,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-22T04:36:42Z"
+    "leido": "2026-12-22T05:26:03Z"
   },
   "dhn": {
     "generado": "2026-12-21T14:28:23Z",
@@ -26518,7 +25083,7 @@
         }
       ]
     },
-    "leido": "2026-12-22T04:36:43Z"
+    "leido": "2026-12-22T05:26:03Z"
   },
   "inaigem": {
     "estaciones": [
@@ -26564,7 +25129,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-22T04:36:43Z"
+    "leido": "2026-12-22T05:26:04Z"
   },
   "enfen_docs": {
     "docs": [
@@ -26630,6 +25195,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-22T04:27:25Z"
+    "leido": "2026-12-22T05:26:05Z"
   }
 }
