@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-22T21:25:18Z",
+  "actualizado": "2026-12-22T22:04:17Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -4895,7 +4895,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-22T21:26:57Z"
+    "leido": "2026-12-22T22:05:50Z"
   },
   "quebradas": {
     "fecha": null,
@@ -20701,11 +20701,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-22T21:30:01Z"
+    "leido": "2026-12-22T22:08:53Z"
   },
   "agua": {
-    "total": 63,
-    "conexiones": 341259,
+    "total": 65,
+    "conexiones": 368347,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -20746,6 +20746,16 @@
         "inicio": "2026-12-21",
         "restablece": "2026-12-22",
         "distrito": "150143"
+      },
+      {
+        "eps": "EPS EMUSAP ABANCAY S.A.C.",
+        "lugar": "Abancay, Apurimac",
+        "conexiones": 22000,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-23",
+        "restablece": "2026-12-23",
+        "distrito": "030101"
       },
       {
         "eps": "EPS SEDALORETO S.A.",
@@ -20906,6 +20916,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-29",
         "distrito": "150509"
+      },
+      {
+        "eps": "EPSSSC S.A.",
+        "lugar": "Satipo, Junin",
+        "conexiones": 5088,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-22",
+        "restablece": "2026-12-22",
+        "distrito": "120601"
       },
       {
         "eps": "EPSEL S.A.",
@@ -21286,26 +21306,6 @@
         "inicio": "2026-12-21",
         "restablece": "2026-12-28",
         "distrito": "240203"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Cerro Colorado, Arequipa",
-        "conexiones": 322,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2026-12-29",
-        "restablece": "2026-12-29",
-        "distrito": "040104"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Cerro Azul, Lima",
-        "conexiones": 301,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-11",
-        "restablece": "2027-01-11",
-        "distrito": "150504"
       }
     ],
     "distritos": {
@@ -21324,6 +21324,10 @@
       "150143": {
         "cortes": 1,
         "conexiones": 22661
+      },
+      "030101": {
+        "cortes": 1,
+        "conexiones": 22000
       },
       "160201": {
         "cortes": 1,
@@ -21388,6 +21392,10 @@
       "150509": {
         "cortes": 1,
         "conexiones": 5105
+      },
+      "120601": {
+        "cortes": 1,
+        "conexiones": 5088
       },
       "140108": {
         "cortes": 1,
@@ -21563,11 +21571,65 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-22T21:30:02Z"
+    "leido": "2026-12-22T22:08:54Z"
   },
   "incendios": {
-    "total": 75,
+    "total": 81,
     "lista": [
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:55",
+        "lugar": "Kishuara, Apurimac",
+        "distrito": "030207",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.56458,
+        "lon": -73.19769
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:55",
+        "lugar": "Kishuara, Apurimac",
+        "distrito": "030207",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.56388,
+        "lon": -73.19398
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:15",
+        "lugar": "Mollepampa, Huancavelica",
+        "distrito": "090409",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.32452,
+        "lon": -75.44332
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:15",
+        "lugar": "Mollepampa, Huancavelica",
+        "distrito": "090409",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.31958,
+        "lon": -75.44229
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:15",
+        "lugar": "Mollepampa, Huancavelica",
+        "distrito": "090409",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.31509,
+        "lon": -75.44489
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:13",
+        "lugar": "Kishuara, Apurimac",
+        "distrito": "030207",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.56725,
+        "lon": -73.19846
+      },
       {
         "fecha": "2026-12-22",
         "hora": "02:00",
@@ -22233,19 +22295,10 @@
         "cobertura": "Cobertura Agrícola",
         "lat": -15.82868,
         "lon": -70.04228
-      },
-      {
-        "fecha": "2026-12-20",
-        "hora": "12:51",
-        "lugar": "Puno, Puno",
-        "distrito": "210101",
-        "cobertura": "Cobertura Forestal",
-        "lat": -15.82453,
-        "lon": -70.04293
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-22T21:30:03Z"
+    "leido": "2026-12-22T22:08:55Z"
   },
   "phisis": {
     "estaciones": [
@@ -24505,7 +24558,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-22T21:30:05Z"
+    "leido": "2026-12-22T22:08:57Z"
   },
   "dhn": {
     "generado": "2026-12-22T14:44:07Z",
@@ -25017,7 +25070,7 @@
         }
       ]
     },
-    "leido": "2026-12-22T21:30:06Z"
+    "leido": "2026-12-22T22:08:58Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25063,7 +25116,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-22T21:30:06Z"
+    "leido": "2026-12-22T22:08:58Z"
   },
   "enfen_docs": {
     "docs": [
