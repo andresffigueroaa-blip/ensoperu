@@ -1,9 +1,11 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-22T10:23:53Z",
+  "actualizado": "2026-12-22T10:26:50Z",
   "fallas": [
     "coen",
-    "agua"
+    "indeci_rss",
+    "quebradas",
+    "hidro"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -491,7 +493,8 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-22T10:23:53Z"
+    "leido": "2026-12-22T10:23:53Z",
+    "atrasado": false
   },
   "escenario": {
     "vigente": true,
@@ -4892,19 +4895,21 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-22T10:23:54Z"
+    "leido": "2026-12-22T10:28:24Z"
   },
   "quebradas": {
     "fecha": null,
     "distritos": {},
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-22T10:23:54Z"
+    "leido": "2026-12-22T10:23:54Z",
+    "atrasado": false
   },
   "hidro": {
     "avisos": [],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-22T10:23:54Z"
+    "leido": "2026-12-22T10:23:54Z",
+    "atrasado": false
   },
   "ana_rios": {
     "estaciones": [
@@ -20856,7 +20861,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-22T10:24:01Z"
+    "leido": "2026-12-22T10:31:26Z"
   },
   "agua": {
     "total": 57,
@@ -21664,8 +21669,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-22T09:29:39Z",
-    "atrasado": false
+    "leido": "2026-12-22T10:31:28Z"
   },
   "incendios": {
     "total": 73,
@@ -22329,7 +22333,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-22T10:25:01Z"
+    "leido": "2026-12-22T10:31:29Z"
   },
   "phisis": {
     "estaciones": [
@@ -24589,7 +24593,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-22T10:25:02Z"
+    "leido": "2026-12-22T10:31:32Z"
   },
   "dhn": {
     "generado": "2026-12-21T14:28:23Z",
@@ -25101,7 +25105,7 @@
         }
       ]
     },
-    "leido": "2026-12-22T10:25:03Z"
+    "leido": "2026-12-22T10:31:33Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25147,7 +25151,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-22T10:25:03Z"
+    "leido": "2026-12-22T10:31:33Z"
   },
   "enfen_docs": {
     "docs": [
