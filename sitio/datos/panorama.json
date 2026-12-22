@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-22T21:25:05Z",
+  "generado": "2026-12-22T21:30:09Z",
   "fecha": "2026-12-22",
   "lectura": [
     {
@@ -24,13 +24,13 @@
     {
       "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 8, entre ellos Chancay-Lambayeque, Piura, La Leche, Tumbes; es orientativo. En la última lectura, 1 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-22T21:25:04Z",
+      "fecha": "2026-12-22T21:30:09Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 373 distritos en riesgo muy alto por lluvia, hasta el 23 de diciembre; en ellos viven 1 935 714 personas (suma ENSO Perú del escenario, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-22T21:23:57Z",
+      "fecha": "2026-12-22T21:26:57Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://www.dge.gob.pe/sala-situacional-dengue/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 445 en 7 días; el mayor número en Coronel Portillo (Ucayali), 45.",
+      "t": "Focos de calor detectados por satélite: 465 en 7 días; el mayor número en Coronel Portillo (Ucayali), 51.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
       "fecha": "2026-12-22",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
@@ -107,7 +107,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 12,
+      "focos": 14,
       "n_focos": "alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -128,7 +128,7 @@
       "aviso_lluvia_desde": null,
       "mar": 4.2,
       "n_mar": "muy alto",
-      "focos": 33,
+      "focos": 34,
       "n_focos": "alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -170,7 +170,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 6,
+      "focos": 7,
       "n_focos": "medio",
       "dias_fuertes": 4,
       "n_lluvia": "alto",
@@ -212,7 +212,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 24,
+      "focos": 26,
       "n_focos": "alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -233,7 +233,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 25,
+      "focos": 29,
       "n_focos": "alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -275,7 +275,7 @@
       "aviso_lluvia_desde": null,
       "mar": 5.44,
       "n_mar": "muy alto",
-      "focos": 30,
+      "focos": 31,
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
@@ -384,7 +384,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 15,
+      "focos": 16,
       "n_focos": "alto",
       "dias_fuertes": 6,
       "n_lluvia": "muy alto",
@@ -581,7 +581,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 72,
+      "focos": 80,
       "n_focos": "muy alto",
       "dias_fuertes": 6,
       "n_lluvia": "muy alto",
@@ -1790,15 +1790,15 @@
       "id": "2501",
       "nombre": "Coronel Portillo",
       "region": "Ucayali",
-      "focos": 45,
-      "frp": 352.0
+      "focos": 51,
+      "frp": 401.6
     },
     {
       "id": "1105",
       "nombre": "Pisco",
       "region": "Ica",
-      "focos": 25,
-      "frp": 129.7
+      "focos": 26,
+      "frp": 136.5
     },
     {
       "id": "2202",
@@ -2071,7 +2071,7 @@
     "avisos": 0,
     "rojos": 0,
     "rios_altos": 8,
-    "focos": 445,
+    "focos": 465,
     "distritos_riesgo_alto": 766
   }
 }
