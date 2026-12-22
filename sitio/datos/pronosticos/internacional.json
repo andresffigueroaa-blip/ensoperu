@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-22T16:30:38Z",
-  "fallas": [
-    "ciifen"
-  ],
+  "actualizado": "2026-12-22T22:31:01Z",
+  "fallas": [],
   "cpc": {
     "emitido": "2026-12-10",
     "estado": "El Niño Advisory",
@@ -521,18 +519,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-17",
-      "pc1": 0.413,
-      "pc2": 0.24,
-      "amplitud": 0.48
+      "fecha": "2026-12-18",
+      "pc1": 0.545,
+      "pc2": 0.616,
+      "amplitud": 0.82
     },
     "serie": [
-      {
-        "fecha": "2026-11-03",
-        "pc1": 0.3,
-        "pc2": 0.283,
-        "amplitud": 0.41
-      },
       {
         "fecha": "2026-11-04",
         "pc1": 0.345,
@@ -775,27 +767,33 @@
       },
       {
         "fecha": "2026-12-14",
-        "pc1": 0.375,
-        "pc2": -0.357,
-        "amplitud": 0.52
+        "pc1": 0.421,
+        "pc2": -0.234,
+        "amplitud": 0.48
       },
       {
         "fecha": "2026-12-15",
-        "pc1": 0.364,
-        "pc2": -0.199,
+        "pc1": 0.414,
+        "pc2": -0.078,
         "amplitud": 0.42
       },
       {
         "fecha": "2026-12-16",
-        "pc1": 0.386,
-        "pc2": -0.017,
-        "amplitud": 0.39
+        "pc1": 0.436,
+        "pc2": 0.099,
+        "amplitud": 0.45
       },
       {
         "fecha": "2026-12-17",
-        "pc1": 0.413,
-        "pc2": 0.24,
-        "amplitud": 0.48
+        "pc1": 0.462,
+        "pc2": 0.336,
+        "amplitud": 0.57
+      },
+      {
+        "fecha": "2026-12-18",
+        "pc1": 0.545,
+        "pc2": 0.616,
+        "amplitud": 0.82
       }
     ],
     "activa": false,
@@ -813,32 +811,18 @@
               "Cajamarca",
               "Chiclayo",
               "Huaraz",
-              "Lima",
+              "Iquitos",
               "Piura",
+              "Pucallpa",
+              "Tarapoto",
               "Trujillo",
               "Tumbes"
             ]
-          },
-          {
-            "tipo": "DRY",
-            "ciudades": [
-              "Puerto Maldonado"
-            ]
-          },
-          {
-            "tipo": "WARM",
-            "ciudades": [
-              "Cusco",
-              "Iquitos",
-              "Pucallpa",
-              "Puerto Maldonado",
-              "Puno"
-            ]
           }
         ],
-        "emitido": "2026-12-15",
-        "desde": "2026-12-23",
-        "hasta": "2026-12-29"
+        "emitido": "2026-12-22",
+        "desde": "2026-12-30",
+        "hasta": "2027-01-05"
       },
       "W3": {
         "zonas": [
@@ -847,36 +831,16 @@
             "ciudades": [
               "Cajamarca",
               "Chiclayo",
-              "Huaraz",
-              "Lima",
-              "Piura",
-              "Trujillo",
-              "Tumbes"
-            ]
-          },
-          {
-            "tipo": "DRY",
-            "ciudades": [
-              "Puerto Maldonado"
-            ]
-          },
-          {
-            "tipo": "WARM",
-            "ciudades": [
-              "Arequipa",
-              "Ayacucho",
-              "Cusco",
               "Iquitos",
-              "Pucallpa",
-              "Puerto Maldonado",
-              "Puno",
-              "Tacna"
+              "Piura",
+              "Tarapoto",
+              "Tumbes"
             ]
           }
         ],
-        "emitido": "2026-12-15",
-        "desde": "2026-12-30",
-        "hasta": "2027-01-05"
+        "emitido": "2026-12-22",
+        "desde": "2027-01-06",
+        "hasta": "2027-01-12"
       }
     }
   },
@@ -893,11 +857,10 @@
       "url": "https://ciifen.org/wp-content/uploads/2026/12/Pronostico_Estacional_Sudamerica_NDE_2026.pdf"
     },
     "oceano": {
-      "titulo": "Boletin_oceano_septiembre_2026",
-      "fecha": "2026-10-02",
-      "url": "https://ciifen.org/wp-content/uploads/2026/10/Boletin_oceano_septiembre_2026.pdf"
-    },
-    "atrasado": true
+      "titulo": "Boletin_oceano_octubre_2026",
+      "fecha": "2026-12-22",
+      "url": "https://ciifen.org/wp-content/uploads/2026/12/Boletin_oceano_octubre_2026.pdf"
+    }
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (November 2026)",
@@ -966,19 +929,18 @@
       "titulo": "Zonas de riesgo tropical, semanas 2 y 3",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/CWlink/ghaz/gth_full.png",
-      "huella": "c3ec2c3b08ac",
+      "huella": "c1ef4c35730a",
       "archivo": "gth.png",
-      "fecha": "2026-12-15"
+      "fecha": "2026-12-22"
     },
     {
       "id": "chirps10",
       "titulo": "Lluvia pronosticada a 10 días, Sudamérica",
       "fuente": "CIIFEN (CHIRPS-GEFS)",
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
-      "huella": "a1f7273ee968",
+      "huella": "b22b49d40290",
       "archivo": "chirps10.png",
-      "fecha": "2026-12-21",
-      "atrasada": true
+      "fecha": "2026-12-22"
     }
   ]
 }
