@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-23T19:26:00Z",
+  "actualizado": "2026-12-23T23:06:25Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -494,7 +494,7 @@
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
     "leido": "2026-12-23T19:23:55Z",
-    "atrasado": false
+    "atrasado": true
   },
   "escenario": {
     "vigente": true,
@@ -5490,7 +5490,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-23T19:27:34Z"
+    "leido": "2026-12-23T23:07:59Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -6267,7 +6267,7 @@
     "sin_cruce": 61,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
     "leido": "2026-12-23T19:23:58Z",
-    "atrasado": false
+    "atrasado": true
   },
   "hidro": {
     "avisos": [
@@ -6298,7 +6298,7 @@
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
     "leido": "2026-12-23T19:23:58Z",
-    "atrasado": false
+    "atrasado": true
   },
   "ana_rios": {
     "estaciones": [
@@ -22250,11 +22250,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-23T19:30:35Z"
+    "leido": "2026-12-23T23:11:01Z"
   },
   "agua": {
-    "total": 61,
-    "conexiones": 307603,
+    "total": 64,
+    "conexiones": 295453,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -22295,16 +22295,6 @@
         "inicio": "2026-12-23",
         "restablece": "2026-12-23",
         "distrito": "150128"
-      },
-      {
-        "eps": "EMAPACOP S.A.",
-        "lugar": "Calleria, Ucayali",
-        "conexiones": 17971,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-22",
-        "restablece": "2026-12-24",
-        "distrito": "250101"
       },
       {
         "eps": "EPS TACNA S.A.",
@@ -22497,6 +22487,16 @@
         "distrito": "150108"
       },
       {
+        "eps": "EMAPACOP S.A.",
+        "lugar": "Calleria, Ucayali",
+        "conexiones": 2569,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-22",
+        "restablece": "2026-12-24",
+        "distrito": "250101"
+      },
+      {
         "eps": "SEDAPAR  S.A.",
         "lugar": "Jacobo Hunter, Arequipa",
         "conexiones": 2535,
@@ -22535,6 +22535,16 @@
         "inicio": "2026-12-23",
         "restablece": "2026-12-24",
         "distrito": "150106"
+      },
+      {
+        "eps": "EPS ILO S.A.",
+        "lugar": "Ilo, Moquegua",
+        "conexiones": 2152,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-23",
+        "restablece": "2026-12-23",
+        "distrito": "180301"
       },
       {
         "eps": "EPS MARAÑON S.A.",
@@ -22665,6 +22675,16 @@
         "inicio": "2026-12-22",
         "restablece": "2026-12-23",
         "distrito": "020105"
+      },
+      {
+        "eps": "EPS SEDACAJ S.A.",
+        "lugar": "Cajamarca, Cajamarca",
+        "conexiones": 900,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-23",
+        "restablece": "2026-12-23",
+        "distrito": "060101"
       },
       {
         "eps": "EPS EMAPA CAÑETE S.A",
@@ -22827,34 +22847,14 @@
         "distrito": "040116"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Surquillo, Lima",
-        "conexiones": 115,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150141"
-      },
-      {
-        "eps": "EPS MUNICIPAL MANTARO S.A.",
-        "lugar": "Yauyos, Junin",
-        "conexiones": 100,
-        "tipo": "Programada",
-        "motivo": "Cambio de válvula",
-        "inicio": "2026-12-22",
-        "restablece": "2026-12-23",
-        "distrito": "120434"
-      },
-      {
         "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Cusco, Cusco",
-        "conexiones": 100,
+        "lugar": "Wanchaq, Cusco",
+        "conexiones": 200,
         "tipo": "Imprevista",
         "motivo": "Rotura de tubería de agua potable",
         "inicio": "2026-12-23",
-        "restablece": "2026-12-23",
-        "distrito": "080101"
+        "restablece": "2026-12-24",
+        "distrito": "080108"
       }
     ],
     "distritos": {
@@ -22873,10 +22873,6 @@
       "150128": {
         "cortes": 1,
         "conexiones": 17992
-      },
-      "250101": {
-        "cortes": 1,
-        "conexiones": 17971
       },
       "230101": {
         "cortes": 1,
@@ -22954,6 +22950,10 @@
         "cortes": 1,
         "conexiones": 2800
       },
+      "250101": {
+        "cortes": 1,
+        "conexiones": 2569
+      },
       "040107": {
         "cortes": 1,
         "conexiones": 2535
@@ -22969,6 +22969,10 @@
       "150106": {
         "cortes": 1,
         "conexiones": 2274
+      },
+      "180301": {
+        "cortes": 1,
+        "conexiones": 2152
       },
       "060801": {
         "cortes": 1,
@@ -23021,6 +23025,10 @@
       "020105": {
         "cortes": 1,
         "conexiones": 972
+      },
+      "060101": {
+        "cortes": 1,
+        "conexiones": 900
       },
       "150505": {
         "cortes": 1,
@@ -23086,6 +23094,10 @@
         "cortes": 1,
         "conexiones": 274
       },
+      "080108": {
+        "cortes": 1,
+        "conexiones": 200
+      },
       "150141": {
         "cortes": 1,
         "conexiones": 115
@@ -23094,7 +23106,7 @@
         "cortes": 1,
         "conexiones": 100
       },
-      "080101": {
+      "080106": {
         "cortes": 1,
         "conexiones": 100
       },
@@ -23104,10 +23116,10 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-23T19:30:36Z"
+    "leido": "2026-12-23T23:11:02Z"
   },
   "incendios": {
-    "total": 57,
+    "total": 60,
     "lista": [
       {
         "fecha": "2026-12-22",
@@ -23126,6 +23138,15 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.56388,
         "lon": -73.19398
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:55",
+        "lugar": "Limatambo, Cusco",
+        "distrito": "080306",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.60319,
+        "lon": -72.40125
       },
       {
         "fecha": "2026-12-22",
@@ -23162,6 +23183,24 @@
         "cobertura": "Cobertura Forestal",
         "lat": -13.56725,
         "lon": -73.19846
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:13",
+        "lugar": "Limatambo, Cusco",
+        "distrito": "080306",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.60521,
+        "lon": -72.4044
+      },
+      {
+        "fecha": "2026-12-22",
+        "hora": "13:13",
+        "lugar": "Limatambo, Cusco",
+        "distrito": "080306",
+        "cobertura": "Cobertura Forestal",
+        "lat": -13.604,
+        "lon": -72.40166
       },
       {
         "fecha": "2026-12-22",
@@ -23624,7 +23663,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-23T19:30:37Z"
+    "leido": "2026-12-23T23:11:03Z"
   },
   "phisis": {
     "estaciones": [
@@ -25875,7 +25914,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-23T19:30:42Z"
+    "leido": "2026-12-23T23:11:05Z"
   },
   "dhn": {
     "generado": "2026-12-23T14:19:08Z",
@@ -26387,7 +26426,7 @@
         }
       ]
     },
-    "leido": "2026-12-23T19:30:42Z"
+    "leido": "2026-12-23T23:11:06Z"
   },
   "inaigem": {
     "estaciones": [
@@ -26433,7 +26472,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-23T19:30:43Z"
+    "leido": "2026-12-23T23:11:07Z"
   },
   "enfen_docs": {
     "docs": [
