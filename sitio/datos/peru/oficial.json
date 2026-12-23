@@ -1,11 +1,8 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-23T14:27:49Z",
+  "actualizado": "2026-12-23T15:24:11Z",
   "fallas": [
-    "coen",
-    "indeci_rss",
-    "quebradas",
-    "hidro"
+    "coen"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -13,7 +10,7 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-23T14:23:43Z"
+    "leido": "2026-12-23T15:24:11Z"
   },
   "coen": {
     "dias": 7,
@@ -493,8 +490,7 @@
       }
     ],
     "url": "https://portal.indeci.gob.pe/emergencias/",
-    "leido": "2026-12-23T14:23:43Z",
-    "atrasado": false
+    "leido": "2026-12-23T15:24:12Z"
   },
   "escenario": {
     "vigente": true,
@@ -5490,7 +5486,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-23T14:29:27Z"
+    "leido": "2026-12-23T15:24:13Z"
   },
   "quebradas": {
     "fecha": "2026-12-22",
@@ -5786,8 +5782,7 @@
     },
     "sin_cruce": 0,
     "url": "https://www.senamhi.gob.pe/?p=aviso-meteorologico",
-    "leido": "2026-12-23T14:23:45Z",
-    "atrasado": false
+    "leido": "2026-12-23T15:24:13Z"
   },
   "hidro": {
     "avisos": [
@@ -5817,8 +5812,7 @@
       }
     ],
     "url": "https://www.senamhi.gob.pe/?p=aviso-hidrologico",
-    "leido": "2026-12-23T14:23:45Z",
-    "atrasado": false
+    "leido": "2026-12-23T15:24:14Z"
   },
   "ana_rios": {
     "estaciones": [
@@ -5991,7 +5985,7 @@
         "alerta": 150.0,
         "emergencia": 200.0,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.07954,
@@ -6066,12 +6060,12 @@
         "rio": "Chancay Lambayeque",
         "estacion": "Racarumi",
         "lugar": "Llama, Cajamarca",
-        "valor": 29.84,
+        "valor": 22.74,
         "unidad": "m³/s",
         "alerta": 400.0,
         "emergencia": 500.0,
-        "tendencia": "Ascendente",
-        "hora": "08:03",
+        "tendencia": "Descendente",
+        "hora": "10:14",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.625398,
@@ -6162,7 +6156,7 @@
         "rio": "Chicama",
         "estacion": "Salinar",
         "lugar": "Ascope, La Libertad",
-        "valor": 47.44,
+        "valor": 44.78,
         "unidad": "m³/s",
         "alerta": 250.0,
         "emergencia": 340.0,
@@ -6194,12 +6188,12 @@
         "rio": "Santa",
         "estacion": "San Pedro",
         "lugar": "Huaraz, Áncash",
-        "valor": 22.51,
+        "valor": 21.61,
         "unidad": "m³/s",
         "alerta": 100.0,
         "emergencia": 110.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -9.60776,
@@ -6342,8 +6336,8 @@
         "unidad": "m³/s",
         "alerta": 90.0,
         "emergencia": 120.0,
-        "tendencia": "Ascendente",
-        "hora": "09:00",
+        "tendencia": "Descendente",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.92986,
@@ -6354,12 +6348,12 @@
         "rio": "Rímac",
         "estacion": "San Mateo",
         "lugar": "San Mateo, Lima",
-        "valor": 9.29,
+        "valor": 9.6,
         "unidad": "m³/s",
         "alerta": 34.0,
         "emergencia": 41.0,
         "tendencia": "Ascendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.7601,
@@ -6375,7 +6369,7 @@
         "alerta": 94.0,
         "emergencia": 114.0,
         "tendencia": "Descendente",
-        "hora": "09:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -12.52183,
@@ -6391,7 +6385,7 @@
         "alerta": 140.0,
         "emergencia": 250.0,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.6401,
@@ -6470,8 +6464,8 @@
         "unidad": "m³/s",
         "alerta": 55.0,
         "emergencia": 65.0,
-        "tendencia": "Descendente",
-        "hora": "06:00",
+        "tendencia": "Estable",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -14.239975,
@@ -6495,6 +6489,38 @@
         "reporte": "700-2026"
       },
       {
+        "rio": "Acarí",
+        "estacion": "La Joya",
+        "lugar": "Acarí, Arequipa",
+        "valor": 4.15,
+        "unidad": "m³/s",
+        "alerta": 150.0,
+        "emergencia": 250.0,
+        "tendencia": "Descendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -15.327996,
+        "lon": -74.584629,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Yauca",
+        "estacion": "Yauca",
+        "lugar": "Jaqui, Arequipa",
+        "valor": 0.17,
+        "unidad": "m³/s",
+        "alerta": 120.0,
+        "emergencia": 200.0,
+        "tendencia": "Ascendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -15.483333,
+        "lon": -74.45,
+        "reporte": "700-2026"
+      },
+      {
         "rio": "Cotahuasi",
         "estacion": "Cuyau",
         "lugar": "Cotahuasi, Arequipa",
@@ -6503,7 +6529,7 @@
         "alerta": null,
         "emergencia": null,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.218517,
@@ -6519,7 +6545,7 @@
         "alerta": 320.0,
         "emergencia": 400.0,
         "tendencia": "Estable",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.008324,
@@ -6562,12 +6588,12 @@
         "rio": "Chili",
         "estacion": "Puente el Diablo",
         "lugar": "Uchumayo, Arequipa",
-        "valor": 7.39,
+        "valor": 7.73,
         "unidad": "m³/s",
         "alerta": 110.0,
         "emergencia": 150.0,
         "tendencia": "Descendente",
-        "hora": "09:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.42679,
@@ -6583,7 +6609,7 @@
         "alerta": 55.0,
         "emergencia": 70.0,
         "tendencia": "Descendente",
-        "hora": "09:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.45992,
@@ -6631,7 +6657,7 @@
         "alerta": 300.0,
         "emergencia": 370.0,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.990456,
@@ -6738,12 +6764,12 @@
         "rio": "Sama",
         "estacion": "La Tranca",
         "lugar": "Inclan, Tacna",
-        "valor": 0.3,
+        "valor": 0.98,
         "unidad": "m³/s",
         "alerta": 20.0,
         "emergencia": 40.0,
-        "tendencia": "Descendente",
-        "hora": "08:00",
+        "tendencia": "Ascendente",
+        "hora": "09:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.7431,
@@ -6759,7 +6785,7 @@
         "alerta": 30.0,
         "emergencia": 60.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -17.63312,
@@ -6962,12 +6988,12 @@
         "rio": "Utcubamba",
         "estacion": "Los Naranjos",
         "lugar": "Bagua Grande, Amazonas",
-        "valor": 2.06,
+        "valor": 1.91,
         "unidad": "m",
         "alerta": 3.91,
         "emergencia": 4.5,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -5.7557,
@@ -6978,12 +7004,12 @@
         "rio": "Marañón",
         "estacion": "Balsas",
         "lugar": "Utco, Cajamarca",
-        "valor": 319.14,
+        "valor": 317.15,
         "unidad": "m³/s",
         "alerta": 1400.0,
         "emergencia": 1700.0,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.8448,
@@ -6999,7 +7025,7 @@
         "alerta": 48.8,
         "emergencia": 65.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.2294,
@@ -7010,12 +7036,12 @@
         "rio": "Mashcon",
         "estacion": "Mashcón",
         "lugar": "Cajamarca, Cajamarca",
-        "valor": 2.55,
+        "valor": 2.68,
         "unidad": "m³/s",
         "alerta": 14.0,
         "emergencia": 18.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.165,
@@ -7031,7 +7057,7 @@
         "alerta": 32.0,
         "emergencia": 45.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.2426,
@@ -7047,7 +7073,7 @@
         "alerta": 210.0,
         "emergencia": 290.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -7.4639,
@@ -7154,12 +7180,12 @@
         "rio": "Vilcanota",
         "estacion": "Pisac",
         "lugar": "Pisac, Cusco",
-        "valor": 44.31,
+        "valor": 37.02,
         "unidad": "m³/s",
         "alerta": 320.0,
         "emergencia": 400.0,
-        "tendencia": "Ascendente",
-        "hora": "08:00",
+        "tendencia": "Descendente",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.42264,
@@ -7170,12 +7196,12 @@
         "rio": "Mapacho",
         "estacion": "Paucartambo",
         "lugar": "Paucartambo, Cusco",
-        "valor": 72.12,
+        "valor": 70.75,
         "unidad": "m³/s",
         "alerta": 110.0,
         "emergencia": 160.0,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -13.3177,
@@ -7335,7 +7361,7 @@
         "alerta": 357.14,
         "emergencia": 471.47,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.4667,
@@ -7351,11 +7377,27 @@
         "alerta": 1954.41,
         "emergencia": 3481.47,
         "tendencia": "Ascendente",
-        "hora": "09:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -6.41291,
         "lon": -76.60001,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Huallaga",
+        "estacion": "Yurimaguas DHN",
+        "lugar": "Yurimaguas, Loreto",
+        "valor": 132.4,
+        "unidad": "m.s.n.m",
+        "alerta": 133.3,
+        "emergencia": 134.2,
+        "tendencia": "Ascendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -5.898,
+        "lon": -76.101,
         "reporte": "700-2026"
       },
       {
@@ -7394,12 +7436,12 @@
         "rio": "Huallaga",
         "estacion": "Puente Tocache",
         "lugar": "Tocache, San Martin",
-        "valor": 1296.24,
+        "valor": 1307.35,
         "unidad": "m³/s",
         "alerta": 2587.0,
         "emergencia": 3259.0,
-        "tendencia": "Descendente",
-        "hora": "08:00",
+        "tendencia": "Ascendente",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -8.18475,
@@ -7410,7 +7452,7 @@
         "rio": "Huallaga",
         "estacion": "Tingo María",
         "lugar": "Rupa-Rupa, Huanuco",
-        "valor": 509.13,
+        "valor": 504.73,
         "unidad": "m³/s",
         "alerta": 1010.0,
         "emergencia": 1178.0,
@@ -7426,7 +7468,7 @@
         "rio": "Monzón",
         "estacion": "Pte. Bella",
         "lugar": "Rupa-Rupa, Huanuco",
-        "valor": 250.27,
+        "valor": 251.86,
         "unidad": "m³/s",
         "alerta": 610.6,
         "emergencia": 759.2,
@@ -7442,7 +7484,7 @@
         "rio": "Huallaga",
         "estacion": "Puente Pérez",
         "lugar": "Mariano Damaso Beraun, Huanuco",
-        "valor": 174.13,
+        "valor": 176.3,
         "unidad": "m³/s",
         "alerta": 846.0,
         "emergencia": 1086.0,
@@ -7452,6 +7494,38 @@
         "estiaje": false,
         "lat": -9.34694,
         "lon": -75.9825,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Huertas",
+        "estacion": "Huertas",
+        "lugar": "Ambo, Huanuco",
+        "valor": 1.5,
+        "unidad": "m",
+        "alerta": null,
+        "emergencia": null,
+        "tendencia": "Estable",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -10.1265,
+        "lon": -76.20511,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Huallaga",
+        "estacion": "Taruca",
+        "lugar": "Santa Maria Del Valle, Huanuco",
+        "valor": 32.39,
+        "unidad": "m³/s",
+        "alerta": 270.0,
+        "emergencia": 305.0,
+        "tendencia": "Descendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -9.85056,
+        "lon": -76.1519,
         "reporte": "700-2026"
       },
       {
@@ -7468,6 +7542,22 @@
         "estiaje": false,
         "lat": -9.9222,
         "lon": -76.3094,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Chinchao",
+        "estacion": "Chinchavito",
+        "lugar": "Chinchao, Huanuco",
+        "valor": 9.23,
+        "unidad": "m³/s",
+        "alerta": 247.0,
+        "emergencia": 424.0,
+        "tendencia": "Ascendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -9.515,
+        "lon": -75.9425,
         "reporte": "700-2026"
       },
       {
@@ -7535,6 +7625,38 @@
         "reporte": "700-2026"
       },
       {
+        "rio": "Ucayali",
+        "estacion": "Pucallpa",
+        "lugar": "Calleria, Ucayali",
+        "valor": 146.66,
+        "unidad": "m.s.n.m.",
+        "alerta": 146.0,
+        "emergencia": 147.0,
+        "tendencia": "Estable",
+        "hora": "07:00",
+        "estado": "alerta",
+        "estiaje": false,
+        "lat": -8.37,
+        "lon": -74.52,
+        "reporte": "700-2026"
+      },
+      {
+        "rio": "Aguaytia",
+        "estacion": "Pte. Aguaytía",
+        "lugar": "Padre Abad, Ucayali",
+        "valor": 206.77,
+        "unidad": "m³/s",
+        "alerta": 1458.0,
+        "emergencia": 2694.0,
+        "tendencia": "Ascendente",
+        "hora": "06:00",
+        "estado": "normal",
+        "estiaje": false,
+        "lat": -9.039,
+        "lon": -75.504,
+        "reporte": "700-2026"
+      },
+      {
         "rio": "Pachitea",
         "estacion": "Puerto Inca",
         "lugar": "Puerto Inca, Huanuco",
@@ -7554,12 +7676,12 @@
         "rio": "Perené",
         "estacion": "Puente Chirani",
         "lugar": "Perene, Junin",
-        "valor": 303.73,
+        "valor": 255.26,
         "unidad": "m³/s",
         "alerta": 1000.0,
         "emergencia": 1500.0,
-        "tendencia": "Ascendente",
-        "hora": "06:00",
+        "tendencia": "Descendente",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -10.86167,
@@ -7570,12 +7692,12 @@
         "rio": "Tulumayo",
         "estacion": "Rio Tulumayo",
         "lugar": "Vitoc, Junin",
-        "valor": 60.58,
+        "valor": 65.7,
         "unidad": "m³/s",
         "alerta": 250.0,
         "emergencia": 310.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -11.209123,
@@ -7591,7 +7713,7 @@
         "alerta": 350.0,
         "emergencia": 400.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -14.92139,
@@ -7607,7 +7729,7 @@
         "alerta": 2.2,
         "emergencia": 3.0,
         "tendencia": "Estable",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -14.89249,
@@ -7671,7 +7793,7 @@
         "alerta": 30.3,
         "emergencia": 34.0,
         "tendencia": "Estable",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.684359,
@@ -7687,7 +7809,7 @@
         "alerta": 270.0,
         "emergencia": 300.0,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.4721,
@@ -7703,7 +7825,7 @@
         "alerta": 295.0,
         "emergencia": 400.0,
         "tendencia": "Descendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.4513,
@@ -7719,7 +7841,7 @@
         "alerta": 150.0,
         "emergencia": 175.0,
         "tendencia": "Ascendente",
-        "hora": "06:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -15.4439,
@@ -7746,12 +7868,12 @@
         "rio": "Desaguadero",
         "estacion": "Puente Desaguadero",
         "lugar": "Desaguadero, Puno",
-        "valor": 8.25,
+        "valor": 8.26,
         "unidad": "m",
         "alerta": 9.5,
         "emergencia": 10.0,
         "tendencia": "Descendente",
-        "hora": "08:00",
+        "hora": "10:00",
         "estado": "normal",
         "estiaje": false,
         "lat": -16.56327,
@@ -7839,10 +7961,10 @@
         "reporte": "700-2026"
       }
     ],
-    "en_alerta": 1,
+    "en_alerta": 2,
     "en_emergencia": 0,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-23T14:23:49Z"
+    "leido": "2026-12-23T15:24:18Z"
   },
   "ana_embalses": {
     "embalses": [
@@ -7882,10 +8004,10 @@
       {
         "nombre": "Gallito Ciego",
         "lugar": "Yonan, Cajamarca",
-        "fecha": "22-Dic",
+        "fecha": "23-Dic",
         "util": 366.6,
-        "almacenado": 262.0,
-        "porcentaje": 71.5,
+        "almacenado": 260.6,
+        "porcentaje": 71.1,
         "lat": -7.23,
         "lon": -79.21,
         "influencia": "La Libertad"
@@ -8079,19 +8201,19 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-23T14:23:49Z"
+    "leido": "2026-12-23T15:24:18Z"
   },
   "ana_pc": {
     "total": 536,
     "por_estado": {
-      "En Ejecución": 130,
-      "Ejecutado": 345,
+      "En Ejecución": 128,
+      "Ejecutado": 347,
       "Por Ejecutar": 27,
       "Desestimado": 34
     },
-    "avance_medio": 78.0,
+    "avance_medio": 78.4,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-23T14:23:50Z"
+    "leido": "2026-12-23T15:24:19Z"
   },
   "emergencia": {
     "decretos": {
@@ -14438,7 +14560,7 @@
       "ONRH/DEE_DS_158_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-23T14:23:52Z"
+    "leido": "2026-12-23T15:24:20Z"
   },
   "preparacion": {
     "conteo": {
@@ -21594,11 +21716,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-23T14:32:32Z"
+    "leido": "2026-12-23T15:24:21Z"
   },
   "agua": {
     "total": 60,
-    "conexiones": 271855,
+    "conexiones": 280843,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -21613,10 +21735,10 @@
       {
         "eps": "SEDAPAL",
         "lugar": "Independencia, Lima",
-        "conexiones": 27920,
-        "tipo": "Programada",
-        "motivo": "Otros",
-        "inicio": "2026-12-22",
+        "conexiones": 36908,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-23",
         "restablece": "2026-12-23",
         "distrito": "150112"
       },
@@ -22208,7 +22330,7 @@
       },
       "150112": {
         "cortes": 1,
-        "conexiones": 27920
+        "conexiones": 36908
       },
       "150110": {
         "cortes": 1,
@@ -22444,7 +22566,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-23T14:32:33Z"
+    "leido": "2026-12-23T15:24:22Z"
   },
   "incendios": {
     "total": 57,
@@ -22964,7 +23086,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-23T14:32:34Z"
+    "leido": "2026-12-23T15:24:22Z"
   },
   "phisis": {
     "estaciones": [
@@ -22979,19 +23101,9 @@
         "lon": -79.39769
       },
       {
-        "estacion": "Tambogrande",
-        "cuenca": "Cuenca Piura",
-        "fecha": null,
-        "nivel": "normal",
-        "variable": "caudal",
-        "lugar": "Tambo Grande, Piura",
-        "lat": -4.9369,
-        "lon": -80.3437
-      },
-      {
         "estacion": "Puente Eguiguren",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Piura, Piura",
@@ -23029,6 +23141,16 @@
         "lon": -80.172974
       },
       {
+        "estacion": "Tambogrande",
+        "cuenca": "Cuenca Piura",
+        "fecha": null,
+        "nivel": "normal",
+        "variable": "caudal",
+        "lugar": "Tambo Grande, Piura",
+        "lat": -4.9369,
+        "lon": -80.3437
+      },
+      {
         "estacion": "Salitral",
         "cuenca": "Cuenca Piura",
         "fecha": "2026-12-23T13:00:00Z",
@@ -23051,7 +23173,7 @@
       {
         "estacion": "San Pedro",
         "cuenca": "Cuenca Piura",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Morropon, Piura",
@@ -23121,7 +23243,7 @@
       {
         "estacion": "Puchaca",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Incahuasi, Lambayeque",
@@ -23131,7 +23253,7 @@
       {
         "estacion": "Puente Lutis",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Miracosta, Cajamarca",
@@ -23141,7 +23263,7 @@
       {
         "estacion": "Puente La Leche",
         "cuenca": "Cuenca Motupe",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Pacora, Lambayeque",
@@ -23152,7 +23274,7 @@
         "estacion": "Cacao",
         "cuenca": "Cuenca Chamaya",
         "fecha": "2026-12-23T11:00:00Z",
-        "nivel": "amarillo",
+        "nivel": "normal",
         "variable": "nivel",
         "lugar": "Colasay, Cajamarca",
         "lat": -5.8837,
@@ -23191,7 +23313,7 @@
       {
         "estacion": "Los Naranjos",
         "cuenca": "Cuenca Utcubamba",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Bagua Grande, Amazonas",
@@ -23261,7 +23383,7 @@
       {
         "estacion": "Puente Crisnejas",
         "cuenca": "Cuenca Crisnejas",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Condebamba, Cajamarca",
@@ -23271,7 +23393,7 @@
       {
         "estacion": "Jesús Túnel",
         "cuenca": "Cuenca Crisnejas",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jesus, Cajamarca",
@@ -23281,7 +23403,7 @@
       {
         "estacion": "Namora Bocatoma",
         "cuenca": "Cuenca Crisnejas",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jesus, Cajamarca",
@@ -23291,7 +23413,7 @@
       {
         "estacion": "Mashcón",
         "cuenca": "Cuenca Crisnejas",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cajamarca, Cajamarca",
@@ -23301,7 +23423,7 @@
       {
         "estacion": "Balsas",
         "cuenca": "Intercuenca Alto Marañón IV",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Utco, Cajamarca",
@@ -23321,7 +23443,7 @@
       {
         "estacion": "Pte. Chilete",
         "cuenca": "Cuenca Jequetepeque",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Chilete, Cajamarca",
@@ -23361,7 +23483,7 @@
       {
         "estacion": "San Pedro",
         "cuenca": "Cuenca Santa",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huaraz, Ancash",
@@ -23381,7 +23503,7 @@
       {
         "estacion": "San Mateo",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "San Mateo, Lima",
@@ -23411,7 +23533,7 @@
       {
         "estacion": "La Capilla",
         "cuenca": "Cuenca Mala",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Calango, Lima",
@@ -23461,7 +23583,7 @@
       {
         "estacion": "Chosica",
         "cuenca": "Cuenca Rímac",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Lurigancho, Lima",
@@ -23521,7 +23643,7 @@
       {
         "estacion": "Letrayoc",
         "cuenca": "Cuenca Pisco",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Huancano, Ica",
@@ -23551,7 +23673,7 @@
       {
         "estacion": "Llauta",
         "cuenca": "Cuenca Grande",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Llauta, Ayacucho",
@@ -23581,7 +23703,7 @@
       {
         "estacion": "Cuyau",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Cotahuasi, Arequipa",
@@ -23591,7 +23713,7 @@
       {
         "estacion": "Ocoña",
         "cuenca": "Cuenca Ocoña",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Ocoña, Arequipa",
@@ -23601,7 +23723,7 @@
       {
         "estacion": "Huatiapa",
         "cuenca": "Cuenca Camaná",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Aplao, Arequipa",
@@ -23621,7 +23743,7 @@
       {
         "estacion": "La Pascana",
         "cuenca": "Cuenca Tambo",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Cocachacra, Arequipa",
@@ -23641,7 +23763,7 @@
       {
         "estacion": "Puente Del Diablo",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Uchumayo, Arequipa",
@@ -23671,7 +23793,7 @@
       {
         "estacion": "Tingo Grande",
         "cuenca": "Cuenca Quilca - Vitor - Chili",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Jacobo Hunter, Arequipa",
@@ -23761,7 +23883,7 @@
       {
         "estacion": "La Tranca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T14:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Inclan, Tacna",
@@ -23841,7 +23963,7 @@
       {
         "estacion": "Coruca",
         "cuenca": "Cuenca Sama",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Inclan, Tacna",
@@ -23881,7 +24003,7 @@
       {
         "estacion": "Yurimaguas Dhn",
         "cuenca": "Intercuenca Medio Bajo Huallaga",
-        "fecha": "2026-12-19T11:00:00Z",
+        "fecha": "2026-12-23T11:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Yurimaguas, Loreto",
@@ -23961,7 +24083,7 @@
       {
         "estacion": "Shanao",
         "cuenca": "Cuenca Mayo",
-        "fecha": "2026-12-23T14:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Shanao, San Martin",
@@ -23981,7 +24103,7 @@
       {
         "estacion": "Cumbaza",
         "cuenca": "Cuenca Mayo",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Morales, San Martin",
@@ -24011,7 +24133,7 @@
       {
         "estacion": "San Rafael",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "San Rafael, Huanuco",
@@ -24031,7 +24153,7 @@
       {
         "estacion": "Taruca",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-21T23:00:00Z",
+        "fecha": "2026-12-23T11:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Churubamba, Huanuco",
@@ -24041,7 +24163,7 @@
       {
         "estacion": "Chinchavito",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-21T11:00:00Z",
+        "fecha": "2026-12-23T11:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Chinchao, Huanuco",
@@ -24051,7 +24173,7 @@
       {
         "estacion": "Huertas ",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-21T11:00:00Z",
+        "fecha": "2026-12-23T11:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ambo, Huanuco",
@@ -24071,7 +24193,7 @@
       {
         "estacion": "Pte. Aguaytía",
         "cuenca": "Cuenca Aguaytía",
-        "fecha": "2026-12-22T23:00:00Z",
+        "fecha": "2026-12-23T11:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Padre Abad, Ucayali",
@@ -24141,7 +24263,7 @@
       {
         "estacion": "Puente Tocache",
         "cuenca": "Intercuenca Alto Huallaga",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "A",
         "lugar": "Tocache, San Martin",
@@ -24151,7 +24273,7 @@
       {
         "estacion": "Rio Tulumayo",
         "cuenca": "Cuenca Perené",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Vitoc, Junin",
@@ -24161,7 +24283,7 @@
       {
         "estacion": "Puente Chirani",
         "cuenca": "Cuenca Perené",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Perene, Junin",
@@ -24191,7 +24313,7 @@
       {
         "estacion": "Paucartambo",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Paucartambo, Cusco",
@@ -24221,7 +24343,7 @@
       {
         "estacion": "Pisac",
         "cuenca": "Cuenca Urubamba",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Pisac, Cusco",
@@ -24271,7 +24393,7 @@
       {
         "estacion": "Puente Ayaviri",
         "cuenca": "Cuenca Pucará",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Ayaviri, Puno",
@@ -24291,7 +24413,7 @@
       {
         "estacion": "Lampa",
         "cuenca": "Cuenca Coata",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Juliaca, Puno",
@@ -24301,7 +24423,7 @@
       {
         "estacion": "Puente Isla Cabanillas",
         "cuenca": "Cuenca Coata",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Juliaca, Puno",
@@ -24311,7 +24433,7 @@
       {
         "estacion": "Pte. Coata-Unocolla",
         "cuenca": "Cuenca Coata",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Juliaca, Puno",
@@ -24341,7 +24463,7 @@
       {
         "estacion": "Pte. Azángaro",
         "cuenca": "Cuenca Azángaro",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Azangaro, Puno",
@@ -24351,7 +24473,7 @@
       {
         "estacion": "Rio Verde",
         "cuenca": "Cuenca Coata",
-        "fecha": "2026-12-23T11:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "caudal",
         "lugar": "Santa Lucia, Puno",
@@ -24371,7 +24493,7 @@
       {
         "estacion": "Puente Desaguadero",
         "cuenca": "Lago Titicaca",
-        "fecha": "2026-12-23T13:00:00Z",
+        "fecha": "2026-12-23T15:00:00Z",
         "nivel": "normal",
         "variable": "nivel",
         "lugar": "Desaguadero, Puno",
@@ -24409,9 +24531,9 @@
         "lon": -69.6312
       }
     ],
-    "sobre_umbral": 4,
+    "sobre_umbral": 3,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-23T14:23:55Z"
+    "leido": "2026-12-23T15:24:23Z"
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -25009,8 +25131,7 @@
         ]
       ]
     },
-    "leido": "2026-12-23T08:24:44Z",
-    "atrasado": true
+    "leido": "2026-12-23T15:24:24Z"
   },
   "igp": {
     "e": [
@@ -25215,7 +25336,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-23T14:32:35Z"
+    "leido": "2026-12-23T15:24:24Z"
   },
   "dhn": {
     "generado": "2026-12-23T14:19:08Z",
@@ -25727,7 +25848,7 @@
         }
       ]
     },
-    "leido": "2026-12-23T14:32:36Z"
+    "leido": "2026-12-23T15:24:25Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25773,7 +25894,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-23T14:32:37Z"
+    "leido": "2026-12-23T15:24:25Z"
   },
   "enfen_docs": {
     "docs": [
@@ -25839,6 +25960,6 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-23T14:24:18Z"
+    "leido": "2026-12-23T15:24:26Z"
   }
 }
