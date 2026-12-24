@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-24T18:57:47Z",
+  "actualizado": "2026-12-24T23:33:19Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -4884,7 +4884,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-24T18:59:21Z"
+    "leido": "2026-12-24T23:34:54Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -21644,11 +21644,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-24T19:02:22Z"
+    "leido": "2026-12-24T23:37:56Z"
   },
   "agua": {
-    "total": 53,
-    "conexiones": 235267,
+    "total": 56,
+    "conexiones": 278030,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -21659,6 +21659,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-30",
         "distrito": "150132"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Ventanilla, Callao",
+        "conexiones": 33768,
+        "tipo": "Imprevista",
+        "motivo": "Baja producción en planta",
+        "inicio": "2026-12-24",
+        "restablece": "2026-12-25",
+        "distrito": "070106"
       },
       {
         "eps": "SEDAPAL",
@@ -21701,6 +21711,16 @@
         "distrito": "150121"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Ate, Lima",
+        "conexiones": 8419,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-24",
+        "restablece": "2026-12-25",
+        "distrito": "150103"
+      },
+      {
         "eps": "EPS TACNA S.A.",
         "lugar": "Tacna, Tacna",
         "conexiones": 8000,
@@ -21709,16 +21729,6 @@
         "inicio": "2026-12-28",
         "restablece": "2026-12-29",
         "distrito": "230101"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Ate, Lima",
-        "conexiones": 7766,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-24",
-        "restablece": "2026-12-24",
-        "distrito": "150103"
       },
       {
         "eps": "EPS EMSAP CHANKA S.A.",
@@ -21811,6 +21821,16 @@
         "distrito": "150119"
       },
       {
+        "eps": "EPS ILO S.A.",
+        "lugar": "El Algarrobal, Moquegua",
+        "conexiones": 4567,
+        "tipo": "Imprevista",
+        "motivo": "Baja producción en planta",
+        "inicio": "2026-12-24",
+        "restablece": "2026-12-25",
+        "distrito": "180302"
+      },
+      {
         "eps": "UE AGUA TUMBES",
         "lugar": "La Cruz, Tumbes",
         "conexiones": 4515,
@@ -21839,6 +21859,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-29",
         "distrito": "040129"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa El Salvador, Lima",
+        "conexiones": 3775,
+        "tipo": "Imprevista",
+        "motivo": "Mantenimiento de redes secundarias",
+        "inicio": "2026-12-24",
+        "restablece": "2026-12-25",
+        "distrito": "150142"
       },
       {
         "eps": "SEDAPAL",
@@ -22186,6 +22216,10 @@
         "cortes": 1,
         "conexiones": 47310
       },
+      "070106": {
+        "cortes": 1,
+        "conexiones": 33768
+      },
       "150112": {
         "cortes": 1,
         "conexiones": 25879
@@ -22202,13 +22236,13 @@
         "cortes": 1,
         "conexiones": 8435
       },
+      "150103": {
+        "cortes": 1,
+        "conexiones": 8419
+      },
       "230101": {
         "cortes": 1,
         "conexiones": 8000
-      },
-      "150103": {
-        "cortes": 1,
-        "conexiones": 7766
       },
       "030201": {
         "cortes": 1,
@@ -22246,6 +22280,10 @@
         "cortes": 1,
         "conexiones": 4631
       },
+      "180302": {
+        "cortes": 1,
+        "conexiones": 4567
+      },
       "240103": {
         "cortes": 1,
         "conexiones": 4515
@@ -22257,6 +22295,10 @@
       "040129": {
         "cortes": 1,
         "conexiones": 3889
+      },
+      "150142": {
+        "cortes": 1,
+        "conexiones": 3775
       },
       "150123": {
         "cortes": 1,
@@ -22396,11 +22438,47 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-24T19:02:23Z"
+    "leido": "2026-12-24T23:37:57Z"
   },
   "incendios": {
-    "total": 19,
+    "total": 23,
     "lista": [
+      {
+        "fecha": "2026-12-24",
+        "hora": "13:17",
+        "lugar": "Fitzcarrald, Madre De Dios",
+        "distrito": "170202",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.60427,
+        "lon": -71.19043
+      },
+      {
+        "fecha": "2026-12-24",
+        "hora": "13:17",
+        "lugar": "Fitzcarrald, Madre De Dios",
+        "distrito": "170202",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.60373,
+        "lon": -71.18691
+      },
+      {
+        "fecha": "2026-12-24",
+        "hora": "13:17",
+        "lugar": "Fitzcarrald, Madre De Dios",
+        "distrito": "170202",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.60319,
+        "lon": -71.1834
+      },
+      {
+        "fecha": "2026-12-24",
+        "hora": "13:17",
+        "lugar": "Fitzcarrald, Madre De Dios",
+        "distrito": "170202",
+        "cobertura": "Cobertura Forestal",
+        "lat": -12.59989,
+        "lon": -71.18392
+      },
       {
         "fecha": "2026-12-22",
         "hora": "13:55",
@@ -22574,7 +22652,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-24T19:02:24Z"
+    "leido": "2026-12-24T23:37:58Z"
   },
   "phisis": {
     "estaciones": [
@@ -24825,7 +24903,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-24T19:02:26Z"
+    "leido": "2026-12-24T23:38:00Z"
   },
   "dhn": {
     "generado": "2026-12-24T14:22:05Z",
@@ -25337,7 +25415,7 @@
         }
       ]
     },
-    "leido": "2026-12-24T19:02:27Z"
+    "leido": "2026-12-24T23:38:02Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25383,7 +25461,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-24T19:02:27Z"
+    "leido": "2026-12-24T23:38:02Z"
   },
   "enfen_docs": {
     "docs": [
