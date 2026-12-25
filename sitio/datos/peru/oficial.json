@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-25T13:57:48Z",
+  "actualizado": "2026-12-25T19:54:21Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -4885,7 +4885,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-25T13:59:24Z"
+    "leido": "2026-12-25T19:55:59Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -21649,11 +21649,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-25T14:02:26Z"
+    "leido": "2026-12-25T19:59:00Z"
   },
   "agua": {
-    "total": 46,
-    "conexiones": 242903,
+    "total": 47,
+    "conexiones": 294266,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -21677,6 +21677,16 @@
       },
       {
         "eps": "SEDAPAL",
+        "lugar": "Puente Piedra, Lima",
+        "conexiones": 35875,
+        "tipo": "Imprevista",
+        "motivo": "Problemas en colectores",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "150125"
+      },
+      {
+        "eps": "SEDAPAL",
         "lugar": "Ventanilla, Callao",
         "conexiones": 33768,
         "tipo": "Imprevista",
@@ -21694,6 +21704,16 @@
         "inicio": "2026-12-25",
         "restablece": "2026-12-25",
         "distrito": "150128"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 17168,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "150114"
       },
       {
         "eps": "SEDAPAL",
@@ -21874,16 +21894,6 @@
         "inicio": "2026-12-28",
         "restablece": "2026-12-28",
         "distrito": "150811"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Puente Piedra, Lima",
-        "conexiones": 1680,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150125"
       },
       {
         "eps": "SEDAPAL",
@@ -22125,6 +22135,10 @@
         "cortes": 1,
         "conexiones": 41950
       },
+      "150125": {
+        "cortes": 1,
+        "conexiones": 35875
+      },
       "070106": {
         "cortes": 1,
         "conexiones": 33768
@@ -22132,6 +22146,10 @@
       "150128": {
         "cortes": 1,
         "conexiones": 18006
+      },
+      "150114": {
+        "cortes": 1,
+        "conexiones": 17168
       },
       "150121": {
         "cortes": 1,
@@ -22204,10 +22222,6 @@
       "150811": {
         "cortes": 1,
         "conexiones": 1774
-      },
-      "150125": {
-        "cortes": 1,
-        "conexiones": 1680
       },
       "150118": {
         "cortes": 1,
@@ -22303,7 +22317,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-25T14:02:27Z"
+    "leido": "2026-12-25T19:59:02Z"
   },
   "incendios": {
     "total": 32,
@@ -22598,7 +22612,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-25T14:02:28Z"
+    "leido": "2026-12-25T19:59:03Z"
   },
   "phisis": {
     "estaciones": [
@@ -24850,7 +24864,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-25T14:02:31Z"
+    "leido": "2026-12-25T19:59:05Z"
   },
   "dhn": {
     "generado": "2026-12-25T13:56:55Z",
@@ -25362,7 +25376,7 @@
         }
       ]
     },
-    "leido": "2026-12-25T14:02:32Z"
+    "leido": "2026-12-25T19:59:06Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25376,7 +25390,7 @@
       },
       {
         "nombre": "Gangrajanca",
-        "semaforo": "verde",
+        "semaforo": "amarillo",
         "altitud": 4200.5,
         "lat": -10.26028,
         "lon": -76.87694,
@@ -25408,7 +25422,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-25T14:02:32Z"
+    "leido": "2026-12-25T19:59:07Z"
   },
   "enfen_docs": {
     "docs": [
