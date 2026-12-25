@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-25T06:12:21Z",
+  "actualizado": "2026-12-25T13:57:48Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -13,7 +13,8 @@
     "color": "#ff0031",
     "titular": "LA MAGNITUD EXTRAORDINARIA SIN PRECEDENTES DE EL NIÑO COSTERO PODRÍA EXTENDERSE HASTA MARZO 2027",
     "url": "https://www.senamhi.gob.pe/?p=fenomeno-el-nino",
-    "leido": "2026-12-23T19:23:54Z"
+    "leido": "2026-12-23T19:23:54Z",
+    "atrasado": true
   },
   "coen": {
     "dias": 7,
@@ -4884,7 +4885,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-25T06:13:55Z"
+    "leido": "2026-12-25T13:59:24Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -7892,7 +7893,8 @@
     "en_alerta": 1,
     "en_emergencia": 0,
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-23T19:24:02Z"
+    "leido": "2026-12-23T19:24:02Z",
+    "atrasado": true
   },
   "ana_embalses": {
     "embalses": [
@@ -8129,7 +8131,8 @@
       }
     ],
     "url": "https://snirh.ana.gob.pe/onrh/",
-    "leido": "2026-12-23T19:24:03Z"
+    "leido": "2026-12-23T19:24:03Z",
+    "atrasado": true
   },
   "ana_pc": {
     "total": 536,
@@ -8141,7 +8144,8 @@
     },
     "avance_medio": 79.2,
     "url": "https://snirh.ana.gob.pe/",
-    "leido": "2026-12-23T19:24:03Z"
+    "leido": "2026-12-23T19:24:03Z",
+    "atrasado": true
   },
   "emergencia": {
     "decretos": {
@@ -14488,7 +14492,8 @@
       "ONRH/DEE_DS_158_2026_PCM"
     ],
     "url": "https://www.gob.pe/busquedas?contenido[]=normas&term=estado+de+emergencia",
-    "leido": "2026-12-23T19:24:05Z"
+    "leido": "2026-12-23T19:24:05Z",
+    "atrasado": true
   },
   "preparacion": {
     "conteo": {
@@ -21644,11 +21649,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-25T06:16:56Z"
+    "leido": "2026-12-25T14:02:26Z"
   },
   "agua": {
-    "total": 42,
-    "conexiones": 180223,
+    "total": 46,
+    "conexiones": 242903,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -21662,6 +21667,16 @@
       },
       {
         "eps": "SEDAPAL",
+        "lugar": "Villa Maria Del Triunfo, Lima",
+        "conexiones": 41950,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "150143"
+      },
+      {
+        "eps": "SEDAPAL",
         "lugar": "Ventanilla, Callao",
         "conexiones": 33768,
         "tipo": "Imprevista",
@@ -21669,6 +21684,16 @@
         "inicio": "2026-12-24",
         "restablece": "2026-12-25",
         "distrito": "070106"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Rimac, Lima",
+        "conexiones": 18006,
+        "tipo": "Imprevista",
+        "motivo": "Corte de servicio de electricidad",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "150128"
       },
       {
         "eps": "SEDAPAL",
@@ -21789,6 +21814,16 @@
         "inicio": "2026-12-24",
         "restablece": "2026-12-25",
         "distrito": "150142"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Santa Anita, Lima",
+        "conexiones": 2624,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "150137"
       },
       {
         "eps": "EMAPA SAN MARTÍN S.A.",
@@ -22069,6 +22104,16 @@
         "inicio": "2026-12-30",
         "restablece": "2026-12-31",
         "distrito": "150141"
+      },
+      {
+        "eps": "EPS SEDACUSCO S.A.",
+        "lugar": "San Sebastian, Cusco",
+        "conexiones": 100,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-25",
+        "restablece": "2026-12-25",
+        "distrito": "080105"
       }
     ],
     "distritos": {
@@ -22076,9 +22121,17 @@
         "cortes": 1,
         "conexiones": 47310
       },
+      "150143": {
+        "cortes": 1,
+        "conexiones": 41950
+      },
       "070106": {
         "cortes": 1,
         "conexiones": 33768
+      },
+      "150128": {
+        "cortes": 1,
+        "conexiones": 18006
       },
       "150121": {
         "cortes": 1,
@@ -22127,6 +22180,10 @@
       "150142": {
         "cortes": 1,
         "conexiones": 3775
+      },
+      "150137": {
+        "cortes": 1,
+        "conexiones": 2624
       },
       "220909": {
         "cortes": 1,
@@ -22239,10 +22296,14 @@
       "150141": {
         "cortes": 1,
         "conexiones": 115
+      },
+      "080105": {
+        "cortes": 1,
+        "conexiones": 100
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-25T06:16:58Z"
+    "leido": "2026-12-25T14:02:27Z"
   },
   "incendios": {
     "total": 32,
@@ -22537,7 +22598,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-25T06:16:59Z"
+    "leido": "2026-12-25T14:02:28Z"
   },
   "phisis": {
     "estaciones": [
@@ -23984,7 +24045,8 @@
     ],
     "sobre_umbral": 2,
     "url": "https://www.senamhi.gob.pe/mapas/mapa-monitoreohidro/",
-    "leido": "2026-12-23T19:24:09Z"
+    "leido": "2026-12-23T19:24:09Z",
+    "atrasado": true
   },
   "prono": {
     "url": "https://www.senamhi.gob.pe/?p=pronostico-climatico",
@@ -24788,27 +24850,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-25T06:17:01Z"
+    "leido": "2026-12-25T14:02:31Z"
   },
   "dhn": {
-    "generado": "2026-12-24T14:22:05Z",
+    "generado": "2026-12-25T13:56:55Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.9412,
-      "tsm_fecha": "2026-12-23",
-      "atsm_actual": 5.8272,
-      "atsm_fecha": "2026-12-23",
+      "tsm_actual": 28.9935,
+      "tsm_fecha": "2026-12-24",
+      "atsm_actual": 5.84,
+      "atsm_fecha": "2026-12-24",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.0723,
-        "dias": 23
+        "valor": 6.0627,
+        "dias": 24
       },
       "atsm": [
-        {
-          "fecha": "2026-10-25",
-          "valor": 5.6761
-        },
         {
           "fecha": "2026-10-26",
           "valor": 5.6321
@@ -25044,24 +25102,24 @@
         {
           "fecha": "2026-12-23",
           "valor": 5.8272
+        },
+        {
+          "fecha": "2026-12-24",
+          "valor": 5.84
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.1021,
-      "tsm_fecha": "2026-12-23",
-      "atsm_actual": 3.5726,
-      "atsm_fecha": "2026-12-23",
+      "tsm_actual": 30.1377,
+      "tsm_fecha": "2026-12-24",
+      "atsm_actual": 3.6071,
+      "atsm_fecha": "2026-12-24",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.5021,
-        "dias": 23
+        "valor": 3.5065,
+        "dias": 24
       },
       "atsm": [
-        {
-          "fecha": "2026-10-25",
-          "valor": 3.3621
-        },
         {
           "fecha": "2026-10-26",
           "valor": 3.3713
@@ -25297,10 +25355,14 @@
         {
           "fecha": "2026-12-23",
           "valor": 3.5726
+        },
+        {
+          "fecha": "2026-12-24",
+          "valor": 3.6071
         }
       ]
     },
-    "leido": "2026-12-25T06:17:02Z"
+    "leido": "2026-12-25T14:02:32Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25314,7 +25376,7 @@
       },
       {
         "nombre": "Gangrajanca",
-        "semaforo": "amarillo",
+        "semaforo": "verde",
         "altitud": 4200.5,
         "lat": -10.26028,
         "lon": -76.87694,
@@ -25346,7 +25408,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-25T06:17:03Z"
+    "leido": "2026-12-25T14:02:32Z"
   },
   "enfen_docs": {
     "docs": [
@@ -25412,6 +25474,7 @@
       }
     ],
     "url": "https://enfen.imarpe.gob.pe/",
-    "leido": "2026-12-23T19:24:32Z"
+    "leido": "2026-12-23T19:24:32Z",
+    "atrasado": true
   }
 }
