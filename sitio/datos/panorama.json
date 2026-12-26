@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-26T06:07:22Z",
+  "generado": "2026-12-26T13:25:39Z",
   "fecha": "2026-12-26",
   "lectura": [
     {
@@ -16,21 +16,21 @@
       "url": "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html"
     },
     {
-      "t": "Lluvia pronosticada por modelos para los próximos 16 días: el mayor acumulado es Morropon (Piura), con 638 mm. Es un modelo, no un aviso del SENAMHI.",
+      "t": "Lluvia pronosticada por modelos para los próximos 16 días: el mayor acumulado es Morropon (Piura), con 538 mm. Es un modelo, no un aviso del SENAMHI.",
       "fuente": "Open-Meteo (combinación de modelos ECMWF, GFS, ICON y otros)",
-      "fecha": "2026-12-26T00:07:41Z",
+      "fecha": "2026-12-26T13:20:16Z",
       "url": "https://open-meteo.com/en/docs"
     },
     {
-      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 19, entre ellos Chancay-Lambayeque, Piura, La Leche, Pativilca; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
+      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 15, entre ellos Chancay-Lambayeque, Lurín, Piura, La Leche; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-26T06:07:22Z",
+      "fecha": "2026-12-26T13:25:39Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
       "t": "CENEPRED: 321 distritos en riesgo muy alto por lluvia, con vigencias hasta el 26 de diciembre y el 28 de diciembre; en ellos viven 1 724 048 personas (suma ENSO Perú de los 3 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-26T06:01:57Z",
+      "fecha": "2026-12-26T13:22:03Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -67,9 +67,9 @@
       "n_mar": null,
       "focos": 5,
       "n_focos": "medio",
-      "dias_fuertes": 7,
-      "n_lluvia": "muy alto",
-      "lluvia16": 225.4,
+      "dias_fuertes": 5,
+      "n_lluvia": "alto",
+      "lluvia16": 233.4,
       "spi3": -2.8,
       "estacional": 16,
       "rios_altos": []
@@ -90,7 +90,7 @@
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
-      "lluvia16": 135.3,
+      "lluvia16": 161.4,
       "spi3": 0.38,
       "estacional": 53,
       "rios_altos": [
@@ -113,7 +113,7 @@
       "n_focos": "medio",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
-      "lluvia16": 174.3,
+      "lluvia16": 159.0,
       "spi3": 0.34,
       "estacional": -21,
       "rios_altos": []
@@ -134,14 +134,10 @@
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
-      "lluvia16": 73.5,
+      "lluvia16": 50.6,
       "spi3": null,
       "estacional": -12,
-      "rios_altos": [
-        "Ocoña",
-        "Majes-Camaná",
-        "Tambo"
-      ]
+      "rios_altos": []
     },
     "05": {
       "nombre": "Ayacucho",
@@ -157,9 +153,9 @@
       "n_mar": null,
       "focos": 3,
       "n_focos": "medio",
-      "dias_fuertes": 3,
-      "n_lluvia": "alto",
-      "lluvia16": 175.3,
+      "dias_fuertes": 2,
+      "n_lluvia": "medio",
+      "lluvia16": 138.7,
       "spi3": 0.67,
       "estacional": -12,
       "rios_altos": []
@@ -178,9 +174,9 @@
       "n_mar": null,
       "focos": 11,
       "n_focos": "alto",
-      "dias_fuertes": 6,
-      "n_lluvia": "muy alto",
-      "lluvia16": 227.4,
+      "dias_fuertes": 4,
+      "n_lluvia": "alto",
+      "lluvia16": 219.9,
       "spi3": -1.5,
       "estacional": 188,
       "rios_altos": []
@@ -201,7 +197,7 @@
       "n_focos": "bajo",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
-      "lluvia16": 8.7,
+      "lluvia16": 14.2,
       "spi3": null,
       "estacional": 26,
       "rios_altos": []
@@ -220,14 +216,12 @@
       "n_mar": null,
       "focos": 25,
       "n_focos": "alto",
-      "dias_fuertes": 1,
-      "n_lluvia": "medio",
-      "lluvia16": 134.3,
+      "dias_fuertes": 3,
+      "n_lluvia": "alto",
+      "lluvia16": 182.0,
       "spi3": 0.18,
       "estacional": -16,
-      "rios_altos": [
-        "Vilcanota"
-      ]
+      "rios_altos": []
     },
     "09": {
       "nombre": "Huancavelica",
@@ -243,9 +237,9 @@
       "n_mar": null,
       "focos": 18,
       "n_focos": "alto",
-      "dias_fuertes": 2,
+      "dias_fuertes": 1,
       "n_lluvia": "medio",
-      "lluvia16": 146.4,
+      "lluvia16": 133.9,
       "spi3": -0.92,
       "estacional": 39,
       "rios_altos": []
@@ -264,9 +258,9 @@
       "n_mar": null,
       "focos": 8,
       "n_focos": "medio",
-      "dias_fuertes": 5,
+      "dias_fuertes": 4,
       "n_lluvia": "alto",
-      "lluvia16": 215.3,
+      "lluvia16": 177.2,
       "spi3": -0.37,
       "estacional": 39,
       "rios_altos": []
@@ -287,7 +281,7 @@
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
-      "lluvia16": 4.8,
+      "lluvia16": 8.2,
       "spi3": null,
       "estacional": 34,
       "rios_altos": [
@@ -308,9 +302,9 @@
       "n_mar": null,
       "focos": 15,
       "n_focos": "alto",
-      "dias_fuertes": 5,
-      "n_lluvia": "alto",
-      "lluvia16": 206.8,
+      "dias_fuertes": 6,
+      "n_lluvia": "muy alto",
+      "lluvia16": 181.8,
       "spi3": -1.25,
       "estacional": 40,
       "rios_altos": []
@@ -329,12 +323,15 @@
       "n_mar": "muy alto",
       "focos": 17,
       "n_focos": "alto",
-      "dias_fuertes": 3,
-      "n_lluvia": "alto",
-      "lluvia16": 180.8,
+      "dias_fuertes": 7,
+      "n_lluvia": "muy alto",
+      "lluvia16": 231.1,
       "spi3": -0.22,
       "estacional": 62,
-      "rios_altos": []
+      "rios_altos": [
+        "Moche",
+        "Virú"
+      ]
     },
     "14": {
       "nombre": "Lambayeque",
@@ -350,9 +347,9 @@
       "n_mar": "muy alto",
       "focos": 1,
       "n_focos": "medio",
-      "dias_fuertes": 6,
+      "dias_fuertes": 7,
       "n_lluvia": "muy alto",
-      "lluvia16": 306.6,
+      "lluvia16": 293.2,
       "spi3": null,
       "estacional": 204,
       "rios_altos": [
@@ -375,17 +372,15 @@
       "n_mar": "muy alto",
       "focos": 11,
       "n_focos": "alto",
-      "dias_fuertes": 2,
-      "n_lluvia": "medio",
-      "lluvia16": 127.0,
+      "dias_fuertes": 6,
+      "n_lluvia": "muy alto",
+      "lluvia16": 176.9,
       "spi3": null,
       "estacional": 106,
       "rios_altos": [
         "Pativilca",
-        "Chillón",
         "Rímac",
-        "Lurín",
-        "Cañete"
+        "Lurín"
       ]
     },
     "16": {
@@ -402,9 +397,9 @@
       "n_mar": null,
       "focos": 16,
       "n_focos": "alto",
-      "dias_fuertes": 3,
-      "n_lluvia": "alto",
-      "lluvia16": 221.0,
+      "dias_fuertes": 7,
+      "n_lluvia": "muy alto",
+      "lluvia16": 216.9,
       "spi3": -0.82,
       "estacional": 49,
       "rios_altos": [
@@ -428,7 +423,7 @@
       "n_focos": "medio",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
-      "lluvia16": 178.5,
+      "lluvia16": 209.8,
       "spi3": -0.03,
       "estacional": 11,
       "rios_altos": []
@@ -449,7 +444,7 @@
       "n_focos": "medio",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
-      "lluvia16": 92.3,
+      "lluvia16": 69.3,
       "spi3": null,
       "estacional": -40,
       "rios_altos": []
@@ -468,9 +463,9 @@
       "n_mar": null,
       "focos": 5,
       "n_focos": "medio",
-      "dias_fuertes": 4,
-      "n_lluvia": "alto",
-      "lluvia16": 220.0,
+      "dias_fuertes": 6,
+      "n_lluvia": "muy alto",
+      "lluvia16": 232.6,
       "spi3": -0.36,
       "estacional": 26,
       "rios_altos": []
@@ -489,9 +484,9 @@
       "n_mar": "muy alto",
       "focos": 0,
       "n_focos": "bajo",
-      "dias_fuertes": 12,
+      "dias_fuertes": 8,
       "n_lluvia": "muy alto",
-      "lluvia16": 350.6,
+      "lluvia16": 274.5,
       "spi3": null,
       "estacional": 323,
       "rios_altos": [
@@ -513,9 +508,9 @@
       "n_mar": null,
       "focos": 40,
       "n_focos": "alto",
-      "dias_fuertes": 1,
-      "n_lluvia": "medio",
-      "lluvia16": 151.4,
+      "dias_fuertes": 3,
+      "n_lluvia": "alto",
+      "lluvia16": 143.8,
       "spi3": -1.01,
       "estacional": -49,
       "rios_altos": []
@@ -534,9 +529,9 @@
       "n_mar": null,
       "focos": 17,
       "n_focos": "alto",
-      "dias_fuertes": 7,
+      "dias_fuertes": 9,
       "n_lluvia": "muy alto",
-      "lluvia16": 234.9,
+      "lluvia16": 262.4,
       "spi3": -0.96,
       "estacional": 24,
       "rios_altos": []
@@ -555,9 +550,9 @@
       "n_mar": "muy alto",
       "focos": 0,
       "n_focos": "bajo",
-      "dias_fuertes": 0,
-      "n_lluvia": "bajo",
-      "lluvia16": 41.4,
+      "dias_fuertes": 1,
+      "n_lluvia": "medio",
+      "lluvia16": 42.3,
       "spi3": null,
       "estacional": -17,
       "rios_altos": []
@@ -578,7 +573,7 @@
       "n_focos": "bajo",
       "dias_fuertes": 8,
       "n_lluvia": "muy alto",
-      "lluvia16": 293.0,
+      "lluvia16": 246.1,
       "spi3": null,
       "estacional": 436,
       "rios_altos": [
@@ -601,7 +596,7 @@
       "n_focos": "muy alto",
       "dias_fuertes": 5,
       "n_lluvia": "alto",
-      "lluvia16": 255.9,
+      "lluvia16": 222.7,
       "spi3": -2.88,
       "estacional": 31,
       "rios_altos": []
@@ -609,1104 +604,1104 @@
   },
   "lluvia_vs_normal": {
     "01": {
-      "total": 225.4,
+      "total": 233.4,
       "normal": 42,
-      "pct": 531
+      "pct": 550
     },
     "02": {
-      "total": 135.3,
+      "total": 161.4,
       "normal": 33,
-      "pct": 407
+      "pct": 485
     },
     "03": {
-      "total": 174.3,
+      "total": 159.0,
       "normal": 65,
-      "pct": 268
+      "pct": 245
     },
     "04": {
-      "total": 73.5,
+      "total": 50.6,
       "normal": 6,
       "pct": null
     },
     "05": {
-      "total": 175.3,
+      "total": 138.7,
       "normal": 46,
-      "pct": 383
+      "pct": 303
     },
     "06": {
-      "total": 227.4,
+      "total": 219.9,
       "normal": 25,
-      "pct": 898
+      "pct": 868
     },
     "07": {
-      "total": 8.7,
+      "total": 14.2,
       "normal": 1,
       "pct": null
     },
     "08": {
-      "total": 134.3,
+      "total": 182.0,
       "normal": 69,
-      "pct": 194
+      "pct": 263
     },
     "09": {
-      "total": 146.4,
+      "total": 133.9,
       "normal": 32,
-      "pct": 463
+      "pct": 423
     },
     "10": {
-      "total": 215.3,
+      "total": 177.2,
       "normal": 81,
-      "pct": 267
+      "pct": 220
     },
     "11": {
-      "total": 4.8,
+      "total": 8.2,
       "normal": 7,
       "pct": null
     },
     "12": {
-      "total": 206.8,
+      "total": 181.8,
       "normal": 31,
-      "pct": 662
+      "pct": 582
     },
     "13": {
-      "total": 180.8,
+      "total": 231.1,
       "normal": 19,
-      "pct": 952
+      "pct": 1217
     },
     "14": {
-      "total": 306.6,
+      "total": 293.2,
       "normal": 4,
       "pct": null
     },
     "15": {
-      "total": 127.0,
+      "total": 176.9,
       "normal": 1,
       "pct": null
     },
     "16": {
-      "total": 221.0,
+      "total": 216.9,
       "normal": 131,
-      "pct": 169
+      "pct": 166
     },
     "17": {
-      "total": 178.5,
+      "total": 209.8,
       "normal": 130,
-      "pct": 138
+      "pct": 162
     },
     "18": {
-      "total": 92.3,
+      "total": 69.3,
       "normal": 8,
       "pct": null
     },
     "19": {
-      "total": 220.0,
+      "total": 232.6,
       "normal": 32,
-      "pct": 696
+      "pct": 735
     },
     "20": {
-      "total": 350.6,
+      "total": 274.5,
       "normal": 16,
-      "pct": 2221
+      "pct": 1739
     },
     "21": {
-      "total": 151.4,
+      "total": 143.8,
       "normal": 40,
-      "pct": 378
+      "pct": 360
     },
     "22": {
-      "total": 234.9,
+      "total": 262.4,
       "normal": 47,
-      "pct": 498
+      "pct": 557
     },
     "23": {
-      "total": 41.4,
+      "total": 42.3,
       "normal": 6,
       "pct": null
     },
     "24": {
-      "total": 293.0,
+      "total": 246.1,
       "normal": 10,
       "pct": null
     },
     "25": {
-      "total": 255.9,
+      "total": 222.7,
       "normal": 100,
-      "pct": 256
+      "pct": 223
     },
     "0301": {
-      "total": 172.3,
+      "total": 160.3,
       "normal": 68,
-      "pct": 252
+      "pct": 234
     },
     "0902": {
-      "total": 197.9,
+      "total": 165.8,
       "normal": 49,
-      "pct": 402
+      "pct": 337
     },
     "0802": {
-      "total": 153.4,
+      "total": 138.8,
       "normal": 66,
-      "pct": 233
+      "pct": 211
     },
     "0202": {
-      "total": 289.2,
+      "total": 358.8,
       "normal": 26,
-      "pct": 1116
+      "pct": 1384
     },
     "1602": {
-      "total": 241.0,
+      "total": 237.3,
       "normal": 77,
-      "pct": 311
+      "pct": 306
     },
     "1002": {
-      "total": 177.6,
+      "total": 144.2,
       "normal": 49,
-      "pct": 361
+      "pct": 293
     },
     "0302": {
-      "total": 155.4,
+      "total": 146.4,
       "normal": 65,
-      "pct": 239
+      "pct": 225
     },
     "0903": {
-      "total": 182.3,
+      "total": 144.4,
       "normal": 49,
-      "pct": 371
+      "pct": 294
     },
     "0803": {
-      "total": 137.1,
+      "total": 108.2,
       "normal": 70,
-      "pct": 196
+      "pct": 154
     },
     "0303": {
-      "total": 136.7,
+      "total": 142.9,
       "normal": 59,
-      "pct": 233
+      "pct": 244
     },
     "0203": {
-      "total": 183.6,
+      "total": 155.2,
       "normal": 82,
-      "pct": 224
+      "pct": 189
     },
     "0401": {
-      "total": 31.3,
+      "total": 25.6,
       "normal": 7,
       "pct": null
     },
     "1302": {
-      "total": 147.1,
+      "total": 230.0,
       "normal": 8,
       "pct": null
     },
     "0204": {
-      "total": 156.3,
+      "total": 166.5,
       "normal": 37,
-      "pct": 426
+      "pct": 454
     },
     "2502": {
-      "total": 244.7,
+      "total": 262.1,
       "normal": 90,
-      "pct": 273
+      "pct": 292
     },
     "2002": {
-      "total": 418.7,
+      "total": 379.3,
       "normal": 21,
-      "pct": 2003
+      "pct": 1814
     },
     "0304": {
-      "total": 130.0,
+      "total": 130.8,
       "normal": 56,
-      "pct": 232
+      "pct": 234
     },
     "2102": {
-      "total": 127.3,
+      "total": 112.0,
       "normal": 40,
-      "pct": 318
+      "pct": 280
     },
     "0102": {
-      "total": 194.0,
+      "total": 184.6,
       "normal": 42,
-      "pct": 457
+      "pct": 435
     },
     "1502": {
-      "total": 68.9,
+      "total": 82.3,
       "normal": 15,
-      "pct": 453
+      "pct": 541
     },
     "2202": {
-      "total": 228.4,
+      "total": 226.6,
       "normal": 67,
-      "pct": 340
+      "pct": 337
     },
     "1303": {
-      "total": 357.1,
+      "total": 325.2,
       "normal": 39,
-      "pct": 927
+      "pct": 845
     },
     "0205": {
-      "total": 202.1,
+      "total": 226.2,
       "normal": 42,
-      "pct": 477
+      "pct": 533
     },
     "0103": {
-      "total": 227.6,
+      "total": 162.2,
       "normal": 36,
-      "pct": 633
+      "pct": 451
     },
     "0602": {
-      "total": 160.6,
+      "total": 164.6,
       "normal": 29,
-      "pct": 545
+      "pct": 558
     },
     "0601": {
-      "total": 324.2,
+      "total": 331.1,
       "normal": 28,
-      "pct": 1169
+      "pct": 1194
     },
     "1503": {
-      "total": 172.8,
+      "total": 218.6,
       "normal": 23,
-      "pct": 750
+      "pct": 949
     },
     "0804": {
-      "total": 173.2,
+      "total": 177.1,
       "normal": 69,
-      "pct": 249
+      "pct": 255
     },
     "0701": {
-      "total": 8.7,
+      "total": 14.2,
       "normal": 1,
       "pct": null
     },
     "0402": {
-      "total": 45.9,
+      "total": 42.9,
       "normal": 3,
       "pct": null
     },
     "0805": {
-      "total": 171.0,
+      "total": 160.4,
       "normal": 50,
-      "pct": 340
+      "pct": 319
     },
     "0806": {
-      "total": 159.2,
+      "total": 144.1,
       "normal": 66,
-      "pct": 242
+      "pct": 219
     },
     "2302": {
-      "total": 67.9,
+      "total": 45.2,
       "normal": 8,
       "pct": null
     },
     "0502": {
-      "total": 168.3,
+      "total": 149.9,
       "normal": 45,
-      "pct": 377
+      "pct": 336
     },
     "1504": {
-      "total": 107.2,
+      "total": 135.8,
       "normal": 3,
       "pct": null
     },
     "1505": {
-      "total": 41.0,
+      "total": 37.9,
       "normal": 3,
       "pct": null
     },
     "2103": {
-      "total": 150.9,
+      "total": 180.8,
       "normal": 76,
-      "pct": 198
+      "pct": 237
     },
     "0403": {
-      "total": 31.2,
+      "total": 29.4,
       "normal": 7,
       "pct": null
     },
     "0206": {
-      "total": 142.7,
+      "total": 159.3,
       "normal": 33,
-      "pct": 429
+      "pct": 479
     },
     "0207": {
-      "total": 230.9,
+      "total": 197.4,
       "normal": 37,
-      "pct": 629
+      "pct": 538
     },
     "0208": {
-      "total": 79.4,
+      "total": 91.4,
       "normal": 16,
-      "pct": 510
+      "pct": 587
     },
     "0404": {
-      "total": 42.8,
+      "total": 45.7,
       "normal": 17,
-      "pct": 253
+      "pct": 270
     },
     "0904": {
-      "total": 145.7,
+      "total": 168.1,
       "normal": 13,
       "pct": null
     },
     "0405": {
-      "total": 73.3,
+      "total": 71.1,
       "normal": 17,
-      "pct": 431
+      "pct": 418
     },
     "0603": {
-      "total": 186.4,
+      "total": 196.9,
       "normal": 36,
-      "pct": 525
+      "pct": 554
     },
     "0101": {
-      "total": 268.0,
+      "total": 237.5,
       "normal": 39,
-      "pct": 695
+      "pct": 616
     },
     "1203": {
-      "total": 228.2,
+      "total": 230.8,
       "normal": 32,
-      "pct": 712
+      "pct": 720
     },
     "1304": {
-      "total": 182.8,
+      "total": 167.0,
       "normal": 12,
       "pct": null
     },
     "1401": {
-      "total": 313.4,
+      "total": 262.2,
       "normal": 12,
       "pct": null
     },
     "1102": {
-      "total": 68.0,
+      "total": 67.8,
       "normal": 10,
       "pct": null
     },
     "0306": {
-      "total": 223.1,
+      "total": 190.7,
       "normal": 52,
-      "pct": 426
+      "pct": 364
     },
     "0604": {
-      "total": 246.6,
+      "total": 250.5,
       "normal": 27,
-      "pct": 923
+      "pct": 938
     },
     "2104": {
-      "total": 92.8,
+      "total": 108.5,
       "normal": 36,
-      "pct": 260
+      "pct": 304
     },
     "0807": {
-      "total": 156.9,
+      "total": 161.5,
       "normal": 54,
-      "pct": 289
+      "pct": 297
     },
     "1209": {
-      "total": 163.9,
+      "total": 150.1,
       "normal": 15,
       "pct": null
     },
     "0905": {
-      "total": 119.6,
+      "total": 114.1,
       "normal": 51,
-      "pct": 236
+      "pct": 225
     },
     "1202": {
-      "total": 173.3,
+      "total": 161.0,
       "normal": 34,
-      "pct": 516
+      "pct": 479
     },
     "0406": {
-      "total": 68.1,
+      "total": 45.0,
       "normal": 17,
-      "pct": 403
+      "pct": 266
     },
     "2402": {
-      "total": 320.0,
+      "total": 219.2,
       "normal": 10,
       "pct": null
     },
     "0605": {
-      "total": 526.1,
+      "total": 445.1,
       "normal": 20,
-      "pct": 2582
+      "pct": 2185
     },
     "2501": {
-      "total": 244.1,
+      "total": 230.0,
       "normal": 78,
-      "pct": 312
+      "pct": 294
     },
     "0209": {
-      "total": 232.5,
+      "total": 211.9,
       "normal": 14,
       "pct": null
     },
     "0305": {
-      "total": 191.5,
+      "total": 163.7,
       "normal": 68,
-      "pct": 280
+      "pct": 239
     },
     "0801": {
-      "total": 169.7,
+      "total": 156.0,
       "normal": 69,
-      "pct": 245
+      "pct": 226
     },
     "0606": {
-      "total": 172.5,
+      "total": 175.7,
       "normal": 25,
-      "pct": 681
+      "pct": 694
     },
     "1902": {
-      "total": 149.6,
+      "total": 147.0,
       "normal": 28,
-      "pct": 540
+      "pct": 531
     },
     "1607": {
-      "total": 226.5,
+      "total": 246.7,
       "normal": 82,
-      "pct": 276
+      "pct": 301
     },
     "1003": {
-      "total": 267.6,
+      "total": 247.8,
       "normal": 65,
-      "pct": 409
+      "pct": 379
     },
     "2105": {
-      "total": 86.7,
+      "total": 84.2,
       "normal": 23,
-      "pct": 374
+      "pct": 363
     },
     "2203": {
-      "total": 221.0,
+      "total": 221.3,
       "normal": 49,
-      "pct": 448
+      "pct": 449
     },
     "0808": {
-      "total": 123.4,
+      "total": 151.8,
       "normal": 34,
-      "pct": 365
+      "pct": 449
     },
     "1402": {
-      "total": 464.1,
+      "total": 404.4,
       "normal": 12,
       "pct": null
     },
     "1802": {
-      "total": 94.2,
+      "total": 54.2,
       "normal": 14,
       "pct": null
     },
     "1311": {
-      "total": 419.9,
+      "total": 417.0,
       "normal": 20,
-      "pct": 2061
+      "pct": 2047
     },
     "0307": {
-      "total": 168.5,
+      "total": 155.2,
       "normal": 68,
-      "pct": 246
+      "pct": 227
     },
     "1004": {
-      "total": 185.7,
+      "total": 142.2,
       "normal": 82,
-      "pct": 226
+      "pct": 173
     },
     "0607": {
-      "total": 281.3,
+      "total": 297.8,
       "normal": 27,
-      "pct": 1053
+      "pct": 1115
     },
     "2204": {
-      "total": 210.3,
+      "total": 221.8,
       "normal": 47,
-      "pct": 446
+      "pct": 470
     },
     "1005": {
-      "total": 183.0,
+      "total": 159.9,
       "normal": 83,
-      "pct": 221
+      "pct": 193
     },
     "0501": {
-      "total": 179.2,
+      "total": 148.2,
       "normal": 45,
-      "pct": 401
+      "pct": 332
     },
     "0503": {
-      "total": 133.9,
+      "total": 137.9,
       "normal": 36,
-      "pct": 368
+      "pct": 379
     },
     "2003": {
-      "total": 382.6,
+      "total": 403.5,
       "normal": 19,
-      "pct": 2004
+      "pct": 2113
     },
     "2106": {
-      "total": 133.4,
+      "total": 119.7,
       "normal": 57,
-      "pct": 234
+      "pct": 210
     },
     "0901": {
-      "total": 174.7,
+      "total": 152.2,
       "normal": 32,
-      "pct": 552
+      "pct": 481
     },
     "1201": {
-      "total": 213.9,
+      "total": 198.0,
       "normal": 34,
-      "pct": 637
+      "pct": 589
     },
     "0504": {
-      "total": 252.7,
+      "total": 251.2,
       "normal": 51,
-      "pct": 499
+      "pct": 496
     },
     "1001": {
-      "total": 182.9,
+      "total": 144.6,
       "normal": 49,
-      "pct": 372
+      "pct": 294
     },
     "1506": {
-      "total": 90.2,
+      "total": 104.2,
       "normal": 3,
       "pct": null
     },
     "0201": {
-      "total": 200.2,
+      "total": 237.7,
       "normal": 33,
-      "pct": 602
+      "pct": 714
     },
     "0210": {
-      "total": 198.0,
+      "total": 181.3,
       "normal": 65,
-      "pct": 303
+      "pct": 277
     },
     "0211": {
-      "total": 83.9,
+      "total": 102.2,
       "normal": 14,
       "pct": null
     },
     "1507": {
-      "total": 148.1,
+      "total": 204.1,
       "normal": 4,
       "pct": null
     },
     "1508": {
-      "total": 281.6,
+      "total": 290.3,
       "normal": 5,
       "pct": null
     },
     "0212": {
-      "total": 272.5,
+      "total": 287.4,
       "normal": 14,
       "pct": null
     },
     "0906": {
-      "total": 145.1,
+      "total": 136.6,
       "normal": 26,
-      "pct": 563
+      "pct": 530
     },
     "1101": {
-      "total": 14.3,
+      "total": 14.6,
       "normal": 5,
       "pct": null
     },
     "1803": {
-      "total": 50.7,
+      "total": 50.3,
       "normal": 2,
       "pct": null
     },
     "0407": {
-      "total": 56.7,
+      "total": 48.7,
       "normal": 2,
       "pct": null
     },
     "0608": {
-      "total": 270.2,
+      "total": 289.2,
       "normal": 30,
-      "pct": 892
+      "pct": 955
     },
     "1204": {
-      "total": 364.1,
+      "total": 334.1,
       "normal": 15,
-      "pct": 2404
+      "pct": 2206
     },
     "2303": {
-      "total": 42.2,
+      "total": 40.8,
       "normal": 4,
       "pct": null
     },
     "1305": {
-      "total": 310.1,
+      "total": 402.4,
       "normal": 10,
       "pct": null
     },
     "1205": {
-      "total": 153.9,
+      "total": 170.5,
       "normal": 21,
-      "pct": 746
+      "pct": 826
     },
     "0809": {
-      "total": 257.6,
+      "total": 265.0,
       "normal": 64,
-      "pct": 403
+      "pct": 415
     },
     "0505": {
-      "total": 117.2,
+      "total": 91.4,
       "normal": 55,
-      "pct": 214
+      "pct": 167
     },
     "0408": {
-      "total": 65.1,
+      "total": 61.9,
       "normal": 38,
-      "pct": 172
+      "pct": 163
     },
     "2205": {
-      "total": 262.4,
+      "total": 272.1,
       "normal": 58,
-      "pct": 455
+      "pct": 472
     },
     "1403": {
-      "total": 389.0,
+      "total": 375.0,
       "normal": 6,
       "pct": null
     },
     "2107": {
-      "total": 109.4,
+      "total": 140.6,
       "normal": 36,
-      "pct": 306
+      "pct": 393
     },
     "1010": {
-      "total": 204.0,
+      "total": 170.0,
       "normal": 42,
-      "pct": 481
+      "pct": 401
     },
     "1006": {
-      "total": 288.9,
+      "total": 247.6,
       "normal": 113,
-      "pct": 256
+      "pct": 219
     },
     "1501": {
-      "total": 45.4,
+      "total": 41.3,
       "normal": 1,
       "pct": null
     },
     "1603": {
-      "total": 202.1,
+      "total": 203.7,
       "normal": 104,
-      "pct": 195
+      "pct": 197
     },
     "0506": {
-      "total": 98.7,
+      "total": 86.5,
       "normal": 26,
-      "pct": 375
+      "pct": 329
     },
     "0105": {
-      "total": 214.6,
+      "total": 207.0,
       "normal": 33,
-      "pct": 643
+      "pct": 620
     },
     "1702": {
-      "total": 232.8,
+      "total": 274.3,
       "normal": 88,
-      "pct": 263
+      "pct": 310
     },
     "1007": {
-      "total": 209.6,
+      "total": 175.4,
       "normal": 82,
-      "pct": 256
+      "pct": 214
     },
     "2206": {
-      "total": 214.7,
+      "total": 190.7,
       "normal": 47,
-      "pct": 455
+      "pct": 404
     },
     "0213": {
-      "total": 252.5,
+      "total": 214.1,
       "normal": 37,
-      "pct": 688
+      "pct": 583
     },
     "1801": {
-      "total": 78.9,
+      "total": 68.0,
       "normal": 8,
       "pct": null
     },
     "1604": {
-      "total": 238.2,
+      "total": 201.8,
       "normal": 145,
-      "pct": 165
+      "pct": 140
     },
     "1601": {
-      "total": 212.6,
+      "total": 189.7,
       "normal": 138,
-      "pct": 154
+      "pct": 137
     },
     "2108": {
-      "total": 147.2,
+      "total": 147.8,
       "normal": 55,
-      "pct": 267
+      "pct": 268
     },
     "2109": {
-      "total": 105.8,
+      "total": 93.4,
       "normal": 50,
-      "pct": 211
+      "pct": 187
     },
     "2004": {
-      "total": 638.1,
+      "total": 538.4,
       "normal": 10,
       "pct": null
     },
     "2201": {
-      "total": 217.2,
+      "total": 218.2,
       "normal": 56,
-      "pct": 386
+      "pct": 388
     },
     "1103": {
-      "total": 6.5,
+      "total": 5.0,
       "normal": 8,
       "pct": null
     },
     "0214": {
-      "total": 249.7,
+      "total": 331.1,
       "normal": 15,
-      "pct": 1643
+      "pct": 2178
     },
     "1306": {
-      "total": 428.9,
+      "total": 362.8,
       "normal": 10,
       "pct": null
     },
     "1903": {
-      "total": 262.6,
+      "total": 269.2,
       "normal": 52,
-      "pct": 507
+      "pct": 519
     },
     "1509": {
-      "total": 167.3,
+      "total": 171.3,
       "normal": 23,
-      "pct": 726
+      "pct": 743
     },
     "1307": {
-      "total": 114.0,
+      "total": 132.4,
       "normal": 8,
       "pct": null
     },
     "1008": {
-      "total": 273.7,
+      "total": 235.9,
       "normal": 50,
-      "pct": 549
+      "pct": 473
     },
     "2503": {
-      "total": 312.2,
+      "total": 276.0,
       "normal": 110,
-      "pct": 283
+      "pct": 250
     },
     "2005": {
-      "total": 144.0,
+      "total": 129.8,
       "normal": 4,
       "pct": null
     },
     "0215": {
-      "total": 176.8,
+      "total": 174.2,
       "normal": 14,
       "pct": null
     },
     "1104": {
-      "total": 40.0,
+      "total": 36.1,
       "normal": 12,
       "pct": null
     },
     "0507": {
-      "total": 76.7,
+      "total": 77.5,
       "normal": 24,
-      "pct": 320
+      "pct": 323
     },
     "0810": {
-      "total": 170.5,
+      "total": 155.6,
       "normal": 66,
-      "pct": 259
+      "pct": 237
     },
     "1901": {
-      "total": 188.5,
+      "total": 179.1,
       "normal": 14,
       "pct": null
     },
     "1308": {
-      "total": 118.2,
+      "total": 120.1,
       "normal": 37,
-      "pct": 323
+      "pct": 328
     },
     "0508": {
-      "total": 90.3,
+      "total": 81.8,
       "normal": 38,
-      "pct": 236
+      "pct": 214
     },
     "0811": {
-      "total": 245.8,
+      "total": 246.0,
       "normal": 84,
       "pct": 294
     },
     "2207": {
-      "total": 184.0,
+      "total": 197.2,
       "normal": 55,
-      "pct": 335
+      "pct": 359
     },
     "1105": {
-      "total": 3.5,
+      "total": 2.9,
       "normal": 10,
       "pct": null
     },
     "2001": {
-      "total": 573.8,
+      "total": 452.4,
       "normal": 7,
       "pct": null
     },
     "0216": {
-      "total": 192.5,
+      "total": 152.8,
       "normal": 37,
-      "pct": 525
+      "pct": 417
     },
     "1009": {
-      "total": 283.4,
+      "total": 271.2,
       "normal": 72,
-      "pct": 393
+      "pct": 376
     },
     "2101": {
-      "total": 124.1,
+      "total": 120.1,
       "normal": 33,
-      "pct": 375
+      "pct": 363
     },
     "2504": {
-      "total": 207.3,
+      "total": 188.4,
       "normal": 117,
-      "pct": 178
+      "pct": 161
     },
     "0812": {
-      "total": 231.0,
+      "total": 213.9,
       "normal": 77,
-      "pct": 301
+      "pct": 279
     },
     "0217": {
-      "total": 248.1,
+      "total": 307.4,
       "normal": 26,
-      "pct": 957
+      "pct": 1186
     },
     "1605": {
-      "total": 230.3,
+      "total": 210.9,
       "normal": 104,
-      "pct": 221
+      "pct": 202
     },
     "2208": {
-      "total": 207.0,
+      "total": 196.4,
       "normal": 40,
-      "pct": 517
+      "pct": 490
     },
     "0106": {
-      "total": 245.9,
+      "total": 227.8,
       "normal": 39,
-      "pct": 638
+      "pct": 591
     },
     "2110": {
-      "total": 120.6,
+      "total": 121.2,
       "normal": 71,
       "pct": 170
     },
     "0609": {
-      "total": 247.8,
+      "total": 236.9,
       "normal": 39,
-      "pct": 633
+      "pct": 605
     },
     "0610": {
-      "total": 195.5,
+      "total": 217.2,
       "normal": 29,
-      "pct": 663
+      "pct": 736
     },
     "2209": {
-      "total": 216.3,
+      "total": 185.6,
       "normal": 67,
-      "pct": 323
+      "pct": 277
     },
     "0611": {
-      "total": 494.5,
+      "total": 483.3,
       "normal": 28,
-      "pct": 1783
+      "pct": 1743
     },
     "0612": {
-      "total": 323.3,
+      "total": 278.1,
       "normal": 28,
-      "pct": 1166
+      "pct": 1003
     },
     "2111": {
-      "total": 97.3,
+      "total": 99.5,
       "normal": 39,
-      "pct": 247
+      "pct": 253
     },
     "1309": {
-      "total": 189.8,
+      "total": 195.4,
       "normal": 19,
-      "pct": 1000
+      "pct": 1029
     },
     "2112": {
-      "total": 172.4,
+      "total": 202.4,
       "normal": 100,
-      "pct": 173
+      "pct": 203
     },
     "0218": {
-      "total": 277.4,
+      "total": 401.3,
       "normal": 14,
       "pct": null
     },
     "0613": {
-      "total": 384.0,
+      "total": 373.0,
       "normal": 27,
-      "pct": 1437
+      "pct": 1396
     },
     "1310": {
-      "total": 335.5,
+      "total": 331.5,
       "normal": 19,
-      "pct": 1767
+      "pct": 1746
     },
     "1206": {
-      "total": 218.6,
+      "total": 214.6,
       "normal": 46,
-      "pct": 478
+      "pct": 469
     },
     "2008": {
-      "total": 165.6,
+      "total": 182.5,
       "normal": 3,
       "pct": null
     },
     "0219": {
-      "total": 198.2,
+      "total": 186.7,
       "normal": 37,
-      "pct": 541
+      "pct": 510
     },
     "0509": {
-      "total": 181.0,
+      "total": 157.0,
       "normal": 46,
-      "pct": 395
+      "pct": 343
     },
     "2006": {
-      "total": 320.4,
+      "total": 309.7,
       "normal": 9,
       "pct": null
     },
     "2301": {
-      "total": 50.4,
+      "total": 42.9,
       "normal": 3,
       "pct": null
     },
     "1703": {
-      "total": 174.9,
+      "total": 168.7,
       "normal": 125,
-      "pct": 140
+      "pct": 135
     },
     "2007": {
-      "total": 286.9,
+      "total": 230.4,
       "normal": 4,
       "pct": null
     },
     "1701": {
-      "total": 185.9,
+      "total": 237.9,
       "normal": 139,
-      "pct": 134
+      "pct": 171
     },
     "2304": {
-      "total": 68.3,
+      "total": 42.1,
       "normal": 6,
       "pct": null
     },
     "1207": {
-      "total": 153.2,
+      "total": 123.5,
       "normal": 21,
-      "pct": 742
+      "pct": 598
     },
     "0907": {
-      "total": 153.9,
+      "total": 134.8,
       "normal": 34,
-      "pct": 447
+      "pct": 392
     },
     "2210": {
-      "total": 264.8,
+      "total": 230.6,
       "normal": 68,
-      "pct": 390
+      "pct": 340
     },
     "1301": {
-      "total": 162.3,
+      "total": 238.2,
       "normal": 10,
       "pct": null
     },
     "2401": {
-      "total": 299.4,
+      "total": 281.3,
       "normal": 10,
       "pct": null
     },
     "1606": {
-      "total": 228.5,
+      "total": 241.5,
       "normal": 74,
-      "pct": 309
+      "pct": 326
     },
     "0813": {
-      "total": 131.8,
+      "total": 103.0,
       "normal": 70,
-      "pct": 188
+      "pct": 147
     },
     "0107": {
-      "total": 142.1,
+      "total": 166.1,
       "normal": 32,
-      "pct": 448
+      "pct": 523
     },
     "0510": {
-      "total": 166.8,
+      "total": 154.1,
       "normal": 45,
-      "pct": 374
+      "pct": 345
     },
     "0511": {
-      "total": 166.8,
+      "total": 145.1,
       "normal": 52,
-      "pct": 319
+      "pct": 277
     },
     "1312": {
-      "total": 267.0,
+      "total": 327.9,
       "normal": 5,
       "pct": null
     },
     "1011": {
-      "total": 196.3,
+      "total": 188.4,
       "normal": 42,
-      "pct": 463
+      "pct": 444
     },
     "1208": {
-      "total": 189.4,
+      "total": 158.7,
       "normal": 6,
       "pct": null
     },
     "1510": {
-      "total": 144.9,
+      "total": 145.9,
       "normal": 15,
       "pct": null
     },
     "0220": {
-      "total": 252.1,
+      "total": 285.2,
       "normal": 37,
-      "pct": 687
+      "pct": 777
     },
     "2113": {
-      "total": 154.9,
+      "total": 156.1,
       "normal": 36,
-      "pct": 433
+      "pct": 437
     },
     "2403": {
-      "total": 317.2,
+      "total": 333.7,
       "normal": 19,
-      "pct": 1652
+      "pct": 1738
     },
     "0104": {
-      "total": 231.5,
+      "total": 264.1,
       "normal": 50,
-      "pct": 465
+      "pct": 531
     }
   },
   "top_lluvia": [
@@ -1714,91 +1709,91 @@
       "id": "2004",
       "nombre": "Morropon",
       "region": "Piura",
-      "total": 638.1,
-      "dias_fuertes": 12,
-      "max_dia": 78.7,
+      "total": 538.4,
+      "dias_fuertes": 10,
+      "max_dia": 92.3,
       "pct": null
+    },
+    {
+      "id": "0611",
+      "nombre": "San Miguel",
+      "region": "Cajamarca",
+      "total": 483.3,
+      "dias_fuertes": 16,
+      "max_dia": 63.0,
+      "pct": 1743
     },
     {
       "id": "2001",
       "nombre": "Piura",
       "region": "Piura",
-      "total": 573.8,
-      "dias_fuertes": 12,
-      "max_dia": 85.9,
+      "total": 452.4,
+      "dias_fuertes": 10,
+      "max_dia": 70.7,
       "pct": null
     },
     {
       "id": "0605",
       "nombre": "Contumaza",
       "region": "Cajamarca",
-      "total": 526.1,
-      "dias_fuertes": 15,
-      "max_dia": 59.5,
-      "pct": 2582
-    },
-    {
-      "id": "0611",
-      "nombre": "San Miguel",
-      "region": "Cajamarca",
-      "total": 494.5,
-      "dias_fuertes": 13,
-      "max_dia": 63.2,
-      "pct": 1783
-    },
-    {
-      "id": "1402",
-      "nombre": "Ferreñafe",
-      "region": "Lambayeque",
-      "total": 464.1,
-      "dias_fuertes": 12,
-      "max_dia": 62.2,
-      "pct": null
-    },
-    {
-      "id": "1306",
-      "nombre": "Otuzco",
-      "region": "La Libertad",
-      "total": 428.9,
-      "dias_fuertes": 13,
-      "max_dia": 55.7,
-      "pct": null
+      "total": 445.1,
+      "dias_fuertes": 14,
+      "max_dia": 68.9,
+      "pct": 2185
     },
     {
       "id": "1311",
       "nombre": "Gran Chimu",
       "region": "La Libertad",
-      "total": 419.9,
-      "dias_fuertes": 8,
-      "max_dia": 78.0,
-      "pct": 2061
+      "total": 417.0,
+      "dias_fuertes": 9,
+      "max_dia": 84.0,
+      "pct": 2047
+    },
+    {
+      "id": "1402",
+      "nombre": "Ferreñafe",
+      "region": "Lambayeque",
+      "total": 404.4,
+      "dias_fuertes": 13,
+      "max_dia": 53.5,
+      "pct": null
+    },
+    {
+      "id": "2003",
+      "nombre": "Huancabamba",
+      "region": "Piura",
+      "total": 403.5,
+      "dias_fuertes": 13,
+      "max_dia": 52.1,
+      "pct": 2113
+    },
+    {
+      "id": "1305",
+      "nombre": "Julcan",
+      "region": "La Libertad",
+      "total": 402.4,
+      "dias_fuertes": 14,
+      "max_dia": 51.8,
+      "pct": null
+    },
+    {
+      "id": "0218",
+      "nombre": "Santa",
+      "region": "Ancash",
+      "total": 401.3,
+      "dias_fuertes": 11,
+      "max_dia": 58.3,
+      "pct": null
     },
     {
       "id": "2002",
       "nombre": "Ayabaca",
       "region": "Piura",
-      "total": 418.7,
-      "dias_fuertes": 11,
-      "max_dia": 46.0,
-      "pct": 2003
-    },
-    {
-      "id": "1403",
-      "nombre": "Lambayeque",
-      "region": "Lambayeque",
-      "total": 389.0,
-      "dias_fuertes": 11,
-      "max_dia": 60.7,
-      "pct": null
-    },
-    {
-      "id": "0613",
-      "nombre": "Santa Cruz",
-      "region": "Cajamarca",
-      "total": 384.0,
-      "dias_fuertes": 10,
-      "max_dia": 52.5,
-      "pct": 1437
+      "total": 379.3,
+      "dias_fuertes": 7,
+      "max_dia": 78.7,
+      "pct": 1814
     }
   ],
   "top_focos": [
@@ -1880,10 +1875,22 @@
       "lugar": "Racarrumi",
       "region": "14",
       "hoy": 141.56,
-      "pico": 257.23,
-      "fecha_pico": "2027-01-03",
+      "pico": 315.23,
+      "fecha_pico": "2027-01-04",
       "p90": 103.0,
       "p99": 217.3,
+      "nivel": "muy alto"
+    },
+    {
+      "id": "lurin",
+      "nombre": "Lurín",
+      "lugar": "Antapucro",
+      "region": "15",
+      "hoy": 51.97,
+      "pico": 74.34,
+      "fecha_pico": "2026-12-27",
+      "p90": 40.3,
+      "p99": 64.9,
       "nivel": "muy alto"
     },
     {
@@ -1892,7 +1899,7 @@
       "lugar": "Puente Sánchez Cerro",
       "region": "20",
       "hoy": 403.58,
-      "pico": 821.24,
+      "pico": 938.72,
       "fecha_pico": "2027-01-04",
       "p90": 230.7,
       "p99": 1204.6,
@@ -1904,10 +1911,46 @@
       "lugar": "Puchaca",
       "region": "14",
       "hoy": 103.23,
-      "pico": 116.49,
+      "pico": 130.52,
       "fecha_pico": "2027-01-04",
       "p90": 39.7,
       "p99": 172.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "zana",
+      "nombre": "Zaña",
+      "lugar": "Batán",
+      "region": "14",
+      "hoy": 45.24,
+      "pico": 86.1,
+      "fecha_pico": "2026-12-27",
+      "p90": 45.1,
+      "p99": 111.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "tumbes",
+      "nombre": "Tumbes",
+      "lugar": "El Tigre",
+      "region": "24",
+      "hoy": 495.59,
+      "pico": 838.46,
+      "fecha_pico": "2027-01-02",
+      "p90": 591.9,
+      "p99": 1409.6,
+      "nivel": "elevado"
+    },
+    {
+      "id": "maranon",
+      "nombre": "Marañón",
+      "lugar": "Borja",
+      "region": "16",
+      "hoy": 6308.57,
+      "pico": 10114.8,
+      "fecha_pico": "2027-01-05",
+      "p90": 7978.9,
+      "p99": 10913.4,
       "nivel": "elevado"
     },
     {
@@ -1916,7 +1959,7 @@
       "lugar": "Yanapampa",
       "region": "15",
       "hoy": 59.95,
-      "pico": 328.4,
+      "pico": 245.55,
       "fecha_pico": "2027-01-09",
       "p90": 197.2,
       "p99": 363.9,
@@ -1928,70 +1971,22 @@
       "lugar": "Chosica",
       "region": "15",
       "hoy": 42.15,
-      "pico": 139.79,
+      "pico": 110.94,
       "fecha_pico": "2027-01-09",
       "p90": 89.2,
       "p99": 152.9,
       "nivel": "elevado"
     },
     {
-      "id": "tumbes",
-      "nombre": "Tumbes",
-      "lugar": "El Tigre",
-      "region": "24",
-      "hoy": 495.59,
-      "pico": 911.01,
-      "fecha_pico": "2027-01-02",
-      "p90": 591.9,
-      "p99": 1409.6,
-      "nivel": "elevado"
-    },
-    {
-      "id": "pisco",
-      "nombre": "Pisco",
-      "lugar": "Letrayoc",
-      "region": "11",
-      "hoy": 30.92,
-      "pico": 216.77,
-      "fecha_pico": "2027-01-09",
-      "p90": 146.6,
-      "p99": 266.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "zana",
-      "nombre": "Zaña",
-      "lugar": "Batán",
-      "region": "14",
-      "hoy": 45.24,
-      "pico": 61.66,
+      "id": "viru",
+      "nombre": "Virú",
+      "lugar": "Huacapongo",
+      "region": "13",
+      "hoy": 38.45,
+      "pico": 46.86,
       "fecha_pico": "2027-01-05",
-      "p90": 45.1,
-      "p99": 111.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "tambo",
-      "nombre": "Tambo",
-      "lugar": "Chucarapi",
-      "region": "04",
-      "hoy": 8.44,
-      "pico": 144.33,
-      "fecha_pico": "2027-01-09",
-      "p90": 107.9,
-      "p99": 207.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "lurin",
-      "nombre": "Lurín",
-      "lugar": "Antapucro",
-      "region": "15",
-      "hoy": 51.97,
-      "pico": 51.97,
-      "fecha_pico": "2026-12-26",
-      "p90": 40.3,
-      "p99": 64.9,
+      "p90": 41.8,
+      "p99": 74.5,
       "nivel": "elevado"
     },
     {
@@ -2000,34 +1995,22 @@
       "lugar": "Condorcerro",
       "region": "02",
       "hoy": 322.59,
-      "pico": 769.49,
+      "pico": 666.7,
       "fecha_pico": "2027-01-09",
       "p90": 597.4,
       "p99": 925.4,
       "nivel": "elevado"
     },
     {
-      "id": "canete",
-      "nombre": "Cañete",
-      "lugar": "Socsi",
-      "region": "15",
-      "hoy": 56.81,
-      "pico": 341.41,
-      "fecha_pico": "2027-01-08",
-      "p90": 279.5,
-      "p99": 482.5,
-      "nivel": "elevado"
-    },
-    {
-      "id": "vilcanota",
-      "nombre": "Vilcanota",
-      "lugar": "Pisac",
-      "region": "08",
-      "hoy": 62.24,
-      "pico": 305.59,
-      "fecha_pico": "2027-01-09",
-      "p90": 254.9,
-      "p99": 330.1,
+      "id": "moche",
+      "nombre": "Moche",
+      "lugar": "Quirihuac",
+      "region": "13",
+      "hoy": 45.99,
+      "pico": 64.61,
+      "fecha_pico": "2027-01-07",
+      "p90": 58.0,
+      "p99": 109.1,
       "nivel": "elevado"
     },
     {
@@ -2036,58 +2019,22 @@
       "lugar": "Ardilla",
       "region": "20",
       "hoy": 715.14,
-      "pico": 1105.62,
-      "fecha_pico": "2027-01-02",
+      "pico": 1034.14,
+      "fecha_pico": "2027-01-07",
       "p90": 932.2,
       "p99": 2402.3,
       "nivel": "elevado"
     },
     {
-      "id": "maranon",
-      "nombre": "Marañón",
-      "lugar": "Borja",
-      "region": "16",
-      "hoy": 6308.57,
-      "pico": 9245.98,
-      "fecha_pico": "2027-01-06",
-      "p90": 7978.9,
-      "p99": 10913.4,
-      "nivel": "elevado"
-    },
-    {
-      "id": "ocona",
-      "nombre": "Ocoña",
-      "lugar": "Ocoña",
-      "region": "04",
-      "hoy": 68.66,
-      "pico": 541.77,
+      "id": "pisco",
+      "nombre": "Pisco",
+      "lugar": "Letrayoc",
+      "region": "11",
+      "hoy": 30.92,
+      "pico": 157.62,
       "fecha_pico": "2027-01-09",
-      "p90": 472.1,
-      "p99": 707.6,
-      "nivel": "elevado"
-    },
-    {
-      "id": "majes",
-      "nombre": "Majes-Camaná",
-      "lugar": "Huatiapa",
-      "region": "04",
-      "hoy": 39.18,
-      "pico": 306.25,
-      "fecha_pico": "2027-01-09",
-      "p90": 292.8,
-      "p99": 533.8,
-      "nivel": "elevado"
-    },
-    {
-      "id": "chillon",
-      "nombre": "Chillón",
-      "lugar": "Obrajillo",
-      "region": "15",
-      "hoy": 57.75,
-      "pico": 66.22,
-      "fecha_pico": "2027-01-09",
-      "p90": 63.6,
-      "p99": 104.1,
+      "p90": 146.6,
+      "p99": 266.9,
       "nivel": "elevado"
     },
     {
@@ -2096,7 +2043,7 @@
       "lugar": "Yurimaguas",
       "region": "16",
       "hoy": 4196.59,
-      "pico": 5914.62,
+      "pico": 5955.62,
       "fecha_pico": "2027-01-02",
       "p90": 5806.6,
       "p99": 7453.2,
@@ -2218,7 +2165,7 @@
   "totales": {
     "avisos": 0,
     "rojos": 0,
-    "rios_altos": 19,
+    "rios_altos": 15,
     "focos": 311,
     "distritos_riesgo_alto": 766
   }

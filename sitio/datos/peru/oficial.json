@@ -1,12 +1,11 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-26T06:00:20Z",
+  "actualizado": "2026-12-26T13:20:27Z",
   "fallas": [
     "coen",
     "indeci_rss",
     "quebradas",
-    "hidro",
-    "dhn"
+    "hidro"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -5541,7 +5540,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-26T06:01:57Z"
+    "leido": "2026-12-26T13:22:03Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -22305,11 +22304,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-26T06:04:58Z"
+    "leido": "2026-12-26T13:25:04Z"
   },
   "agua": {
-    "total": 37,
-    "conexiones": 146286,
+    "total": 40,
+    "conexiones": 153828,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -22360,6 +22359,16 @@
         "inicio": "2027-01-03",
         "restablece": "2027-01-04",
         "distrito": "150103"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Santa Anita, Lima",
+        "conexiones": 5929,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-26",
+        "restablece": "2026-12-26",
+        "distrito": "150137"
       },
       {
         "eps": "EPSEL S.A.",
@@ -22480,6 +22489,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-30",
         "distrito": "150136"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 1413,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-26",
+        "restablece": "2026-12-26",
+        "distrito": "150114"
       },
       {
         "eps": "SEDAPAL",
@@ -22672,6 +22691,16 @@
         "distrito": "150504"
       },
       {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Mariano Melgar, Arequipa",
+        "conexiones": 200,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-26",
+        "restablece": "2026-12-26",
+        "distrito": "040109"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Surquillo, Lima",
         "conexiones": 115,
@@ -22702,6 +22731,10 @@
       "150103": {
         "cortes": 1,
         "conexiones": 6321
+      },
+      "150137": {
+        "cortes": 1,
+        "conexiones": 5929
       },
       "140307": {
         "cortes": 1,
@@ -22750,6 +22783,10 @@
       "150136": {
         "cortes": 1,
         "conexiones": 1431
+      },
+      "150114": {
+        "cortes": 1,
+        "conexiones": 1413
       },
       "150140": {
         "cortes": 1,
@@ -22827,13 +22864,17 @@
         "cortes": 1,
         "conexiones": 301
       },
+      "040109": {
+        "cortes": 1,
+        "conexiones": 200
+      },
       "150141": {
         "cortes": 1,
         "conexiones": 115
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-26T06:05:00Z"
+    "leido": "2026-12-26T13:25:05Z"
   },
   "incendios": {
     "total": 13,
@@ -22957,7 +22998,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-26T06:05:01Z"
+    "leido": "2026-12-26T13:25:06Z"
   },
   "phisis": {
     "estaciones": [
@@ -25209,7 +25250,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-26T06:05:03Z"
+    "leido": "2026-12-26T13:25:08Z"
   },
   "dhn": {
     "generado": "2026-12-25T13:56:55Z",
@@ -25721,8 +25762,7 @@
         }
       ]
     },
-    "leido": "2026-12-26T00:12:35Z",
-    "atrasado": true
+    "leido": "2026-12-26T13:25:09Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25768,7 +25808,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-26T06:06:34Z"
+    "leido": "2026-12-26T13:25:09Z"
   },
   "enfen_docs": {
     "docs": [
