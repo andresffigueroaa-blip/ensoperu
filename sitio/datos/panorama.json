@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-26T00:12:39Z",
+  "generado": "2026-12-26T06:07:22Z",
   "fecha": "2026-12-26",
   "lectura": [
     {
@@ -22,15 +22,15 @@
       "url": "https://open-meteo.com/en/docs"
     },
     {
-      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 12, entre ellos Chancay-Lambayeque, Piura, La Leche, Tumbes; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
+      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 19, entre ellos Chancay-Lambayeque, Piura, La Leche, Pativilca; es orientativo. En la última lectura, ninguna estación de la ANA ni del SENAMHI está sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-26T00:12:39Z",
+      "fecha": "2026-12-26T06:07:22Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
-      "t": "CENEPRED: 292 distritos en riesgo muy alto por lluvia, hasta el 26 de diciembre; en ellos viven 1 422 570 personas (suma ENSO Perú del escenario, sin repetir distritos).",
+      "t": "CENEPRED: 321 distritos en riesgo muy alto por lluvia, con vigencias hasta el 26 de diciembre y el 28 de diciembre; en ellos viven 1 724 048 personas (suma ENSO Perú de los 3 escenarios vigentes, sin repetir distritos).",
       "fuente": "CENEPRED, escenarios de riesgo ante el aviso de lluvias",
-      "fecha": "2026-12-26T00:09:27Z",
+      "fecha": "2026-12-26T06:01:57Z",
       "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso"
     },
     {
@@ -46,7 +46,7 @@
       "url": "https://www.dge.gob.pe/sala-situacional-dengue/"
     },
     {
-      "t": "Focos de calor detectados por satélite: 371 en 7 días; el mayor número en Coronel Portillo (Ucayali), 47.",
+      "t": "Focos de calor detectados por satélite: 311 en 7 días; el mayor número en Coronel Portillo (Ucayali), 44.",
       "fuente": "NASA FIRMS, VIIRS NOAA-20",
       "fecha": "2026-12-25",
       "url": "https://firms.modaps.eosdis.nasa.gov/"
@@ -65,7 +65,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 7,
+      "focos": 5,
       "n_focos": "medio",
       "dias_fuertes": 7,
       "n_lluvia": "muy alto",
@@ -93,7 +93,9 @@
       "lluvia16": 135.3,
       "spi3": 0.38,
       "estacional": 53,
-      "rios_altos": []
+      "rios_altos": [
+        "Santa"
+      ]
     },
     "03": {
       "nombre": "Apurímac",
@@ -128,14 +130,18 @@
       "aviso_lluvia_desde": null,
       "mar": 3.93,
       "n_mar": "muy alto",
-      "focos": 21,
+      "focos": 15,
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
       "lluvia16": 73.5,
       "spi3": null,
       "estacional": -12,
-      "rios_altos": []
+      "rios_altos": [
+        "Ocoña",
+        "Majes-Camaná",
+        "Tambo"
+      ]
     },
     "05": {
       "nombre": "Ayacucho",
@@ -149,7 +155,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 8,
+      "focos": 3,
       "n_focos": "medio",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -212,14 +218,16 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 27,
+      "focos": 25,
       "n_focos": "alto",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
       "lluvia16": 134.3,
       "spi3": 0.18,
       "estacional": -16,
-      "rios_altos": []
+      "rios_altos": [
+        "Vilcanota"
+      ]
     },
     "09": {
       "nombre": "Huancavelica",
@@ -233,7 +241,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 22,
+      "focos": 18,
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -254,8 +262,8 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 11,
-      "n_focos": "alto",
+      "focos": 8,
+      "n_focos": "medio",
       "dias_fuertes": 5,
       "n_lluvia": "alto",
       "lluvia16": 215.3,
@@ -275,14 +283,16 @@
       "aviso_lluvia_desde": null,
       "mar": 5.03,
       "n_mar": "muy alto",
-      "focos": 28,
+      "focos": 26,
       "n_focos": "alto",
       "dias_fuertes": 0,
       "n_lluvia": "bajo",
       "lluvia16": 4.8,
       "spi3": null,
       "estacional": 34,
-      "rios_altos": []
+      "rios_altos": [
+        "Pisco"
+      ]
     },
     "12": {
       "nombre": "Junín",
@@ -296,7 +306,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 18,
+      "focos": 15,
       "n_focos": "alto",
       "dias_fuertes": 5,
       "n_lluvia": "alto",
@@ -363,7 +373,7 @@
       "aviso_lluvia_desde": null,
       "mar": 5.98,
       "n_mar": "muy alto",
-      "focos": 17,
+      "focos": 11,
       "n_focos": "alto",
       "dias_fuertes": 2,
       "n_lluvia": "medio",
@@ -372,6 +382,7 @@
       "estacional": 106,
       "rios_altos": [
         "Pativilca",
+        "Chillón",
         "Rímac",
         "Lurín",
         "Cañete"
@@ -389,7 +400,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 17,
+      "focos": 16,
       "n_focos": "alto",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -413,7 +424,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 5,
+      "focos": 3,
       "n_focos": "medio",
       "dias_fuertes": 3,
       "n_lluvia": "alto",
@@ -434,7 +445,7 @@
       "aviso_lluvia_desde": null,
       "mar": 3.65,
       "n_mar": "muy alto",
-      "focos": 9,
+      "focos": 7,
       "n_focos": "medio",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
@@ -500,7 +511,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 43,
+      "focos": 40,
       "n_focos": "alto",
       "dias_fuertes": 1,
       "n_lluvia": "medio",
@@ -521,7 +532,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 19,
+      "focos": 17,
       "n_focos": "alto",
       "dias_fuertes": 7,
       "n_lluvia": "muy alto",
@@ -586,7 +597,7 @@
       "aviso_lluvia_desde": null,
       "mar": null,
       "n_mar": null,
-      "focos": 68,
+      "focos": 51,
       "n_focos": "muy alto",
       "dias_fuertes": 5,
       "n_lluvia": "alto",
@@ -1795,29 +1806,22 @@
       "id": "2501",
       "nombre": "Coronel Portillo",
       "region": "Ucayali",
-      "focos": 47,
-      "frp": 352.3
+      "focos": 44,
+      "frp": 344.7
     },
     {
       "id": "1105",
       "nombre": "Pisco",
       "region": "Ica",
-      "focos": 25,
-      "frp": 143.8
+      "focos": 23,
+      "frp": 131.4
     },
     {
       "id": "2101",
       "nombre": "Puno",
       "region": "Puno",
-      "focos": 20,
-      "frp": 303.9
-    },
-    {
-      "id": "2502",
-      "nombre": "Atalaya",
-      "region": "Ucayali",
-      "focos": 17,
-      "frp": 519.4
+      "focos": 19,
+      "frp": 297.1
     },
     {
       "id": "2111",
@@ -1834,20 +1838,6 @@
       "frp": 230.8
     },
     {
-      "id": "0408",
-      "nombre": "La Union",
-      "region": "Arequipa",
-      "focos": 12,
-      "frp": 148.5
-    },
-    {
-      "id": "1206",
-      "nombre": "Satipo",
-      "region": "Junin",
-      "focos": 10,
-      "frp": 56.8
-    },
-    {
       "id": "1302",
       "nombre": "Ascope",
       "region": "La Libertad",
@@ -1855,11 +1845,32 @@
       "frp": 82.1
     },
     {
-      "id": "1507",
-      "nombre": "Huarochiri",
-      "region": "Lima",
-      "focos": 8,
-      "frp": 141.5
+      "id": "0904",
+      "nombre": "Castrovirreyna",
+      "region": "Huancavelica",
+      "focos": 7,
+      "frp": 336.6
+    },
+    {
+      "id": "0218",
+      "nombre": "Santa",
+      "region": "Ancash",
+      "focos": 7,
+      "frp": 31.9
+    },
+    {
+      "id": "1206",
+      "nombre": "Satipo",
+      "region": "Junin",
+      "focos": 7,
+      "frp": 34.8
+    },
+    {
+      "id": "1606",
+      "nombre": "Ucayali",
+      "region": "Loreto",
+      "focos": 7,
+      "frp": 31.8
     }
   ],
   "rios_altos": [
@@ -1868,7 +1879,7 @@
       "nombre": "Chancay-Lambayeque",
       "lugar": "Racarrumi",
       "region": "14",
-      "hoy": 83.33,
+      "hoy": 141.56,
       "pico": 257.23,
       "fecha_pico": "2027-01-03",
       "p90": 103.0,
@@ -1880,7 +1891,7 @@
       "nombre": "Piura",
       "lugar": "Puente Sánchez Cerro",
       "region": "20",
-      "hoy": 456.09,
+      "hoy": 403.58,
       "pico": 821.24,
       "fecha_pico": "2027-01-04",
       "p90": 230.7,
@@ -1892,7 +1903,7 @@
       "nombre": "La Leche",
       "lugar": "Puchaca",
       "region": "14",
-      "hoy": 102.28,
+      "hoy": 103.23,
       "pico": 116.49,
       "fecha_pico": "2027-01-04",
       "p90": 39.7,
@@ -1900,51 +1911,15 @@
       "nivel": "elevado"
     },
     {
-      "id": "tumbes",
-      "nombre": "Tumbes",
-      "lugar": "El Tigre",
-      "region": "24",
-      "hoy": 397.11,
-      "pico": 911.01,
-      "fecha_pico": "2027-01-02",
-      "p90": 591.9,
-      "p99": 1409.6,
-      "nivel": "elevado"
-    },
-    {
-      "id": "zana",
-      "nombre": "Zaña",
-      "lugar": "Batán",
-      "region": "14",
-      "hoy": 44.08,
-      "pico": 61.66,
-      "fecha_pico": "2027-01-05",
-      "p90": 45.1,
-      "p99": 111.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "lurin",
-      "nombre": "Lurín",
-      "lugar": "Antapucro",
+      "id": "pativilca",
+      "nombre": "Pativilca",
+      "lugar": "Yanapampa",
       "region": "15",
-      "hoy": 24.7,
-      "pico": 51.97,
-      "fecha_pico": "2026-12-26",
-      "p90": 40.3,
-      "p99": 64.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "canete",
-      "nombre": "Cañete",
-      "lugar": "Socsi",
-      "region": "15",
-      "hoy": 47.42,
-      "pico": 341.41,
-      "fecha_pico": "2027-01-08",
-      "p90": 279.5,
-      "p99": 482.5,
+      "hoy": 59.95,
+      "pico": 328.4,
+      "fecha_pico": "2027-01-09",
+      "p90": 197.2,
+      "p99": 363.9,
       "nivel": "elevado"
     },
     {
@@ -1952,11 +1927,107 @@
       "nombre": "Rímac",
       "lugar": "Chosica",
       "region": "15",
-      "hoy": 39.74,
-      "pico": 108.26,
-      "fecha_pico": "2027-01-08",
+      "hoy": 42.15,
+      "pico": 139.79,
+      "fecha_pico": "2027-01-09",
       "p90": 89.2,
       "p99": 152.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "tumbes",
+      "nombre": "Tumbes",
+      "lugar": "El Tigre",
+      "region": "24",
+      "hoy": 495.59,
+      "pico": 911.01,
+      "fecha_pico": "2027-01-02",
+      "p90": 591.9,
+      "p99": 1409.6,
+      "nivel": "elevado"
+    },
+    {
+      "id": "pisco",
+      "nombre": "Pisco",
+      "lugar": "Letrayoc",
+      "region": "11",
+      "hoy": 30.92,
+      "pico": 216.77,
+      "fecha_pico": "2027-01-09",
+      "p90": 146.6,
+      "p99": 266.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "zana",
+      "nombre": "Zaña",
+      "lugar": "Batán",
+      "region": "14",
+      "hoy": 45.24,
+      "pico": 61.66,
+      "fecha_pico": "2027-01-05",
+      "p90": 45.1,
+      "p99": 111.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "tambo",
+      "nombre": "Tambo",
+      "lugar": "Chucarapi",
+      "region": "04",
+      "hoy": 8.44,
+      "pico": 144.33,
+      "fecha_pico": "2027-01-09",
+      "p90": 107.9,
+      "p99": 207.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "lurin",
+      "nombre": "Lurín",
+      "lugar": "Antapucro",
+      "region": "15",
+      "hoy": 51.97,
+      "pico": 51.97,
+      "fecha_pico": "2026-12-26",
+      "p90": 40.3,
+      "p99": 64.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "santa",
+      "nombre": "Santa",
+      "lugar": "Condorcerro",
+      "region": "02",
+      "hoy": 322.59,
+      "pico": 769.49,
+      "fecha_pico": "2027-01-09",
+      "p90": 597.4,
+      "p99": 925.4,
+      "nivel": "elevado"
+    },
+    {
+      "id": "canete",
+      "nombre": "Cañete",
+      "lugar": "Socsi",
+      "region": "15",
+      "hoy": 56.81,
+      "pico": 341.41,
+      "fecha_pico": "2027-01-08",
+      "p90": 279.5,
+      "p99": 482.5,
+      "nivel": "elevado"
+    },
+    {
+      "id": "vilcanota",
+      "nombre": "Vilcanota",
+      "lugar": "Pisac",
+      "region": "08",
+      "hoy": 62.24,
+      "pico": 305.59,
+      "fecha_pico": "2027-01-09",
+      "p90": 254.9,
+      "p99": 330.1,
       "nivel": "elevado"
     },
     {
@@ -1964,7 +2035,7 @@
       "nombre": "Chira",
       "lugar": "Ardilla",
       "region": "20",
-      "hoy": 716.79,
+      "hoy": 715.14,
       "pico": 1105.62,
       "fecha_pico": "2027-01-02",
       "p90": 932.2,
@@ -1976,7 +2047,7 @@
       "nombre": "Marañón",
       "lugar": "Borja",
       "region": "16",
-      "hoy": 6294.06,
+      "hoy": 6308.57,
       "pico": 9245.98,
       "fecha_pico": "2027-01-06",
       "p90": 7978.9,
@@ -1984,15 +2055,39 @@
       "nivel": "elevado"
     },
     {
-      "id": "pativilca",
-      "nombre": "Pativilca",
-      "lugar": "Yanapampa",
+      "id": "ocona",
+      "nombre": "Ocoña",
+      "lugar": "Ocoña",
+      "region": "04",
+      "hoy": 68.66,
+      "pico": 541.77,
+      "fecha_pico": "2027-01-09",
+      "p90": 472.1,
+      "p99": 707.6,
+      "nivel": "elevado"
+    },
+    {
+      "id": "majes",
+      "nombre": "Majes-Camaná",
+      "lugar": "Huatiapa",
+      "region": "04",
+      "hoy": 39.18,
+      "pico": 306.25,
+      "fecha_pico": "2027-01-09",
+      "p90": 292.8,
+      "p99": 533.8,
+      "nivel": "elevado"
+    },
+    {
+      "id": "chillon",
+      "nombre": "Chillón",
+      "lugar": "Obrajillo",
       "region": "15",
-      "hoy": 52.33,
-      "pico": 216.89,
-      "fecha_pico": "2027-01-08",
-      "p90": 197.2,
-      "p99": 363.9,
+      "hoy": 57.75,
+      "pico": 66.22,
+      "fecha_pico": "2027-01-09",
+      "p90": 63.6,
+      "p99": 104.1,
       "nivel": "elevado"
     },
     {
@@ -2000,7 +2095,7 @@
       "nombre": "Huallaga",
       "lugar": "Yurimaguas",
       "region": "16",
-      "hoy": 4284.49,
+      "hoy": 4196.59,
       "pico": 5914.62,
       "fecha_pico": "2027-01-02",
       "p90": 5806.6,
@@ -2123,8 +2218,8 @@
   "totales": {
     "avisos": 0,
     "rojos": 0,
-    "rios_altos": 12,
-    "focos": 371,
+    "rios_altos": 19,
+    "focos": 311,
     "distritos_riesgo_alto": 766
   }
 }
