@@ -1,11 +1,12 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-26T13:20:27Z",
+  "actualizado": "2026-12-26T18:10:40Z",
   "fallas": [
     "coen",
     "indeci_rss",
     "quebradas",
-    "hidro"
+    "hidro",
+    "agua"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -5540,7 +5541,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-26T13:22:03Z"
+    "leido": "2026-12-26T18:12:16Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -22304,7 +22305,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-26T13:25:04Z"
+    "leido": "2026-12-26T18:15:18Z"
   },
   "agua": {
     "total": 40,
@@ -22874,7 +22875,8 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-26T13:25:05Z"
+    "leido": "2026-12-26T13:25:05Z",
+    "atrasado": true
   },
   "incendios": {
     "total": 13,
@@ -22998,7 +23000,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-26T13:25:06Z"
+    "leido": "2026-12-26T18:16:20Z"
   },
   "phisis": {
     "estaciones": [
@@ -25250,27 +25252,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-26T13:25:08Z"
+    "leido": "2026-12-26T18:16:21Z"
   },
   "dhn": {
-    "generado": "2026-12-25T13:56:55Z",
+    "generado": "2026-12-26T14:22:59Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 28.9935,
-      "tsm_fecha": "2026-12-24",
-      "atsm_actual": 5.84,
-      "atsm_fecha": "2026-12-24",
+      "tsm_actual": 29.0539,
+      "tsm_fecha": "2026-12-25",
+      "atsm_actual": 5.8642,
+      "atsm_fecha": "2026-12-25",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.0627,
-        "dias": 24
+        "valor": 6.0547,
+        "dias": 25
       },
       "atsm": [
-        {
-          "fecha": "2026-10-26",
-          "valor": 5.6321
-        },
         {
           "fecha": "2026-10-27",
           "valor": 5.6497
@@ -25506,24 +25504,24 @@
         {
           "fecha": "2026-12-24",
           "valor": 5.84
+        },
+        {
+          "fecha": "2026-12-25",
+          "valor": 5.8642
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.1377,
-      "tsm_fecha": "2026-12-24",
-      "atsm_actual": 3.6071,
-      "atsm_fecha": "2026-12-24",
+      "tsm_actual": 30.0805,
+      "tsm_fecha": "2026-12-25",
+      "atsm_actual": 3.5432,
+      "atsm_fecha": "2026-12-25",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.5065,
-        "dias": 24
+        "valor": 3.5079,
+        "dias": 25
       },
       "atsm": [
-        {
-          "fecha": "2026-10-26",
-          "valor": 3.3713
-        },
         {
           "fecha": "2026-10-27",
           "valor": 3.3393
@@ -25759,10 +25757,14 @@
         {
           "fecha": "2026-12-24",
           "valor": 3.6071
+        },
+        {
+          "fecha": "2026-12-25",
+          "valor": 3.5432
         }
       ]
     },
-    "leido": "2026-12-26T13:25:09Z"
+    "leido": "2026-12-26T18:16:23Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25808,7 +25810,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-26T13:25:09Z"
+    "leido": "2026-12-26T18:16:23Z"
   },
   "enfen_docs": {
     "docs": [
