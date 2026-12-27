@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-27T16:18:31Z",
+  "actualizado": "2026-12-27T20:47:43Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -3494,7 +3494,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-27T16:20:07Z"
+    "leido": "2026-12-27T20:49:19Z"
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -20258,11 +20258,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-27T16:23:08Z"
+    "leido": "2026-12-27T20:52:20Z"
   },
   "agua": {
-    "total": 47,
-    "conexiones": 348761,
+    "total": 49,
+    "conexiones": 434999,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -20273,6 +20273,16 @@
         "inicio": "2026-12-27",
         "restablece": "2026-12-27",
         "distrito": "150112"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Chorrillos, Lima",
+        "conexiones": 86586,
+        "tipo": "Imprevista",
+        "motivo": "Problemas en colectores",
+        "inicio": "2026-12-27",
+        "restablece": "2026-12-27",
+        "distrito": "150108"
       },
       {
         "eps": "SEDAPAL",
@@ -20445,6 +20455,16 @@
         "distrito": "150111"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "San Juan De Miraflores, Lima",
+        "conexiones": 2407,
+        "tipo": "Imprevista",
+        "motivo": "Mantenimiento de redes secundarias",
+        "inicio": "2026-12-27",
+        "restablece": "2026-12-27",
+        "distrito": "150133"
+      },
+      {
         "eps": "EPS EMAPAT S.A._",
         "lugar": "Las Piedras, Madre De Dios",
         "conexiones": 2372,
@@ -20463,16 +20483,6 @@
         "inicio": "2027-01-05",
         "restablece": "2027-01-06",
         "distrito": "150143"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Chorrillos, Lima",
-        "conexiones": 1891,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-28",
-        "restablece": "2026-12-29",
-        "distrito": "150108"
       },
       {
         "eps": "EPS MARAÑON S.A.",
@@ -20523,16 +20533,6 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-30",
         "distrito": "150140"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "San Juan De Miraflores, Lima",
-        "conexiones": 1400,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-29",
-        "restablece": "2026-12-30",
-        "distrito": "150133"
       },
       {
         "eps": "EMAPA SAN MARTÍN S.A.",
@@ -20665,6 +20665,16 @@
         "distrito": "020105"
       },
       {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Punta De Bombon, Arequipa",
+        "conexiones": 436,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-27",
+        "restablece": "2026-12-27",
+        "distrito": "040706"
+      },
+      {
         "eps": "UE AGUA TUMBES",
         "lugar": "Canoas De Punta Sal, Tumbes",
         "conexiones": 391,
@@ -20733,12 +20743,26 @@
         "inicio": "2026-12-27",
         "restablece": "2026-12-27",
         "distrito": "080105"
+      },
+      {
+        "eps": "SEDA AYACUCHO S.A.",
+        "lugar": "Ayacucho, Ayacucho",
+        "conexiones": 100,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-27",
+        "restablece": "2026-12-27",
+        "distrito": "050101"
       }
     ],
     "distritos": {
       "150112": {
         "cortes": 1,
         "conexiones": 111456
+      },
+      "150108": {
+        "cortes": 1,
+        "conexiones": 86586
       },
       "150125": {
         "cortes": 1,
@@ -20808,6 +20832,10 @@
         "cortes": 1,
         "conexiones": 2412
       },
+      "150133": {
+        "cortes": 1,
+        "conexiones": 2407
+      },
       "170103": {
         "cortes": 1,
         "conexiones": 2372
@@ -20815,10 +20843,6 @@
       "150143": {
         "cortes": 1,
         "conexiones": 2214
-      },
-      "150108": {
-        "cortes": 1,
-        "conexiones": 1891
       },
       "060801": {
         "cortes": 1,
@@ -20837,10 +20861,6 @@
         "conexiones": 1454
       },
       "150140": {
-        "cortes": 1,
-        "conexiones": 1400
-      },
-      "150133": {
         "cortes": 1,
         "conexiones": 1400
       },
@@ -20896,6 +20916,10 @@
         "cortes": 1,
         "conexiones": 652
       },
+      "040706": {
+        "cortes": 1,
+        "conexiones": 436
+      },
       "240203": {
         "cortes": 1,
         "conexiones": 391
@@ -20923,13 +20947,17 @@
       "080105": {
         "cortes": 1,
         "conexiones": 100
+      },
+      "050101": {
+        "cortes": 1,
+        "conexiones": 100
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-27T16:23:10Z"
+    "leido": "2026-12-27T20:52:30Z"
   },
   "incendios": {
-    "total": 18,
+    "total": 20,
     "lista": [
       {
         "fecha": "2026-12-26",
@@ -20939,6 +20967,15 @@
         "cobertura": "Cobertura Forestal",
         "lat": -5.9199,
         "lon": -78.79123
+      },
+      {
+        "fecha": "2026-12-26",
+        "hora": "14:21",
+        "lugar": "Santa Cruz, Cajamarca",
+        "distrito": "060611",
+        "cobertura": "Cobertura Forestal",
+        "lat": -6.09421,
+        "lon": -78.81577
       },
       {
         "fecha": "2026-12-26",
@@ -20966,6 +21003,15 @@
         "cobertura": "Cobertura Agrícola",
         "lat": -5.91915,
         "lon": -78.99123
+      },
+      {
+        "fecha": "2026-12-26",
+        "hora": "13:40",
+        "lugar": "Santa Cruz, Cajamarca",
+        "distrito": "060611",
+        "cobertura": "Cobertura Forestal",
+        "lat": -6.09551,
+        "lon": -78.81821
       },
       {
         "fecha": "2026-12-26",
@@ -21095,7 +21141,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-27T16:23:11Z"
+    "leido": "2026-12-27T20:52:31Z"
   },
   "phisis": {
     "estaciones": [
@@ -23347,7 +23393,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-27T16:23:13Z"
+    "leido": "2026-12-27T20:52:33Z"
   },
   "dhn": {
     "generado": "2026-12-27T13:59:25Z",
@@ -23859,7 +23905,7 @@
         }
       ]
     },
-    "leido": "2026-12-27T16:23:14Z"
+    "leido": "2026-12-27T20:52:35Z"
   },
   "inaigem": {
     "estaciones": [
@@ -23905,7 +23951,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-27T16:23:15Z"
+    "leido": "2026-12-27T20:52:35Z"
   },
   "enfen_docs": {
     "docs": [
