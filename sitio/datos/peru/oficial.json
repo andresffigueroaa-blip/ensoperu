@@ -1,12 +1,12 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-28T08:16:27Z",
+  "actualizado": "2026-12-28T19:17:09Z",
   "fallas": [
     "coen",
     "indeci_rss",
+    "escenario",
     "quebradas",
-    "hidro",
-    "agua"
+    "hidro"
   ],
   "fenomeno": {
     "fecha": "14 de diciembre del 2026",
@@ -4342,7 +4342,8 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-28T08:18:05Z"
+    "leido": "2026-12-28T08:18:05Z",
+    "atrasado": true
   },
   "quebradas": {
     "fecha": "2026-12-23",
@@ -21106,20 +21107,20 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-28T08:21:06Z"
+    "leido": "2026-12-28T19:21:57Z"
   },
   "agua": {
-    "total": 41,
-    "conexiones": 185690,
+    "total": 50,
+    "conexiones": 255651,
     "cortes": [
       {
         "eps": "SEDAPAL",
         "lugar": "San Juan De Lurigancho, Lima",
-        "conexiones": 47310,
-        "tipo": "Programada",
+        "conexiones": 88007,
+        "tipo": "Imprevista",
         "motivo": "Otros",
-        "inicio": "2026-12-29",
-        "restablece": "2026-12-30",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
         "distrito": "150132"
       },
       {
@@ -21143,6 +21144,16 @@
         "distrito": "150112"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Chorrillos, Lima",
+        "conexiones": 11878,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "150108"
+      },
+      {
         "eps": "EPS TACNA S.A.",
         "lugar": "Tacna, Tacna",
         "conexiones": 8000,
@@ -21153,16 +21164,6 @@
         "distrito": "230101"
       },
       {
-        "eps": "EPS EMSAP CHANKA S.A.",
-        "lugar": "Andahuaylas, Apurimac",
-        "conexiones": 6800,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-30",
-        "distrito": "030201"
-      },
-      {
         "eps": "EPSEL S.A.",
         "lugar": "Motupe, Lambayeque",
         "conexiones": 5800,
@@ -21171,6 +21172,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-29",
         "distrito": "140307"
+      },
+      {
+        "eps": "EMAPAB S.A._",
+        "lugar": "Bagua, Amazonas",
+        "conexiones": 5437,
+        "tipo": "Programada",
+        "motivo": "Otros",
+        "inicio": "2026-12-30",
+        "restablece": "2026-12-30",
+        "distrito": "010201"
       },
       {
         "eps": "EPS EMAPA CAÑETE S.A",
@@ -21203,6 +21214,26 @@
         "distrito": "240103"
       },
       {
+        "eps": "EPS MOQUEGUA S.A.",
+        "lugar": "Moquegua, Moquegua",
+        "conexiones": 4173,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "180101"
+      },
+      {
+        "eps": "EPSSSC S.A.",
+        "lugar": "San Ramon, Junin",
+        "conexiones": 4000,
+        "tipo": "Imprevista",
+        "motivo": "Baja producción en planta",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "120305"
+      },
+      {
         "eps": "SEDAPAL",
         "lugar": "Cieneguilla, Lima",
         "conexiones": 3896,
@@ -21221,6 +21252,16 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-29",
         "distrito": "040129"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 3865,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "150114"
       },
       {
         "eps": "EMAPA SAN MARTÍN S.A.",
@@ -21263,16 +21304,6 @@
         "distrito": "150143"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "Chorrillos, Lima",
-        "conexiones": 1891,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-28",
-        "restablece": "2026-12-29",
-        "distrito": "150108"
-      },
-      {
         "eps": "EPS MARAÑON S.A.",
         "lugar": "Jaen, Cajamarca",
         "conexiones": 1850,
@@ -21281,6 +21312,26 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-29",
         "distrito": "060801"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Puente Piedra, Lima",
+        "conexiones": 1837,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "150125"
+      },
+      {
+        "eps": "EPS EMSAP CHANKA S.A.",
+        "lugar": "Andahuaylas, Apurimac",
+        "conexiones": 1800,
+        "tipo": "Programada",
+        "motivo": "Limpieza y desinfección de reservorio/cisterna",
+        "inicio": "2026-12-30",
+        "restablece": "2026-12-30",
+        "distrito": "030201"
       },
       {
         "eps": "EPS AGUAS DE LIMA NORTE S.A.",
@@ -21294,13 +21345,33 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Puente Piedra, Lima",
-        "conexiones": 1680,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150125"
+        "lugar": "Miraflores, Lima",
+        "conexiones": 1749,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "150122"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Mollendo, Arequipa",
+        "conexiones": 1739,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-29",
+        "distrito": "040701"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Miraflores, Arequipa",
+        "conexiones": 1643,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "040110"
       },
       {
         "eps": "SEDAPAL",
@@ -21433,6 +21504,16 @@
         "distrito": "150513"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "Barranco, Lima",
+        "conexiones": 787,
+        "tipo": "Programada",
+        "motivo": "Ejecución de empalme",
+        "inicio": "2027-01-05",
+        "restablece": "2027-01-06",
+        "distrito": "150104"
+      },
+      {
         "eps": "EPS SEDALORETO S.A.",
         "lugar": "Requena, Loreto",
         "conexiones": 687,
@@ -21463,6 +21544,16 @@
         "distrito": "020105"
       },
       {
+        "eps": "EPS ILO S.A.",
+        "lugar": "Pacocha, Moquegua",
+        "conexiones": 500,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-28",
+        "distrito": "180303"
+      },
+      {
         "eps": "UE AGUA TUMBES",
         "lugar": "Canoas De Punta Sal, Tumbes",
         "conexiones": 391,
@@ -21471,6 +21562,16 @@
         "inicio": "2026-12-21",
         "restablece": "2026-12-28",
         "distrito": "240203"
+      },
+      {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "Pampas De Hospital, Tumbes",
+        "conexiones": 347,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-28",
+        "restablece": "2026-12-31",
+        "distrito": "240104"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -21504,16 +21605,6 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "La Molina, Lima",
-        "conexiones": 120,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2027-01-06",
-        "restablece": "2027-01-07",
-        "distrito": "150114"
-      },
-      {
-        "eps": "SEDAPAL",
         "lugar": "Surquillo, Lima",
         "conexiones": 115,
         "tipo": "Programada",
@@ -21526,7 +21617,7 @@
     "distritos": {
       "150132": {
         "cortes": 1,
-        "conexiones": 47310
+        "conexiones": 88007
       },
       "150103": {
         "cortes": 1,
@@ -21536,17 +21627,21 @@
         "cortes": 1,
         "conexiones": 27920
       },
+      "150108": {
+        "cortes": 1,
+        "conexiones": 11878
+      },
       "230101": {
         "cortes": 1,
         "conexiones": 8000
       },
-      "030201": {
-        "cortes": 1,
-        "conexiones": 6800
-      },
       "140307": {
         "cortes": 1,
         "conexiones": 5800
+      },
+      "010201": {
+        "cortes": 1,
+        "conexiones": 5437
       },
       "150509": {
         "cortes": 1,
@@ -21560,6 +21655,14 @@
         "cortes": 1,
         "conexiones": 4515
       },
+      "180101": {
+        "cortes": 1,
+        "conexiones": 4173
+      },
+      "120305": {
+        "cortes": 1,
+        "conexiones": 4000
+      },
       "150109": {
         "cortes": 1,
         "conexiones": 3896
@@ -21567,6 +21670,10 @@
       "040129": {
         "cortes": 1,
         "conexiones": 3889
+      },
+      "150114": {
+        "cortes": 1,
+        "conexiones": 3865
       },
       "220909": {
         "cortes": 1,
@@ -21584,21 +21691,33 @@
         "cortes": 1,
         "conexiones": 2214
       },
-      "150108": {
-        "cortes": 1,
-        "conexiones": 1891
-      },
       "060801": {
         "cortes": 1,
         "conexiones": 1850
+      },
+      "150125": {
+        "cortes": 1,
+        "conexiones": 1837
+      },
+      "030201": {
+        "cortes": 1,
+        "conexiones": 1800
       },
       "150811": {
         "cortes": 1,
         "conexiones": 1774
       },
-      "150125": {
+      "150122": {
         "cortes": 1,
-        "conexiones": 1680
+        "conexiones": 1749
+      },
+      "040701": {
+        "cortes": 1,
+        "conexiones": 1739
+      },
+      "040110": {
+        "cortes": 1,
+        "conexiones": 1643
       },
       "150118": {
         "cortes": 1,
@@ -21652,6 +21771,10 @@
         "cortes": 1,
         "conexiones": 796
       },
+      "150104": {
+        "cortes": 1,
+        "conexiones": 787
+      },
       "160501": {
         "cortes": 1,
         "conexiones": 687
@@ -21664,9 +21787,17 @@
         "cortes": 1,
         "conexiones": 652
       },
+      "180303": {
+        "cortes": 1,
+        "conexiones": 500
+      },
       "240203": {
         "cortes": 1,
         "conexiones": 391
+      },
+      "240104": {
+        "cortes": 1,
+        "conexiones": 347
       },
       "040104": {
         "cortes": 1,
@@ -21680,18 +21811,13 @@
         "cortes": 1,
         "conexiones": 301
       },
-      "150114": {
-        "cortes": 1,
-        "conexiones": 120
-      },
       "150141": {
         "cortes": 1,
         "conexiones": 115
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-28T01:23:45Z",
-    "atrasado": true
+    "leido": "2026-12-28T19:21:59Z"
   },
   "incendios": {
     "total": 24,
@@ -21914,7 +22040,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-28T08:22:38Z"
+    "leido": "2026-12-28T19:22:00Z"
   },
   "phisis": {
     "estaciones": [
@@ -24166,27 +24292,23 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-28T08:22:40Z"
+    "leido": "2026-12-28T19:22:02Z"
   },
   "dhn": {
-    "generado": "2026-12-27T13:59:25Z",
+    "generado": "2026-12-28T13:57:05Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 29.0716,
-      "tsm_fecha": "2026-12-26",
-      "atsm_actual": 5.8312,
-      "atsm_fecha": "2026-12-26",
+      "tsm_actual": 29.1915,
+      "tsm_fecha": "2026-12-27",
+      "atsm_actual": 5.8896,
+      "atsm_fecha": "2026-12-27",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 6.0461,
-        "dias": 26
+        "valor": 6.0403,
+        "dias": 27
       },
       "atsm": [
-        {
-          "fecha": "2026-10-28",
-          "valor": 5.6047
-        },
         {
           "fecha": "2026-10-29",
           "valor": 5.6189
@@ -24422,24 +24544,24 @@
         {
           "fecha": "2026-12-26",
           "valor": 5.8312
+        },
+        {
+          "fecha": "2026-12-27",
+          "valor": 5.8896
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.0608,
-      "tsm_fecha": "2026-12-26",
-      "atsm_actual": 3.5376,
-      "atsm_fecha": "2026-12-26",
+      "tsm_actual": 30.11,
+      "tsm_fecha": "2026-12-27",
+      "atsm_actual": 3.6016,
+      "atsm_fecha": "2026-12-27",
       "atsm_mensual": {
         "mes": "Diciembre 2026",
-        "valor": 3.5091,
-        "dias": 26
+        "valor": 3.5125,
+        "dias": 27
       },
       "atsm": [
-        {
-          "fecha": "2026-10-28",
-          "valor": 3.3268
-        },
         {
           "fecha": "2026-10-29",
           "valor": 3.2649
@@ -24675,10 +24797,14 @@
         {
           "fecha": "2026-12-26",
           "valor": 3.5376
+        },
+        {
+          "fecha": "2026-12-27",
+          "valor": 3.6016
         }
       ]
     },
-    "leido": "2026-12-28T08:22:41Z"
+    "leido": "2026-12-28T19:22:04Z"
   },
   "inaigem": {
     "estaciones": [
@@ -24724,7 +24850,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-28T08:22:41Z"
+    "leido": "2026-12-28T19:22:04Z"
   },
   "enfen_docs": {
     "docs": [
