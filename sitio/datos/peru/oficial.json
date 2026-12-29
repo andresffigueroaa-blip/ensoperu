@@ -1,10 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-29T17:01:42Z",
+  "actualizado": "2026-12-29T18:56:29Z",
   "fallas": [
     "coen",
     "indeci_rss",
-    "escenario",
     "quebradas",
     "hidro"
   ],
@@ -4083,8 +4082,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-29T16:56:06Z",
-    "atrasado": false
+    "leido": "2026-12-29T18:58:06Z"
   },
   "quebradas": {
     "fecha": "2026-12-27",
@@ -21556,12 +21554,22 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-29T17:06:14Z"
+    "leido": "2026-12-29T19:01:07Z"
   },
   "agua": {
     "total": 54,
-    "conexiones": 383325,
+    "conexiones": 480666,
     "cortes": [
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa Maria Del Triunfo, Lima",
+        "conexiones": 100339,
+        "tipo": "Imprevista",
+        "motivo": "Problemas en colectores",
+        "inicio": "2026-12-29",
+        "restablece": "2026-12-30",
+        "distrito": "150143"
+      },
       {
         "eps": "SEDAPAL",
         "lugar": "Chorrillos, Lima",
@@ -21694,16 +21702,6 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Villa Maria Del Triunfo, Lima",
-        "conexiones": 4005,
-        "tipo": "Imprevista",
-        "motivo": "Fuga en conexión",
-        "inicio": "2026-12-28",
-        "restablece": "2026-12-29",
-        "distrito": "150143"
-      },
-      {
-        "eps": "SEDAPAL",
         "lugar": "Cieneguilla, Lima",
         "conexiones": 3896,
         "tipo": "Programada",
@@ -21751,6 +21749,16 @@
         "inicio": "2027-01-02",
         "restablece": "2027-01-03",
         "distrito": "150111"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "San Juan De Miraflores, Lima",
+        "conexiones": 2407,
+        "tipo": "Imprevista",
+        "motivo": "Mantenimiento de redes secundarias",
+        "inicio": "2026-12-29",
+        "restablece": "2026-12-29",
+        "distrito": "150133"
       },
       {
         "eps": "EPS EMAPAT S.A._",
@@ -21861,16 +21869,6 @@
         "inicio": "2026-12-29",
         "restablece": "2026-12-30",
         "distrito": "150140"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "San Juan De Miraflores, Lima",
-        "conexiones": 1400,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-29",
-        "restablece": "2026-12-30",
-        "distrito": "150133"
       },
       {
         "eps": "EMAPA SAN MARTÍN S.A.",
@@ -22104,6 +22102,10 @@
       }
     ],
     "distritos": {
+      "150143": {
+        "cortes": 1,
+        "conexiones": 100339
+      },
       "150108": {
         "cortes": 1,
         "conexiones": 86591
@@ -22156,10 +22158,6 @@
         "cortes": 1,
         "conexiones": 4943
       },
-      "150143": {
-        "cortes": 1,
-        "conexiones": 4005
-      },
       "150109": {
         "cortes": 1,
         "conexiones": 3896
@@ -22179,6 +22177,10 @@
       "150111": {
         "cortes": 1,
         "conexiones": 2412
+      },
+      "150133": {
+        "cortes": 1,
+        "conexiones": 2407
       },
       "170103": {
         "cortes": 1,
@@ -22221,10 +22223,6 @@
         "conexiones": 1429
       },
       "150140": {
-        "cortes": 1,
-        "conexiones": 1400
-      },
-      "150133": {
         "cortes": 1,
         "conexiones": 1400
       },
@@ -22322,7 +22320,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-29T17:06:14Z"
+    "leido": "2026-12-29T19:01:08Z"
   },
   "incendios": {
     "total": 4,
@@ -22365,7 +22363,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-29T17:06:15Z"
+    "leido": "2026-12-29T19:01:09Z"
   },
   "phisis": {
     "estaciones": [
@@ -24617,7 +24615,7 @@
       "clasificacion": 99.98
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-29T17:06:16Z"
+    "leido": "2026-12-29T19:01:11Z"
   },
   "dhn": {
     "generado": "2026-12-28T13:57:05Z",
@@ -25129,7 +25127,7 @@
         }
       ]
     },
-    "leido": "2026-12-29T17:06:17Z"
+    "leido": "2026-12-29T19:01:13Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25167,7 +25165,7 @@
       },
       {
         "nombre": "Upiscocha",
-        "semaforo": "verde",
+        "semaforo": "amarillo",
         "altitud": 4700.0,
         "lat": -13.774011,
         "lon": -71.25605,
@@ -25175,7 +25173,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-29T17:06:17Z"
+    "leido": "2026-12-29T19:01:13Z"
   },
   "enfen_docs": {
     "docs": [
