@@ -141,9 +141,9 @@ def leer(pdf: bytes) -> dict:
     if not alerta:
         raise ErrorValidacion("ENFEN: no encontré el estado de alerta")
 
-    # Titular: la línea en mayúsculas después de la alerta
+    # Titular: la línea en mayúsculas después de la alerta, con las líneas en mayúsculas que la continúan
     tras = t[m.end():m.end() + 500]
-    mt = re.search(r"\n\s*([A-ZÁÉÍÓÚÑ0-9][A-ZÁÉÍÓÚÑ0-9 ,.;:\-]{15,})\n", tras)
+    mt = re.search(r"\n\s*([A-ZÁÉÍÓÚÑ0-9][A-ZÁÉÍÓÚÑ0-9 ,.;:\-]{15,}(?:\n\s*[A-ZÁÉÍÓÚÑ0-9][A-ZÁÉÍÓÚÑ0-9 ,.;:\-]{3,})*)\n", tras)
     titular = _limpiar(mt.group(1)) if mt else ""
     if titular.upper().startswith("RESUMEN"):   # formato anterior: sin titular propio
         titular = ""

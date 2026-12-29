@@ -30,11 +30,30 @@ RANGO_AVISO = {"AMARILLO": 1, "NARANJA": 2, "ROJO": 3}
 ORDEN_N = {"bajo": 0, "medio": 1, "alto": 2, "muy alto": 3}
 
 
+def niveles_por_codigo(a: dict) -> dict[str, str]:
+    """Nivel más alto que un aviso asigna a cada distrito, provincia y región (códigos INEI de 6, 4 y 2 dígitos),
+    según la lista oficial de distritos del SENAMHI. Vacío si el aviso no la trae."""
+    m: dict[str, str] = {}
+    for nivel in ("AMARILLO", "NARANJA", "ROJO"):          # de menor a mayor: el más alto queda
+        for ubigeo in (a.get("distritos") or {}).get(nivel, []):
+            for cod in (ubigeo, ubigeo[:4], ubigeo[:2]):
+                m[cod] = nivel
+    return m
+
+
+def aviso_mayor(candidatos: list[tuple[dict, str]]) -> tuple[dict, str] | None:
+    """De los avisos (aviso, nivel en el lugar) elige el que se muestra: el de mayor nivel entre los ya vigentes;
+    si ninguno empezó, el de mayor nivel entre los próximos."""
+    vig = [c for c in candidatos if c[0]["inicio"] <= hoy().isoformat()] or candidatos
+    return max(vig, key=lambda c: RANGO_AVISO[c[1]], default=None)
+
+
 def tipo_peligro(titulo: str) -> str:
     """El peligro de un aviso del SENAMHI, por su título."""
     t = titulo.lower()
     # El orden importa: "descenso de temperatura diurna" es frío y "viento ... friaje" es viento
     for clave, pat in (("lluvia", r"precipitac|lluvia|nevada|granizo|tormenta"), ("viento", r"viento"), ("oleaje", r"oleaje"),
+                       ("calor", r"incremento de temperatura"),      # también la nocturna: noches más cálidas
                        ("frío", r"descenso de temperatura|temperatura nocturna|heladas|friaje"),
                        ("calor", r"incremento de temperatura|temperatura diurna|calor")):
         if re.search(pat, t):
@@ -88,6 +107,24 @@ def ejecutar(estado: dict) -> dict:
     exp_inu = sorted(dist, key=lambda i: (-orden.get(riesgo[i]["inu"]["riesgo"], 0), -riesgo[i]["inu"]["viv"]))[:10]
 
     regiones = {}
+    por_codigo = {a["numero"]: niveles_por_codigo(a) for a in avisos}
+    # Aviso de lluvia por región, provincia y distrito, para el mapa: solo con la lista oficial de distritos
+    cand: dict[str, list] = {}
+    for a in avisos:
+        if tipo_peligro(a["titulo"]) == "lluvia":
+            for cod, n in por_codigo[a["numero"]].items():
+                cand.setdefault(cod, []).append((a, n))
+    aviso_lluvia = {}
+    for cod, lista in cand.items():
+        a, n = aviso_mayor(lista)
+        aviso_lluvia[cod] = {"n": n, "num": a["numero"], **({"d": a["inicio"]} if a["inicio"] > hoy().isoformat() else {})}
+    av_j = leer_json(DATOS / "senamhi" / "avisos.json") or {}
+    escribir_json(DATOS / "unidades" / "aviso.json",
+                  {"_": "Aviso de lluvia del SENAMHI por código INEI (región, provincia, distrito): n = nivel más alto que le asigna el aviso "
+                        "que se muestra, num = número del aviso, d = fecha de inicio si aún no empieza. Generado por pipeline/productos/panorama.py.",
+                   "fuente": av_j.get("fuente"), "url": av_j.get("url"), "leido": av_j.get("leido"),
+                   "oficial": bool(avisos) and all(a.get("distritos_oficiales") for a in avisos if tipo_peligro(a["titulo"]) == "lluvia"),
+                   "valores": aviso_lluvia}, compacto=True)
     for i, x in u.items():
         if x["nivel"] != "region":
             continue
@@ -97,21 +134,27 @@ def ejecutar(estado: dict) -> dict:
         df = ll.get(i, {}).get("dias_fuertes")
         e = est.get("valores", {}).get(i, {})
         # Aviso más alto de los que nombran su zona o a la región
-        suyos = [a for a in avisos if rj.get("z") in a.get("zonas", []) or x.get("clave") in a.get("regiones", [])]
-        # El aviso que se muestra es el de mayor nivel entre los ya vigentes; si no hay, el próximo
-        vig = [a for a in suyos if a["inicio"] <= hoy().isoformat()] or suyos
-        top = max(vig, key=lambda a: RANGO_AVISO[a["nivel"]], default=None)
-        aviso = top["nivel"] if top else None
+        # Con la lista oficial de distritos: el nivel más alto que el aviso da a algún distrito de la región.
+        # Sin ella (aviso leído solo por su texto): el nivel del aviso si nombra la zona o la región.
+        suyos = []
+        for a in avisos:
+            if a.get("distritos_oficiales"):
+                n = por_codigo[a["numero"]].get(i)
+            else:
+                n = a["nivel"] if rj.get("z") in a.get("zonas", []) or x.get("clave") in a.get("regiones", []) else None
+            if n:
+                suyos.append((a, n))
+        elegido = aviso_mayor(suyos)
+        top, aviso = elegido if elegido else (None, None)
         aviso_tipo = tipo_peligro(top["titulo"]) if top else None
         aviso_desde = top["inicio"] if top and top["inicio"] > hoy().isoformat() else None
-        de_lluvia = [a for a in suyos if tipo_peligro(a["titulo"]) == "lluvia"]
-        vig_ll = [a for a in de_lluvia if a["inicio"] <= hoy().isoformat()] or de_lluvia
-        top_ll = max(vig_ll, key=lambda a: RANGO_AVISO[a["nivel"]], default=None)
+        elegido_ll = aviso_mayor([c for c in suyos if tipo_peligro(c[0]["titulo"]) == "lluvia"])
+        top_ll, nivel_ll = elegido_ll if elegido_ll else (None, None)
         # El nivel de lluvia es solo del modelo (criterio ENSO Perú); el aviso oficial va en su propia columna, sin mezclarse
         n_ll = _nivel(at["lluvia"], df)
         regiones[i] = {"nombre": rj.get("nombre", x["nombre"]), "zona": rj.get("z"), "aviso": aviso, "aviso_tipo": aviso_tipo, "aviso_desde": aviso_desde,
                        "aviso_numero": top["numero"] if top else None, "aviso_url": top["enlace"] if top else None,
-                       "aviso_lluvia": top_ll["nivel"] if top_ll else None,
+                       "aviso_lluvia": nivel_ll,
                        "aviso_lluvia_desde": top_ll["inicio"] if top_ll and top_ll["inicio"] > hoy().isoformat() else None,
                        "mar": tsm, "n_mar": _nivel(at["mar"], tsm) if tsm is not None else None,
                        "focos": focos, "n_focos": _nivel(at["incendios"], focos),
@@ -185,7 +228,8 @@ def ejecutar(estado: dict) -> dict:
         nombres = {i: x["nombre"] for i, x in u.items()}
         mayor = max(dg["departamentos"].items(), key=lambda kv: kv[1].get("incidencia") or 0)
         casos = f"{dg['nacional']['casos']:,}".replace(",", " ")
-        frase(f"Dengue en {dg['anio']}: {casos} casos y {dg['nacional']['fallecidos']} fallecidos hasta la semana epidemiológica "
+        frase(f"Dengue en {dg['anio']}: {casos} casos y {dg['nacional']['fallecidos']} fallecidos por dengue "
+              f"({dg['nacional']['fallecidos_investigacion']} más en investigación) hasta la semana epidemiológica "
               f"{dg['semana']}; la mayor incidencia está en {nombres.get(mayor[0], mayor[0])} "
               f"({str(mayor[1]['incidencia']).replace('.', ',')} casos por 100 mil habitantes).",
               dg["fuente"], dg["corte"], dg["url"])

@@ -245,6 +245,24 @@ function grafLineas(svg, fechas, series, op = {}){
   svg.onpointerleave = () => { $("#tip-g").style.opacity = 0; const c = svg.querySelector(".cursor"); if (c) c.style.display = "none"; };
 }
 
+// Nivel que cada aviso del SENAMHI asigna a un lugar (código INEI de región, provincia o distrito).
+// Con la lista oficial de distritos del aviso: el más alto entre los distritos del lugar.
+// Sin ella (aviso leído solo por su texto): el nivel del aviso, si nombra la zona o la región.
+const RANGO_NIVEL = { ROJO: 3, NARANJA: 2, AMARILLO: 1 };
+function avisosEn(id, claveRegion, zona){
+  return (D.avisos?.avisos || []).map(a => {
+    let n = null;
+    if (a.distritos_oficiales) n = ["ROJO", "NARANJA", "AMARILLO"].find(k => (a.distritos?.[k] || []).some(u => u.startsWith(id))) || null;
+    else if (a.regiones?.includes(claveRegion) || a.zonas?.includes(zona)) n = a.nivel;
+    return n ? { ...a, nivel_aqui: n } : null;
+  }).filter(Boolean).sort((x, y) => RANGO_NIVEL[y.nivel_aqui] - RANGO_NIVEL[x.nivel_aqui] || (x.inicio < y.inicio ? -1 : 1));
+}
+// Días desde la última lectura de avisos; más de 1,5 significa que la lista puede estar incompleta
+const avisosAtraso = () => D.avisos?.leido ? (Date.now() - new Date(D.avisos.leido)) / 864e5 : Infinity;
+const notaAvisosAtraso = () => avisosAtraso() > 1.5
+  ? `<p class="f-nota aviso-atraso"><b>Avisos sin lectura reciente</b>${D.avisos?.leido ? ` (la última es del ${fecha(D.avisos.leido.slice(0, 10))})` : ""}: puede haber avisos vigentes que no aparecen aquí. <a href="https://observatorio.senamhi.gob.pe/avisos/avisos-meteorologicos" target="_blank" rel="noopener">Ver en el SENAMHI</a></p>` : "";
+const chipAviso = n => `<span class="chip ${NIVEL_AVISO[n]}">${esc(n[0] + n.slice(1).toLowerCase())}</span>`;
+
 function leyenda(el, series){
   el.innerHTML = series.map(s => {
     const iu = s.v.findLastIndex(t => t !== null);

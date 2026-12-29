@@ -172,8 +172,8 @@ function boletinRegional(rid, ctx){
   const enRegion = lugar => norm(String(lugar || "").split(",").pop()).trim() === nNombre;
 
   // Avisos del SENAMHI que nombran su zona
-  const avisos = (D.avisos?.avisos || []).filter(a => a.regiones?.includes(clave) || a.zonas?.includes(rj.z));
-  if (avisos.length) fr(`${avisos.length} ${avisos.length > 1 ? "avisos del SENAMHI nombran" : "aviso del SENAMHI nombra"} la región o su zona (N° ${avisos.map(a => a.numero).join(", ")}), ${avisos.filter(a => a.nivel === "ROJO").length} en rojo.`,
+  const avisos = avisosEn(rid, clave, rj.z);
+  if (avisos.length) fr(`${avisos.length} ${avisos.length > 1 ? "avisos del SENAMHI alcanzan" : "aviso del SENAMHI alcanza"} distritos de la región (N° ${avisos.map(a => a.numero).join(", ")}), ${avisos.filter(a => a.nivel_aqui === "ROJO").length} con nivel rojo en la región.`,
     "SENAMHI, avisos meteorológicos", D.avisos.leido, D.avisos.url);
 
   // Riesgo de hoy (CENEPRED), quebradas, emergencias, estado de emergencia
@@ -206,7 +206,7 @@ function boletinRegional(rid, ctx){
   if (rj.c && P.mar !== null && P.mar !== undefined) fr(`La anomalía del mar a menos de 110 km de su litoral es de ${sg(P.mar)} °C (media de 7 días).`, "Cálculo ENSO Perú con NOAA OISST v2.1", D.estado?.indices?.n12?.fecha, "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html");
   if (P.lluvia16) fr(`Los modelos pronostican ${Math.round(P.lluvia16)} mm de lluvia en 16 días; no es un aviso oficial.`, "Open-Meteo, modelos globales", d.lluvia?.emitido, "https://open-meteo.com/");
   const dg = D.dengue?.departamentos?.[rid];
-  if (dg?.casos) fr(`Dengue en ${D.dengue.anio}: ${entero(dg.casos)} casos (${String(dg.incidencia).replace(".", ",")} por 100 mil habitantes) y ${entero(dg.fallecidos)} fallecidos${dg.suma_lima ? "; suma de las DIRIS de Lima Metropolitana y Lima Región" : ""}.`,
+  if (dg?.casos) fr(`Dengue en ${D.dengue.anio}: ${entero(dg.casos)} casos (${String(dg.incidencia).replace(".", ",")} por 100 mil habitantes) y ${entero(dg.fallecidos)} fallecidos por dengue${dg.fallecidos_investigacion ? ` (${entero(dg.fallecidos_investigacion)} más en investigación)` : ""}${dg.suma_lima ? "; suma de las DIRIS de Lima Metropolitana y Lima Región" : ""}.`,
     D.dengue.fuente, D.dengue.corte, D.dengue.url);
   if (P.focos) fr(`${P.focos} ${P.focos > 1 ? "focos" : "foco"} de calor detectados por satélite en 7 días.`, "NASA FIRMS, VIIRS", null, "https://firms.modaps.eosdis.nasa.gov/");
 
@@ -239,11 +239,11 @@ function boletinRegional(rid, ctx){
   const parte1 = `
     <ul class="lectura">${frases.map(t => `<li>${conCita(t)}</li>`).join("") || "<li>Sin avisos ni emergencias registradas para la región.</li>"}</ul>
     ${kpis([["Aviso del SENAMHI", P.aviso ? `<span class="chip ${NIVEL_AVISO[P.aviso]}">${esc(P.aviso[0] + P.aviso.slice(1).toLowerCase())}${P.aviso_tipo ? ` · ${esc(P.aviso_tipo)}` : ""}</span>` : "Ninguno",
-        P.aviso ? `Aviso N° ${P.aviso_numero || ""}: el de mayor nivel entre los que nombran su zona; el área exacta está en el aviso` : ""],
+        P.aviso ? `Aviso N° ${P.aviso_numero || ""}: el nivel más alto que el SENAMHI asigna a algún distrito de la región` : ""],
       ["Riesgo muy alto por lluvia", escVigente(O.escenario) ? `${porNivel("MA").length} distritos` : "Sin escenario", "CENEPRED"], ["Emergencias, 7 días", entero(em.length), "INDECI"],
       ["Lluvia próxima, 16 días", P.lluvia16 ? `${Math.round(P.lluvia16)} mm` : "–", "Open-Meteo"], rj.c ? ["Mar frente a la costa", `${sg(P.mar)} °C`, "NOAA OISST"] : ["Tendencia de lluvia, próximo mes", P.estacional === null || P.estacional === undefined ? "–" : `${sg(P.estacional, 0)} mm`, "modelo europeo, frente a lo normal"],
       ["Focos de calor, 7 días", entero(P.focos), "NASA FIRMS"]])}
-    ${avisos.length ? `<h3>Avisos del SENAMHI</h3>${avisos.map(a => `<div class="f-aviso"><span class="chip ${NIVEL_AVISO[a.nivel]}">${esc(a.nivel)}</span> ${esc(oracion(a.titulo))}<small>${fecha(a.inicio)} a ${fecha(a.fin)}</small></div>`).join("")}` : ""}
+    ${avisos.length ? `<h3>Avisos del SENAMHI</h3>${avisos.map(a => `<div class="f-aviso">${chipAviso(a.nivel_aqui)} ${esc(oracion(a.titulo))}<small>${fecha(a.inicio)} a ${fecha(a.fin)}</small></div>`).join("")}` : ""}
     <div class="cols-2">
       <div><h3>Lluvia esperada en 16 días, por provincia</h3>${lluviaProv}<p class="f-fuente">Open-Meteo, modelos globales, corrida del ${fechaHoraAbs(d.lluvia?.emitido)}. No es un aviso oficial.</p></div>
       <div><h3>Lluvia pronosticada día a día, ${ll ? `${fecha(d.lluvia.fechas[0])} a ${fecha(d.lluvia.fechas[d.lluvia.fechas.length - 1])}` : ""}</h3>${lluviaDia}<p class="f-fuente">La línea marca 20 mm, referencia fija de ENSO Perú (no es un umbral del SENAMHI). Avisos oficiales: SENAMHI.</p>

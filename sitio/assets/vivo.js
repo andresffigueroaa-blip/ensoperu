@@ -43,7 +43,7 @@ function pintarVivo(){
     tarjetaKpi("Distritos en estado de emergencia", entero(dee), esc(decretosTxt(O.emergencia) || "PCM"), "abrirCapa('dee')"),
     tarjetaKpi("Cortes de agua en curso", entero(O.agua?.total), `${entero(O.agua?.conexiones)} conexiones · SUNASS; un corte por empresa y distrito, sin los restablecidos (criterio ENSO Perú)`, "document.getElementById('vivo-agua').scrollIntoView()"),
     tarjetaKpi("Incendios forestales, 7 días", entero(O.incendios?.total), "SERFOR", null),
-    D.dengue && tarjetaKpi(`Casos de dengue, ${D.dengue.anio}`, entero(D.dengue.nacional.casos), `${entero(D.dengue.nacional.fallecidos)} fallecidos · CDC Perú, corte del ${fecha(D.dengue.corte)}`, "document.getElementById('vivo-dengue-sec').scrollIntoView()"),
+    D.dengue && tarjetaKpi(`Casos de dengue, ${D.dengue.anio}`, entero(D.dengue.nacional.casos), `${entero(D.dengue.nacional.fallecidos)} fallecidos por dengue · CDC Perú, corte del ${fecha(D.dengue.corte)}`, "document.getElementById('vivo-dengue-sec').scrollIntoView()"),
     tarjetaKpi("Lagunas glaciares en vigilancia", `${lagunas.length} de ${(O.inaigem?.estaciones || []).length}`, lagunas.length ? `En ${lagunas.map(l => l.semaforo).join(", ")} · INAIGEM` : "Todas en verde · INAIGEM", null),
   ].join("");
 
@@ -201,7 +201,7 @@ function pintarDengue(){
   const G = D.dengue, caja = $("#vivo-dengue");
   if (!caja) return;
   if (!G){ caja.innerHTML = `<p class="f-txt">Sin lectura de la sala de dengue del CDC Perú.</p>`; return; }
-  const N = G.nacional;
+  const N = G.nacional, atraso = Math.floor((Date.now() - new Date(G.corte + "T12:00:00-05:00")) / 864e5);
   const deps = Object.entries(G.departamentos).map(([id, v]) => ({ id, ...v, n: v.nombre || id })).sort((a, b) => (b.incidencia || 0) - (a.incidencia || 0));
   caja.innerHTML = `
     <dl class="idx idx4">
@@ -216,11 +216,13 @@ function pintarDengue(){
     <p class="f-nota">Confirmados y probables por semana epidemiológica de inicio de síntomas, como los grafica el CDC; el eje usa las fechas de ${G.anio}. Las últimas semanas suben a medida que llegan notificaciones.</p>
     <h3 class="h3-sep">Por departamento, de mayor a menor incidencia</h3>
     <div class="tabla-scroll"><table class="tabla">
-      <tr><th>Departamento</th><th>Casos</th><th>Por 100 mil hab.</th><th>Fallecidos</th><th>Letalidad</th></tr>
-      ${deps.filter(d => d.casos).map(d => `<tr><td><button class="enlace" onclick="abrirLugar('${d.id}')">${esc(d.n)}</button>${d.suma_lima ? "*" : ""}</td><td>${entero(d.casos)}</td><td>${String(d.incidencia ?? "–").replace(".", ",")}</td><td>${entero(d.fallecidos)}</td><td>${d.letalidad === null || d.letalidad === undefined ? "–" : String(d.letalidad).replace(".", ",") + " %"}</td></tr>`).join("")}
+      <tr><th>Departamento</th><th>Casos</th><th>Por 100 mil hab.</th><th>Fallecidos por dengue</th><th>En investigación</th><th>Letalidad**</th></tr>
+      ${deps.filter(d => d.casos).map(d => `<tr><td><button class="enlace" onclick="abrirLugar('${d.id}')">${esc(d.n)}</button>${d.suma_lima ? "*" : ""}</td><td>${entero(d.casos)}</td><td>${String(d.incidencia ?? "–").replace(".", ",")}</td><td>${entero(d.fallecidos)}</td><td>${entero(d.fallecidos_investigacion || 0)}</td><td>${d.letalidad === null || d.letalidad === undefined ? "–" : String(d.letalidad).replace(".", ",") + " %"}</td></tr>`).join("")}
     </table></div>
-    <p class="f-nota">* Lima suma las cuatro DIRIS de Lima Metropolitana y Lima Región, que el CDC publica por separado (suma ENSO Perú). <button class="enlace" onclick="abrirCapa('dengue')">Ver por distrito en el mapa</button></p>
-    <p class="f-fuente">${esc(G.fuente)}, corte del ${fecha(G.corte)} a las ${esc(G.hora_corte)} (se actualiza de lunes a viernes). <a href="${esc(G.url)}" target="_blank" rel="noopener">Ver la sala del CDC</a>. ENSO Perú muestra los datos tal como los publica el CDC; no relaciona cada caso con El Niño.</p>`;
+    <p class="f-nota">* Lima suma las cuatro DIRIS de Lima Metropolitana y Lima Región, que el CDC publica por separado (suma ENSO Perú). ** Letalidad como la publica el CDC: cuenta los fallecidos por dengue y los que están en investigación. <button class="enlace" onclick="abrirCapa('dengue')">Ver por distrito en el mapa</button></p>
+    ${G.sin_cruce?.length ? `<p class="f-nota">El CDC informa casos en ${G.sin_cruce.length === 1 ? "un distrito que aún no figura" : G.sin_cruce.length + " distritos que aún no figuran"} en el mapa de esta página: ${esc(G.sin_cruce.join("; "))}. Están en los totales, no en el mapa.</p>` : ""}
+    ${atraso > 7 ? `<p class="f-nota aviso-atraso"><b>Dato atrasado:</b> la última lectura de la sala del CDC es de hace ${atraso} días. Consulta la sala del CDC para la cifra de hoy.</p>` : ""}
+    <p class="f-fuente">${esc(G.fuente)}, corte del ${fecha(G.corte)}${G.hora_corte ? " a las " + esc(G.hora_corte) : ""} (se actualiza de lunes a viernes). <a href="${esc(G.url)}" target="_blank" rel="noopener">Ver la sala del CDC</a>. ENSO Perú muestra los datos tal como los publica el CDC; no relaciona cada caso con El Niño.</p>`;
   const anios = Object.keys(G.semanal).sort(), n = Math.max(...anios.map(a => G.semanal[a].length));
   const colores = { [String(G.anio)]: COLORES[1] }, grises = ["#9FB0AC", "#7FA7C9", "#C9A26B"];
   const s = anios.map((a, i) => ({ n: a, v: G.semanal[a], c: colores[a] || grises[i % 3], destacar: a === String(G.anio) }));

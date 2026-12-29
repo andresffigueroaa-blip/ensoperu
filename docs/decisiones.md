@@ -275,6 +275,21 @@ a mostrar algo que el ENFEN no dice.
 - **Wikipedia solo si OpenStreetMap enlaza el artículo.** Buscar por nombre traería homónimos ("Laguna Negra") y diría algo falso del lugar.
 - **Noticias con imagen.** Canales RSS de los medios, filtrados por tema. Las imágenes se muestran desde el servidor del medio, con enlace a la nota; sin imagen, un dibujo por tema.
 
+## 2026-12-29 · Dos fuentes oficiales cambiaron de sitio; avisos por distrito; fuente y fecha en la ficha
+
+Auditoría de la ficha de región, provincia y distrito (cotejo contra las fuentes en vivo en 8 distritos). Los valores coinciden; se encontraron lecturas detenidas y datos sin fuente visible.
+
+- **Avisos del SENAMHI.** El SENAMHI mudó sus avisos al Observatorio (`observatorio.senamhi.gob.pe`), que los toma de `servicios.senamhi.gob.pe/api`. La página vieja redirige y el lector falló desde el 29-nov. `pipeline/fuentes/senamhi.py` lee ahora la lista de avisos, su texto y **la lista oficial de distritos de cada aviso con su nivel** (un archivo por día del aviso). Con eso, cada región, provincia y distrito recibe el nivel que el SENAMHI le asigna (el más alto de sus distritos y de los días del aviso), no el nivel máximo del aviso ni una zona deducida del texto. Si un aviso no trae la lista, se usa el texto como antes y se marca `distritos_oficiales: false`. Un aviso «Finalizado» ya no se muestra aunque su fecha de fin sea hoy.
+- **Capa «Avisos de lluvia».** Ahora por región, provincia y distrito (`unidades/aviso.json`, que escribe `panorama.py`). Regla: el aviso vigente de mayor nivel; si ninguno empezó, el próximo de mayor nivel.
+- **Tipo de aviso.** «Incremento de temperatura nocturna» se clasificaba como frío; es calor.
+- **Dengue.** El CDC cambió la sala diaria por una aplicación interactiva (R Shiny) en `app7.dge.gob.pe/maps2/shiny_sala_diaria_web/`; la dirección vieja redirige y el dato quedó en el corte del 10-dic. `dengue.py` mira la fecha de corte en la página y, si cambió, pide las tablas por la misma conexión que usa el navegador (WebSocket; nueva dependencia `websocket-client`). Controles: suma de departamentos y de distritos contra el total nacional. La suma de Lima coincide con la que el CDC da por departamento en su tabla semanal.
+- **Fallecidos por dengue.** Las columnas de «fallecidos» del CDC por departamento y distrito suman *fallecidos por dengue* y *en investigación*, y su letalidad usa esa suma. Antes la página los mostraba como «fallecidos» a secas. Ahora: por departamento, las dos columnas separadas; por distrito, «fallecidos (por dengue o en investigación)», que es lo único que da el CDC.
+- **Distritos nuevos.** Santa Rosa de Loreto (creado en 2025) no está en los límites del mapa: sus casos están en los totales y la página lo dice.
+- **Datos atrasados.** Si la última lectura de avisos tiene más de 36 h, las fichas lo dicen en vez de mostrar «0 avisos». Lo que reporta el Estado en la ficha (CENEPRED, quebradas, emergencias, preparación, cortes de agua) lleva la fecha de su lectura y la marca «lectura atrasada». El dengue avisa si el corte tiene más de 7 días.
+- **Fuente y fecha en «Ahora».** Mar, focos, lluvia, temperatura y ola llevan su fuente y fecha. «Temperatura máxima» pasa a «máxima media» (es el promedio de las máximas diarias en puntos de la provincia). La población cita al INEI.
+- **ENFEN.** El titular del comunicado en dos líneas se leía cortado; ahora se unen las líneas en mayúsculas.
+- **Pendiente (decisión del autor).** Lluvia de 1982-83 según MERRA-2 (no es fiable para ese año); distrito de glaciares y lagunas asignado por cercanía y no por polígono; zona única por región (distritos de sierra en regiones «de costa»); cita del escenario del CENEPRED (su servicio ya pide credenciales).
+
 ## 2026-12-10 · Dengue: sala diaria del CDC Perú
 
 - **Fuente.** `pipeline/fuentes/dengue.py` lee la Sala Situacional Diaria de Dengue del CDC Perú (MINSA), `app7.dge.gob.pe/maps2/sala_diaria_dengue.html`, que se actualiza de lunes a viernes. Los datos van dentro de la página (gráficos y tablas en JSON); los widgets se reconocen por sus columnas y títulos, no por su id, que cambia en cada versión.

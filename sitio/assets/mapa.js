@@ -22,7 +22,7 @@ const M = {                    // estado del mapa
 const NIVELES_R = { "Muy bajo": "#3E5A63", Bajo: "#3E5A63", Medio: "#F0C178", Alto: "#E18C3E", "Muy alto": "#B4101C" };
 const CAPAS_MAPA = {
   ninguna:  { n: "Solo el mapa", niveles: [] },
-  aviso:    { n: "Avisos de lluvia del SENAMHI", u: "", tipo: "aviso", niveles: ["region"], fuente: "SENAMHI. Según las zonas que nombra el texto de cada aviso; el detalle oficial está en su enlace" },
+  aviso:    { n: "Avisos de lluvia del SENAMHI", u: "", tipo: "aviso", niveles: ["region", "provincia", "distrito"], fuente: "SENAMHI, lista oficial de distritos de cada aviso de lluvia. Una región o provincia toma el nivel más alto de sus distritos; se muestra el aviso vigente de mayor nivel o, si no hay, el próximo" },
   tsm:      { n: "Temperatura del mar", u: "°C", lo: -3, hi: 6, tipo: "divergente", niveles: ["region"], fuente: "NOAA OISST, franja marina a menos de 110 km del litoral, media de 7 días" },
   lluvia:   { n: "Lluvia, próximos 16 días", u: "mm", lo: 0, hi: 240, tipo: "azul", niveles: ["region", "provincia"], fuente: "Open-Meteo (modelos globales). No es un aviso oficial: para alertas, SENAMHI" },
   ult30:    { n: "Lluvia, últimos 30 días", u: "mm", lo: 0, hi: 300, tipo: "azul", niveles: ["region", "provincia"], fuente: "Estimación de modelos (Open-Meteo), no estaciones" },
@@ -86,17 +86,17 @@ function colorCapa(c, v){
 let promesaDatos = null, promesaRiesgo = null;
 function asegurarDatos(){
   promesaDatos ??= (async () => {
-    const [unidades, incendios, lluvia, estudios, lugares0, focos, spi, estacional, rios, oleaje, antecedentes, hidro, dengue] = await Promise.all([
+    const [unidades, incendios, lluvia, estudios, lugares0, focos, spi, estacional, rios, oleaje, antecedentes, hidro, dengue, avisoU] = await Promise.all([
       traer("datos/geo/unidades.json"), traerOpcional("datos/unidades/incendios.json"), traerOpcional("datos/unidades/lluvia_16d.json"),
       traerOpcional("datos/estudios.json"), traerOpcional("datos/geo/lugares.geojson"), traerOpcional("datos/campos/incendios.geojson"),
       traerOpcional("datos/unidades/spi.json"), traerOpcional("datos/unidades/estacional.json"), traerOpcional("datos/rios/pronostico.json"),
       traerOpcional("datos/unidades/oleaje.json"), traerOpcional("datos/antecedentes.json"), traerOpcional("datos/geo/hidro_lugares.json"),
-      traerOpcional("datos/unidades/dengue.json"),
+      traerOpcional("datos/unidades/dengue.json"), traerOpcional("datos/unidades/aviso.json"),
     ]);
     // Glaciares y lagunas oficiales (INAIGEM, ANA) en lugar de los de OpenStreetMap; cada lugar con su número
     const lugares = lugares0 ? lugaresOficiales(lugares0, hidro) : null;
     (lugares?.features || []).forEach((f, i) => { f.properties.uid = i; });
-    Object.assign(M.datos, { incendios, lluvia, estudios, lugares, focos, spi, estacional, rios, oleaje, antecedentes, dengue, unidades: unidades.unidades });
+    Object.assign(M.datos, { incendios, lluvia, estudios, lugares, focos, spi, estacional, rios, oleaje, antecedentes, dengue, avisoU, unidades: unidades.unidades });
     M.datos.porId = Object.fromEntries(unidades.unidades.map(u => [u.id, u]));
     M.conteoLugares = {};
     for (const f of lugares?.features || []) M.conteoLugares[f.properties.tipo] = (M.conteoLugares[f.properties.tipo] || 0) + 1;
@@ -116,7 +116,7 @@ function valorUnidad(id, capa = M.capa){
   const d = M.datos, c = CAPAS_MAPA[capa];
   const ll = d.lluvia?.valores?.[id];
   switch (capa){
-    case "aviso": return D.panorama?.regiones?.[id]?.aviso_lluvia ?? null;
+    case "aviso": return d.avisoU ? d.avisoU.valores?.[id]?.n ?? null : D.panorama?.regiones?.[id]?.aviso_lluvia ?? null;
     case "tsm": { const r = D.regiones.regiones[d.claveRegion[id]]; return r?.c ? r?.v?.tsm?.now ?? null : null; }
     case "lluvia": return ll?.total ?? null;
     case "lluvia_n": return D.panorama?.lluvia_vs_normal?.[id]?.pct ?? null;
@@ -318,7 +318,8 @@ function agregarUnidades(nivel, antes){
     encima = f.id; mapa.setFeatureState({ source: nivel, id: f.id }, { hover: true });
     mapa.getCanvas().style.cursor = "pointer";
     const c = CAPAS_MAPA[M.capa];
-    const ra = M.capa === "aviso" ? D.panorama?.regiones?.[f.id] : null;
+    const av = M.capa === "aviso" ? M.datos.avisoU?.valores?.[f.id] : null;
+    const ra = av ? { aviso_lluvia_desde: av.d } : M.capa === "aviso" && !M.datos.avisoU ? D.panorama?.regiones?.[f.id] : null;
     tipMapa(e.point, f.properties.nombre, c.tipo ? `${c.n}: ${textoValor(valorUnidad(f.id), c) || "ninguno"}${ra?.aviso_lluvia_desde ? `, desde el ${fecha(ra.aviso_lluvia_desde)}` : ""}` : "Haz clic para ver su ficha");
   });
   mapa.on("mouseleave", `${nivel}-relleno`, () => {
@@ -548,12 +549,13 @@ async function pintarFicha(u, lugar){
   const vsN = P?.lluvia_vs_normal?.[idProv];
   const ola = d.oleaje?.valores?.[idReg];
 
-  // Avisos que tocan a esta región, según las zonas que nombra el texto
-  const avisos = (D.avisos?.avisos || []).filter(a => a.regiones?.includes(d.claveRegion[idReg]) || a.zonas?.includes(rj?.z));
+  // Avisos que alcanzan a este lugar, con el nivel que el SENAMHI le asigna (lista oficial de distritos)
+  const avisos = avisosEn(u.id, d.claveRegion[idReg], rj?.z);
+  const aquiTxt = u.nivel === "distrito" ? "este distrito" : u.nivel === "provincia" ? "distritos de esta provincia" : "distritos de esta región";
 
   // Lectura en una frase, armada con los datos
   const frases = [];
-  if (avisos.length){ const rojos = avisos.filter(a => a.nivel === "ROJO").length; frases.push(`${avisos.length} ${avisos.length > 1 ? "avisos del SENAMHI tocan" : "aviso del SENAMHI toca"} esta zona${rojos ? `, ${rojos} en rojo` : ""}.`); }
+  if (avisos.length){ const rojos = avisos.filter(a => a.nivel_aqui === "ROJO").length; frases.push(`${avisos.length} ${avisos.length > 1 ? "avisos del SENAMHI alcanzan" : "aviso del SENAMHI alcanza"} ${aquiTxt}${rojos ? `, ${rojos} en nivel rojo aquí` : ""}.`); }
   if (inc >= 10) frases.push(`Hay ${inc} focos de calor en los últimos 7 días.`);
   const rs = d.riesgo?.valores?.[u.id];
   // En región o provincia el riesgo es el de su peor distrito: se dice cuántos hay
@@ -599,20 +601,21 @@ async function pintarFicha(u, lugar){
     </div>
 
     ${fichaEstado(u)}
-    ${avisos.length ? `<section class="f-sec"><h3>${dibujo("aviso")} Avisos del SENAMHI</h3>${avisos.slice(0, 5).map(a => `<div class="f-aviso"><span class="chip ${NIVEL_AVISO[a.nivel]}">${esc(a.nivel)}</span> <a href="${esc(a.enlace)}" target="_blank" rel="noopener">${esc(a.titulo.charAt(0) + a.titulo.slice(1).toLowerCase())}</a><small>${fecha(a.inicio)} a ${fecha(a.fin)}</small></div>`).join("")}<p class="f-fuente">Según las zonas que nombra el aviso; el área exacta está en el detalle oficial.</p></section>` : ""}
+    ${avisos.length ? `<section class="f-sec"><h3>${dibujo("aviso")} Avisos del SENAMHI</h3>${avisos.slice(0, 8).map(a => `<div class="f-aviso">${chipAviso(a.nivel_aqui)} <a href="${esc(a.enlace)}" target="_blank" rel="noopener">${esc(a.titulo.charAt(0) + a.titulo.slice(1).toLowerCase())}</a><small>${fecha(a.inicio)} a ${fecha(a.fin)}</small></div>`).join("")}<p class="f-fuente">${avisos.every(a => a.distritos_oficiales) ? `Nivel que el SENAMHI asigna a ${aquiTxt}${u.nivel === "distrito" ? "" : " (el más alto)"}, según su lista oficial de distritos por aviso.` : "Algún aviso se leyó solo por su texto: su nivel es el del aviso completo."} SENAMHI, avisos meteorológicos; consultado el ${fechaHoraAbs(D.avisos.leido)}</p>${notaAvisosAtraso()}</section>` : `<section class="f-sec"><h3>${dibujo("aviso")} Avisos del SENAMHI</h3>${notaAvisosAtraso() || `<p class="f-txt">Ningún aviso vigente o por empezar alcanza ${aquiTxt}. <span class="f-fuente">SENAMHI; consultado el ${fechaHoraAbs(D.avisos?.leido)}</span></p>`}</section>`}
 
     <section class="f-sec">
       <h3>${dibujo("ojo")} Ahora</h3>
       <dl class="f-grid">
         ${rj?.c ? `<div><dt>Mar frente a la costa</dt><dd>${tsm === null ? "sin dato" : sg(tsm) + " °C"}</dd>${chipAtencion(naMar)}</div>` : ""}
         <div><dt>Focos de calor, 7 días</dt><dd>${inc}</dd>${chipAtencion(naInc)}</div>
-        ${M.datos.dengue && u.nivel !== "provincia" ? (x => `<div><dt>Dengue en ${D.dengue?.anio || "el año"}</dt><dd>${x ? entero(x.casos) + " casos" : "Sin casos notificados"}</dd><small>${x ? `${String(x.incidencia).replace(".", ",")} por 100 mil hab.; ${entero(x.fallecidos)} fallecidos. ` : ""}CDC Perú, corte del ${fecha(M.datos.dengue.corte)}</small></div>`)(M.datos.dengue.valores?.[u.id]) : ""}
+        ${M.datos.dengue && u.nivel !== "provincia" ? (x => `<div><dt>Dengue en ${D.dengue?.anio || "el año"}</dt><dd>${x ? entero(x.casos) + (x.casos === 1 ? " caso" : " casos") : "Sin casos notificados"}</dd><small>${x ? `${String(x.incidencia).replace(".", ",")} por 100 mil hab.; ${(n => n === 1 ? "1 fallecido" : entero(n) + " fallecidos")(x.fallecidos_total ?? x.fallecidos ?? 0)} (por dengue o en investigación). ` : ""}CDC Perú, corte del ${fecha(M.datos.dengue.corte)}</small></div>`)(M.datos.dengue.valores?.[u.id]) : ""}
         <div><dt>Días con más de 20 mm en algún punto, próximos 16 (modelo)</dt><dd>${ll ? ll.dias_fuertes : "sin dato"}</dd>${chipAtencion(naLl)}</div>
-        ${ll?.ult30 !== undefined ? `<div><dt>Lluvia, últimos 30 días</dt><dd>${Math.round(ll.ult30)} mm</dd><small>Estimación de modelos</small></div>` : ""}
-        ${ll?.tmax7 !== undefined ? `<div><dt>Temperatura máxima, 7 días</dt><dd>${String(ll.tmax7).replace(".", ",")} °C</dd><small>Mínima ${String(ll.tmin7).replace(".", ",")} °C</small></div>` : ""}
+        ${ll?.ult30 !== undefined ? `<div><dt>Lluvia, últimos 30 días</dt><dd>${Math.round(ll.ult30)} mm</dd><small>Estimación de modelos (Open-Meteo) en un punto de la provincia; no es una medición de estación</small></div>` : ""}
+        ${ll?.tmax7 !== undefined ? `<div><dt>Temperatura máxima media, 7 días</dt><dd>${String(ll.tmax7).replace(".", ",")} °C</dd><small>Mínima media ${String(ll.tmin7).replace(".", ",")} °C. Promedio de modelos (Open-Meteo) en puntos de la provincia</small></div>` : ""}
         ${ola ? `<div><dt>Ola máxima, 7 días</dt><dd>${String(ola.max).replace(".", ",")} m</dd><small><a href="https://www.dhn.mil.pe/portal/" target="_blank" rel="noopener">Avisos oficiales: DHN</a></small></div>` : ""}
       </dl>
-      <p class="f-nota">Los niveles siguen reglas fijas (pasa el cursor sobre cada uno); no son pronósticos. ${u.nivel === "distrito" ? "La lluvia es de su provincia; el mar, de su región." : ""}</p>
+      <p class="f-nota">Los niveles siguen reglas fijas (pasa el cursor sobre cada uno); no son pronósticos. ${u.nivel === "distrito" ? "La lluvia y la temperatura son de su provincia; el mar y la ola, de su región." : ""}</p>
+      <p class="f-fuente">Fuentes: mar, cálculo ENSO Perú con NOAA OISST v2.1 (media de 7 días en la franja costera de la región${D.estado?.indices?.n12?.fecha ? `, dato del ${fecha(D.estado.indices.n12.fecha)}` : ""}); focos de calor, ${esc(d.incendios?.fuente || "NASA FIRMS")}${d.incendios?.hasta ? `, 7 días hasta el ${fecha(d.incendios.hasta)}` : ""}; lluvia y temperatura, Open-Meteo (combinación de modelos)${d.lluvia?.emitido ? `, consultado el ${fechaHoraAbs(d.lluvia.emitido)}` : ""}${ola ? "; ola, Open-Meteo Marine (modelo), un punto por región" : ""}.</p>
     </section>
 
     <section class="f-sec">
@@ -642,7 +645,7 @@ async function pintarFicha(u, lugar){
         <tr><td>Establecimientos de salud</td><td>${entero(rs.eess)}</td><td>${entero(rs.inu.eess)}</td><td>${entero(rs.mm.eess)}</td></tr>
         <tr><td>Vías (km)</td><td>${entero(Math.round(rs.vias))}</td><td>${entero(Math.round(rs.inu.vias))}</td><td>${entero(Math.round(rs.mm.vias))}</td></tr>
         <tr><td>Superficie agrícola (ha)</td><td>${entero(rs.agri)}</td><td>${entero(rs.inu.agri)}</td><td>${entero(rs.mm.agri)}</td></tr></table></div>
-      <p class="f-fuente">Población: ${pob2025(u) ? `${entero(pob2025(u))} (censo 2025); ` : ""}${entero(rs.pob)} (censo 2017). CENEPRED, escenario de riesgo ante El Niño (SIGRID).${rs.distritos ? ` Suma de ${rs.distritos} distritos.` : ""}</p>
+      <p class="f-fuente">Población: ${pob2025(u) ? `${entero(pob2025(u))} (INEI, Censos Nacionales 2025, población total); ` : ""}${entero(rs.pob)} (INEI, Censo 2017, usada por el CENEPRED en su escenario). CENEPRED, escenario de riesgo ante El Niño (SIGRID).${rs.distritos ? ` Suma de ${rs.distritos} distritos.` : ""}</p>
       ${Object.keys(porTipo).length ? `<div class="f-lugares">${Object.keys(ICONOS).map(k => porTipo[k] ? `<span>${iconoHTML(k, 16)} ${porTipo[k]} ${ICONOS[k].nombre.toLowerCase()}${porTipo[k] > 1 ? "s" : ""}</span>` : "").join("")}</div>
         ${conNombre.length ? `<ul class="f-lista">${conNombre.map(f => `<li><a href="#" onclick="volarA(${f.geometry.coordinates[0]},${f.geometry.coordinates[1]});return false">${iconoHTML(f.properties.tipo, 14)} ${esc(f.properties.nombre)}</a></li>`).join("")}</ul>` : ""}
         <p class="f-fuente">Lugares de OpenStreetMap, inventario colaborativo; los oficiales son de la ANA y del INAIGEM.</p>` : ""}
@@ -674,21 +677,24 @@ function fichaEstado(u){
   if (!xs.length) return "";
   const n = f => xs.filter(f).length, uno = u.nivel === "distrito" ? xs[0] : null;
   const filas = [];
+  // Cada dato con su fuente y la fecha de su última lectura; si la lectura está atrasada, se dice
+  const src = (nombre, bloque) => { const b = D.oficial?.[bloque]; return nombre + (b?.leido ? ` · ${b.atrasado ? "lectura atrasada, " : "leído el "}${fecha(b.leido.slice(0, 10))}` : ""); };
+  const coenTxt = D.oficial?.coen?.atrasado && D.oficial.coen.leido ? `Emergencias registradas en los 7 días previos al ${fecha(D.oficial.coen.leido.slice(0, 10))}` : "Emergencias registradas, 7 días";
   if (uno){
-    if (uno.esc) filas.push(["Riesgo por la lluvia de estos días", chipNivel({ MA: "Muy alto", A: "Alto", M: "Medio" }[uno.esc]), "CENEPRED"]);
-    if (uno.queb) filas.push(["Posible activación de quebradas", `Nivel ${uno.queb}`, "SENAMHI"]);
-    if (uno.dee) filas.push(["Estado de emergencia", uno.dee.map(d => `${esc(d.ds)} hasta el ${fecha(d.fin)}`).join("; "), "PCM"]);
-    if (uno.prep) filas.push(["Preparación del distrito", `${{ critico: "Crítica", parcial: "Parcial", adecuado: "Adecuada", sin_informacion: "Sin información" }[uno.prep.nivel] || esc(uno.prep.nivel)}${uno.prep.brigadas ? `, ${uno.prep.brigadas} brigada${uno.prep.brigadas > 1 ? "s" : ""}` : ""}${uno.prep.almacen === false ? ", sin almacén" : ""}`, "Geoperú"]);
-    if (uno.coen) filas.push(["Emergencias registradas, 7 días", uno.coen, "INDECI"]);
-    if (uno.agua) filas.push(["Cortes de agua en curso", `${uno.agua.cortes}, ${entero(uno.agua.conexiones)} conexiones`, "SUNASS"]);
+    if (uno.esc) filas.push(["Riesgo por la lluvia de estos días", chipNivel({ MA: "Muy alto", A: "Alto", M: "Medio" }[uno.esc]), src("CENEPRED", "escenario")]);
+    if (uno.queb) filas.push(["Posible activación de quebradas", `Nivel ${uno.queb}`, src("SENAMHI", "quebradas")]);
+    if (uno.dee) filas.push(["Estado de emergencia", uno.dee.map(d => `${esc(d.ds)} hasta el ${fecha(d.fin)}`).join("; "), src("PCM", "emergencia")]);
+    if (uno.prep) filas.push(["Preparación del distrito", `${{ critico: "Crítica", parcial: "Parcial", adecuado: "Adecuada", sin_informacion: "Sin información" }[uno.prep.nivel] || esc(uno.prep.nivel)}${uno.prep.brigadas ? `, ${uno.prep.brigadas} brigada${uno.prep.brigadas > 1 ? "s" : ""}` : ""}${uno.prep.almacen === false ? ", sin almacén" : ""}`, src("Geoperú", "preparacion")]);
+    if (uno.coen) filas.push([coenTxt, uno.coen, src("INDECI", "coen")]);
+    if (uno.agua) filas.push(["Cortes de agua en curso", `${uno.agua.cortes}, ${entero(uno.agua.conexiones)} conexiones`, src("SUNASS", "agua")]);
   } else {
     const t = (k, n2, src) => { if (n2) filas.push([k, `${n2} distrito${n2 > 1 ? "s" : ""}`, src]); };
-    t("Distritos en riesgo muy alto o alto por la lluvia de estos días", n(x => x.esc === "MA" || x.esc === "A"), "CENEPRED");
-    t("Con posible activación de quebradas", n(x => x.queb), "SENAMHI");
-    t("En estado de emergencia", n(x => x.dee), "PCM");
-    t("Con preparación crítica", n(x => x.prep?.nivel === "critico"), "Geoperú");
+    t("Distritos en riesgo muy alto o alto por la lluvia de estos días", n(x => x.esc === "MA" || x.esc === "A"), src("CENEPRED", "escenario"));
+    t("Con posible activación de quebradas", n(x => x.queb), src("SENAMHI", "quebradas"));
+    t("En estado de emergencia", n(x => x.dee), src("PCM", "emergencia"));
+    t("Con preparación crítica", n(x => x.prep?.nivel === "critico"), src("Geoperú", "preparacion"));
     const em = xs.reduce((a, x) => a + (x.coen || 0), 0);
-    if (em) filas.push(["Emergencias registradas, 7 días", em, "INDECI"]);
+    if (em) filas.push([coenTxt, em, src("INDECI", "coen")]);
   }
   if (!filas.length) return "";
   return `<section class="f-sec f-estado"><h3>${dibujo("mano")} Lo que reporta el Estado hoy</h3>

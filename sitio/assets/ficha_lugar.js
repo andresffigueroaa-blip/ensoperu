@@ -81,7 +81,7 @@ async function pintarFichaLugar(f){
   const rioCerca = (d.rios?.rios || []).map(r => ({ r, km: kmEntre(c, [r.lon, r.lat]) })).sort((a, b) => a.km - b.km)[0];
   const rs = d.riesgo?.valores?.[p.distrito];
   const rj = D.regiones.regiones[d.claveRegion[idReg]];
-  const avisos = (D.avisos?.avisos || []).filter(a => a.zonas?.includes(rj?.z) || a.regiones?.includes(d.claveRegion[idReg]));
+  const avisos = avisosEn(p.distrito, d.claveRegion[idReg], rj?.z);
   const est = (d.estudios?.estudios || []).filter(s => (TEMAS_LUGAR[p.tipo] || []).some(t => s.temas?.includes(t))
     && s.lugares.some(l => ["Peru", rj?.nombre, d.claveRegion[idReg], p.distrito, idProv].includes(l)));
   const enfenTema = { embalse: "embalses", presa: "embalses", estacion: null }[p.tipo];
@@ -117,7 +117,7 @@ async function pintarFichaLugar(f){
         <div><dt>Focos de calor a menos de 25 km, 7 días</dt><dd>${focos.length}</dd></div>
         <div><dt>Riesgo por inundación del distrito</dt><dd class="dd-chip">${rs?.inu?.riesgo ? chipNivel(rs.inu.riesgo) : "–"}</dd></div>
         <div><dt>Riesgo por movimientos en masa</dt><dd class="dd-chip">${rs?.mm?.riesgo ? chipNivel(rs.mm.riesgo) : "–"}</dd></div>
-        <div><dt>Avisos del SENAMHI en su zona</dt><dd>${avisos.length}</dd></div>
+        <div><dt>Avisos del SENAMHI en su distrito</dt><dd>${avisosAtraso() > 1.5 ? "Sin lectura reciente" : avisos.length ? avisos.length + " · " + chipAviso(avisos[0].nivel_aqui) : "Ninguno"}</dd></div>
       </dl>
       ${rioCerca && rioCerca.km <= 60 ? `<div class="rank-f" onclick="pintarFichaRio('${rioCerca.r.id}')"><span>${dibujo("rio")} <b>Río ${esc(rioCerca.r.nombre)}</b> <small>a ${Math.round(rioCerca.km)} km, ${esc(rioCerca.r.lugar)}</small></span><span>${chipNivel(rioCerca.r.nivel)}</span></div>` : ""}
       ${otros.length ? `<h4>Cerca de aquí</h4><ul class="f-lista">${otros.map(o => `<li><a href="#" onclick="abrirLugarIdx(${d.lugares.features.indexOf(o.x)});return false">${iconoHTML(o.x.properties.tipo, 14)} ${esc(o.x.properties.nombre)}</a></li>`).join("")}</ul>` : ""}

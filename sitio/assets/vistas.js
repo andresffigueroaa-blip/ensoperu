@@ -121,7 +121,7 @@ function pintarPortada(){
   const A = D.avisos?.avisos || [];
   const atraso = horasAvisos !== null && horasAvisos > 36
     ? `<b>Lectura atrasada: última del ${fecha(D.avisos.leido.slice(0, 10))}. Puede haber avisos nuevos.</b> ` : "";
-  $("#avisos-sub").innerHTML = `${atraso}Vigentes o por empezar, de mayor a menor nivel. <a href="${esc(D.avisos?.url || "https://www.senamhi.gob.pe/?p=aviso-meteorologico")}" target="_blank" rel="noopener">Ver en el SENAMHI</a>`;
+  $("#avisos-sub").innerHTML = `${atraso}Vigentes o por empezar, de mayor a menor nivel. <a href="${esc(D.avisos?.url || "https://observatorio.senamhi.gob.pe/avisos/avisos-meteorologicos")}" target="_blank" rel="noopener">Ver en el SENAMHI</a>`;
   $("#avisos").innerHTML = A.map(a => `<article class="aviso ${NIVEL_AVISO[a.nivel]}">
     <div class="aviso-top"><span class="chip ${NIVEL_AVISO[a.nivel]}">${esc(a.nivel)}</span><span>N° ${a.numero} · ${fecha(a.inicio)} a ${fecha(a.fin)}</span></div>
     <h3>${esc(oracion(a.titulo))}</h3>
