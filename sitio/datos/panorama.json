@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/productos/panorama.py. No editar a mano.",
-  "generado": "2026-12-29T17:00:25Z",
+  "generado": "2026-12-29T17:06:35Z",
   "fecha": "2026-12-29",
   "lectura": [
     {
@@ -28,9 +28,9 @@
       "url": "https://open-meteo.com/en/docs"
     },
     {
-      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 15, entre ellos Chancay-Lambayeque, Vilcanota, Piura, La Leche; es orientativo. En la última lectura, 4 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
+      "t": "Ríos: el modelo global GloFAS pronostica caudales por encima de su percentil 90 anual (1984-2023) en 16, entre ellos Chancay-Lambayeque, Piura, La Leche, Ilave; es orientativo. En la última lectura, 4 estaciones de la ANA y el SENAMHI están sobre su umbral de crecida.",
       "fuente": "GloFAS (Copernicus) vía Open-Meteo; lecturas de la ANA y el SENAMHI",
-      "fecha": "2026-12-29T17:00:25Z",
+      "fecha": "2026-12-29T17:06:35Z",
       "url": "https://www.globalfloods.eu/"
     },
     {
@@ -143,7 +143,9 @@
       "lluvia16": 54.3,
       "spi3": null,
       "estacional": -12,
-      "rios_altos": []
+      "rios_altos": [
+        "Tambo"
+      ]
     },
     "05": {
       "nombre": "Ayacucho",
@@ -385,8 +387,7 @@
       "estacional": 106,
       "rios_altos": [
         "Pativilca",
-        "Rímac",
-        "Lurín"
+        "Rímac"
       ]
     },
     "16": {
@@ -519,7 +520,9 @@
       "lluvia16": 248.2,
       "spi3": -1.01,
       "estacional": -49,
-      "rios_altos": []
+      "rios_altos": [
+        "Ilave"
+      ]
     },
     "22": {
       "nombre": "San Martín",
@@ -1881,22 +1884,10 @@
       "lugar": "Racarrumi",
       "region": "14",
       "hoy": 109.92,
-      "pico": 294.8,
-      "fecha_pico": "2027-01-06",
+      "pico": 275.69,
+      "fecha_pico": "2027-01-07",
       "p90": 103.0,
       "p99": 217.3,
-      "nivel": "muy alto"
-    },
-    {
-      "id": "vilcanota",
-      "nombre": "Vilcanota",
-      "lugar": "Pisac",
-      "region": "08",
-      "hoy": 103.71,
-      "pico": 330.48,
-      "fecha_pico": "2027-01-12",
-      "p90": 254.9,
-      "p99": 330.1,
       "nivel": "muy alto"
     },
     {
@@ -1905,7 +1896,7 @@
       "lugar": "Puente Sánchez Cerro",
       "region": "20",
       "hoy": 742.02,
-      "pico": 1141.88,
+      "pico": 1090.44,
       "fecha_pico": "2027-01-04",
       "p90": 230.7,
       "p99": 1204.6,
@@ -1917,10 +1908,22 @@
       "lugar": "Puchaca",
       "region": "14",
       "hoy": 101.09,
-      "pico": 132.66,
+      "pico": 135.77,
       "fecha_pico": "2027-01-07",
       "p90": 39.7,
       "p99": 172.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "ilave",
+      "nombre": "Ilave",
+      "lugar": "Puente Ilave",
+      "region": "21",
+      "hoy": 4.11,
+      "pico": 245.04,
+      "fecha_pico": "2026-12-31",
+      "p90": 138.0,
+      "p99": 280.8,
       "nivel": "elevado"
     },
     {
@@ -1929,34 +1932,10 @@
       "lugar": "Batán",
       "region": "14",
       "hoy": 49.47,
-      "pico": 76.27,
-      "fecha_pico": "2027-01-07",
+      "pico": 79.54,
+      "fecha_pico": "2027-01-10",
       "p90": 45.1,
       "p99": 111.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "pativilca",
-      "nombre": "Pativilca",
-      "lugar": "Yanapampa",
-      "region": "15",
-      "hoy": 94.5,
-      "pico": 328.58,
-      "fecha_pico": "2027-01-12",
-      "p90": 197.2,
-      "p99": 363.9,
-      "nivel": "elevado"
-    },
-    {
-      "id": "rimac",
-      "nombre": "Rímac",
-      "lugar": "Chosica",
-      "region": "15",
-      "hoy": 46.42,
-      "pico": 146.72,
-      "fecha_pico": "2027-01-12",
-      "p90": 89.2,
-      "p99": 152.9,
       "nivel": "elevado"
     },
     {
@@ -1965,34 +1944,10 @@
       "lugar": "El Tigre",
       "region": "24",
       "hoy": 740.31,
-      "pico": 934.41,
+      "pico": 1010.58,
       "fecha_pico": "2027-01-01",
       "p90": 591.9,
       "p99": 1409.6,
-      "nivel": "elevado"
-    },
-    {
-      "id": "santa",
-      "nombre": "Santa",
-      "lugar": "Condorcerro",
-      "region": "02",
-      "hoy": 380.07,
-      "pico": 804.96,
-      "fecha_pico": "2027-01-12",
-      "p90": 597.4,
-      "p99": 925.4,
-      "nivel": "elevado"
-    },
-    {
-      "id": "chira",
-      "nombre": "Chira",
-      "lugar": "Ardilla",
-      "region": "20",
-      "hoy": 980.75,
-      "pico": 1206.81,
-      "fecha_pico": "2027-01-06",
-      "p90": 932.2,
-      "p99": 2402.3,
       "nivel": "elevado"
     },
     {
@@ -2001,10 +1956,58 @@
       "lugar": "Huacapongo",
       "region": "13",
       "hoy": 46.75,
-      "pico": 52.83,
-      "fecha_pico": "2027-01-07",
+      "pico": 68.34,
+      "fecha_pico": "2026-12-30",
       "p90": 41.8,
       "p99": 74.5,
+      "nivel": "elevado"
+    },
+    {
+      "id": "chira",
+      "nombre": "Chira",
+      "lugar": "Ardilla",
+      "region": "20",
+      "hoy": 980.75,
+      "pico": 1317.26,
+      "fecha_pico": "2027-01-07",
+      "p90": 932.2,
+      "p99": 2402.3,
+      "nivel": "elevado"
+    },
+    {
+      "id": "tambo",
+      "nombre": "Tambo",
+      "lugar": "Chucarapi",
+      "region": "04",
+      "hoy": 20.88,
+      "pico": 141.23,
+      "fecha_pico": "2026-12-30",
+      "p90": 107.9,
+      "p99": 207.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "rimac",
+      "nombre": "Rímac",
+      "lugar": "Chosica",
+      "region": "15",
+      "hoy": 46.42,
+      "pico": 115.82,
+      "fecha_pico": "2027-01-12",
+      "p90": 89.2,
+      "p99": 152.9,
+      "nivel": "elevado"
+    },
+    {
+      "id": "pativilca",
+      "nombre": "Pativilca",
+      "lugar": "Yanapampa",
+      "region": "15",
+      "hoy": 94.5,
+      "pico": 246.93,
+      "fecha_pico": "2027-01-12",
+      "p90": 197.2,
+      "p99": 363.9,
       "nivel": "elevado"
     },
     {
@@ -2013,22 +2016,10 @@
       "lugar": "Quirihuac",
       "region": "13",
       "hoy": 52.95,
-      "pico": 69.63,
+      "pico": 70.12,
       "fecha_pico": "2027-01-09",
       "p90": 58.0,
       "p99": 109.1,
-      "nivel": "elevado"
-    },
-    {
-      "id": "maranon",
-      "nombre": "Marañón",
-      "lugar": "Borja",
-      "region": "16",
-      "hoy": 6179.16,
-      "pico": 9310.08,
-      "fecha_pico": "2027-01-09",
-      "p90": 7978.9,
-      "p99": 10913.4,
       "nivel": "elevado"
     },
     {
@@ -2037,22 +2028,46 @@
       "lugar": "Yurimaguas",
       "region": "16",
       "hoy": 4404.55,
-      "pico": 6150.77,
+      "pico": 6917.31,
       "fecha_pico": "2027-01-01",
       "p90": 5806.6,
       "p99": 7453.2,
       "nivel": "elevado"
     },
     {
-      "id": "lurin",
-      "nombre": "Lurín",
-      "lugar": "Antapucro",
-      "region": "15",
-      "hoy": 23.77,
-      "pico": 40.7,
+      "id": "maranon",
+      "nombre": "Marañón",
+      "lugar": "Borja",
+      "region": "16",
+      "hoy": 6179.16,
+      "pico": 9417.9,
+      "fecha_pico": "2027-01-04",
+      "p90": 7978.9,
+      "p99": 10913.4,
+      "nivel": "elevado"
+    },
+    {
+      "id": "santa",
+      "nombre": "Santa",
+      "lugar": "Condorcerro",
+      "region": "02",
+      "hoy": 380.07,
+      "pico": 671.0,
       "fecha_pico": "2027-01-12",
-      "p90": 40.3,
-      "p99": 64.9,
+      "p90": 597.4,
+      "p99": 925.4,
+      "nivel": "elevado"
+    },
+    {
+      "id": "vilcanota",
+      "nombre": "Vilcanota",
+      "lugar": "Pisac",
+      "region": "08",
+      "hoy": 103.71,
+      "pico": 262.0,
+      "fecha_pico": "2027-01-12",
+      "p90": 254.9,
+      "p99": 330.1,
       "nivel": "elevado"
     }
   ],
@@ -2171,7 +2186,7 @@
   "totales": {
     "avisos": 7,
     "rojos": 5,
-    "rios_altos": 15,
+    "rios_altos": 16,
     "focos": 203,
     "distritos_riesgo_alto": 766
   }

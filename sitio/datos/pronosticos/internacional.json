@@ -1,7 +1,9 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2026-12-29T11:16:24Z",
-  "fallas": [],
+  "actualizado": "2026-12-29T17:06:17Z",
+  "fallas": [
+    "ciifen"
+  ],
   "cpc": {
     "emitido": "2026-12-10",
     "estado": "El Niño Advisory",
@@ -519,18 +521,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-24",
-      "pc1": -0.68,
-      "pc2": 0.048,
-      "amplitud": 0.68
+      "fecha": "2026-12-25",
+      "pc1": -0.816,
+      "pc2": -0.169,
+      "amplitud": 0.83
     },
     "serie": [
-      {
-        "fecha": "2026-11-10",
-        "pc1": 0.383,
-        "pc2": 1.313,
-        "amplitud": 1.37
-      },
       {
         "fecha": "2026-11-11",
         "pc1": 0.544,
@@ -773,27 +769,33 @@
       },
       {
         "fecha": "2026-12-21",
-        "pc1": -0.256,
-        "pc2": 0.43,
-        "amplitud": 0.5
+        "pc1": -0.329,
+        "pc2": 0.362,
+        "amplitud": 0.49
       },
       {
         "fecha": "2026-12-22",
-        "pc1": -0.392,
-        "pc2": 0.34,
-        "amplitud": 0.52
+        "pc1": -0.458,
+        "pc2": 0.274,
+        "amplitud": 0.53
       },
       {
         "fecha": "2026-12-23",
-        "pc1": -0.568,
-        "pc2": 0.258,
-        "amplitud": 0.62
+        "pc1": -0.619,
+        "pc2": 0.195,
+        "amplitud": 0.65
       },
       {
         "fecha": "2026-12-24",
-        "pc1": -0.68,
-        "pc2": 0.048,
-        "amplitud": 0.68
+        "pc1": -0.721,
+        "pc2": 0.01,
+        "amplitud": 0.72
+      },
+      {
+        "fecha": "2026-12-25",
+        "pc1": -0.816,
+        "pc2": -0.169,
+        "amplitud": 0.83
       }
     ],
     "activa": false,
@@ -860,7 +862,8 @@
       "titulo": "Boletin_oceano_octubre_2026",
       "fecha": "2026-12-22",
       "url": "https://ciifen.org/wp-content/uploads/2026/12/Boletin_oceano_octubre_2026.pdf"
-    }
+    },
+    "atrasado": true
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (November 2026)",
@@ -920,9 +923,9 @@
       "titulo": "Pronóstico de la MJO, ECMWF corregido",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/ECMF_BC.png",
-      "huella": "9edeedb629f3",
+      "huella": "66732b1a9ec8",
       "archivo": "mjo.png",
-      "fecha": "2026-12-28"
+      "fecha": "2026-12-29"
     },
     {
       "id": "gth",
