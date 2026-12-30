@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-30T00:44:05Z",
+  "actualizado": "2026-12-30T08:12:03Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -500,20 +500,6 @@
     "vigente": true,
     "escenarios": [
       {
-        "id": "1171",
-        "inicio_vigencia": "2026-12-27 00:00:24",
-        "fin_vigencia": "2026-12-29 23:59:24",
-        "ambito": "COSTA NORTE Y SIERRA",
-        "distritos": 292
-      },
-      {
-        "id": "1172",
-        "inicio_vigencia": "2026-12-28 00:00:19",
-        "fin_vigencia": "2026-12-29 23:59:19",
-        "ambito": "COSTA NORTE Y SIERRA",
-        "distritos": 449
-      },
-      {
         "id": "1173",
         "inicio_vigencia": "2026-12-29 00:00:21",
         "fin_vigencia": "2026-12-31 23:59:21",
@@ -526,2606 +512,40 @@
         "fin_vigencia": "2027-01-01 23:59:40",
         "ambito": "SELVA",
         "distritos": 137
+      },
+      {
+        "id": "1175",
+        "inicio_vigencia": "2026-12-30 00:00:09",
+        "fin_vigencia": "2027-01-01 23:59:09",
+        "ambito": "COSTA NORTE Y CENTRO Y LA SIERRA",
+        "distritos": 376
+      },
+      {
+        "id": "1176",
+        "inicio_vigencia": "2026-12-30 00:00:44",
+        "fin_vigencia": "2027-01-01 23:59:44",
+        "ambito": "COSTA NORTE Y CENTRO Y LA SIERRA",
+        "distritos": 396
       }
     ],
     "resumen": {
       "MA": {
-        "distritos": 223,
-        "poblacion": 1342965,
-        "vivienda": 379229
+        "distritos": 225,
+        "poblacion": 1604656,
+        "vivienda": 452112
       },
       "A": {
-        "distritos": 245,
-        "poblacion": 2916503,
-        "vivienda": 780840
+        "distritos": 204,
+        "poblacion": 2506944,
+        "vivienda": 648194
       },
       "M": {
-        "distritos": 121,
-        "poblacion": 2755277,
-        "vivienda": 686024
+        "distritos": 114,
+        "poblacion": 2679258,
+        "vivienda": 659250
       }
     },
     "distritos": {
-      "020105": {
-        "nivel": "A",
-        "poblacion": 76088,
-        "vivienda": 19637,
-        "escenario": "1171"
-      },
-      "020106": {
-        "nivel": "A",
-        "poblacion": 4781,
-        "vivienda": 1340,
-        "escenario": "1171"
-      },
-      "020112": {
-        "nivel": "A",
-        "poblacion": 6338,
-        "vivienda": 1775,
-        "escenario": "1171"
-      },
-      "020601": {
-        "nivel": "A",
-        "poblacion": 15122,
-        "vivienda": 4183,
-        "escenario": "1171"
-      },
-      "020602": {
-        "nivel": "A",
-        "poblacion": 2472,
-        "vivienda": 723,
-        "escenario": "1171"
-      },
-      "020603": {
-        "nivel": "MA",
-        "poblacion": 1431,
-        "vivienda": 479,
-        "escenario": "1171"
-      },
-      "020604": {
-        "nivel": "A",
-        "poblacion": 2365,
-        "vivienda": 728,
-        "escenario": "1171"
-      },
-      "020605": {
-        "nivel": "A",
-        "poblacion": 1469,
-        "vivienda": 465,
-        "escenario": "1171"
-      },
-      "020606": {
-        "nivel": "MA",
-        "poblacion": 9478,
-        "vivienda": 2651,
-        "escenario": "1171"
-      },
-      "020607": {
-        "nivel": "MA",
-        "poblacion": 1381,
-        "vivienda": 423,
-        "escenario": "1171"
-      },
-      "020608": {
-        "nivel": "MA",
-        "poblacion": 2350,
-        "vivienda": 695,
-        "escenario": "1171"
-      },
-      "020609": {
-        "nivel": "MA",
-        "poblacion": 2789,
-        "vivienda": 904,
-        "escenario": "1171"
-      },
-      "020610": {
-        "nivel": "A",
-        "poblacion": 3335,
-        "vivienda": 925,
-        "escenario": "1171"
-      },
-      "020611": {
-        "nivel": "A",
-        "poblacion": 2992,
-        "vivienda": 827,
-        "escenario": "1171"
-      },
-      "020901": {
-        "nivel": "MA",
-        "poblacion": 1677,
-        "vivienda": 471,
-        "escenario": "1171"
-      },
-      "020902": {
-        "nivel": "MA",
-        "poblacion": 379,
-        "vivienda": 123,
-        "escenario": "1171"
-      },
-      "020903": {
-        "nivel": "MA",
-        "poblacion": 445,
-        "vivienda": 122,
-        "escenario": "1171"
-      },
-      "020904": {
-        "nivel": "MA",
-        "poblacion": 2678,
-        "vivienda": 652,
-        "escenario": "1171"
-      },
-      "020905": {
-        "nivel": "A",
-        "poblacion": 1026,
-        "vivienda": 306,
-        "escenario": "1171"
-      },
-      "020906": {
-        "nivel": "A",
-        "poblacion": 634,
-        "vivienda": 216,
-        "escenario": "1171"
-      },
-      "020907": {
-        "nivel": "A",
-        "poblacion": 693,
-        "vivienda": 135,
-        "escenario": "1171"
-      },
-      "021201": {
-        "nivel": "A",
-        "poblacion": 24128,
-        "vivienda": 6449,
-        "escenario": "1171"
-      },
-      "021202": {
-        "nivel": "A",
-        "poblacion": 960,
-        "vivienda": 328,
-        "escenario": "1171"
-      },
-      "021203": {
-        "nivel": "MA",
-        "poblacion": 1344,
-        "vivienda": 364,
-        "escenario": "1171"
-      },
-      "021204": {
-        "nivel": "A",
-        "poblacion": 1614,
-        "vivienda": 635,
-        "escenario": "1171"
-      },
-      "021205": {
-        "nivel": "A",
-        "poblacion": 1849,
-        "vivienda": 553,
-        "escenario": "1171"
-      },
-      "021207": {
-        "nivel": "MA",
-        "poblacion": 6371,
-        "vivienda": 1808,
-        "escenario": "1171"
-      },
-      "021208": {
-        "nivel": "MA",
-        "poblacion": 4229,
-        "vivienda": 1222,
-        "escenario": "1171"
-      },
-      "021210": {
-        "nivel": "MA",
-        "poblacion": 1980,
-        "vivienda": 564,
-        "escenario": "1171"
-      },
-      "021501": {
-        "nivel": "M",
-        "poblacion": 2445,
-        "vivienda": 658,
-        "escenario": "1171"
-      },
-      "021502": {
-        "nivel": "A",
-        "poblacion": 986,
-        "vivienda": 272,
-        "escenario": "1171"
-      },
-      "021503": {
-        "nivel": "MA",
-        "poblacion": 7391,
-        "vivienda": 1782,
-        "escenario": "1171"
-      },
-      "021504": {
-        "nivel": "A",
-        "poblacion": 523,
-        "vivienda": 147,
-        "escenario": "1171"
-      },
-      "021505": {
-        "nivel": "A",
-        "poblacion": 1001,
-        "vivienda": 285,
-        "escenario": "1171"
-      },
-      "021506": {
-        "nivel": "MA",
-        "poblacion": 505,
-        "vivienda": 155,
-        "escenario": "1171"
-      },
-      "021507": {
-        "nivel": "MA",
-        "poblacion": 597,
-        "vivienda": 155,
-        "escenario": "1171"
-      },
-      "021508": {
-        "nivel": "MA",
-        "poblacion": 2364,
-        "vivienda": 676,
-        "escenario": "1171"
-      },
-      "021509": {
-        "nivel": "MA",
-        "poblacion": 3980,
-        "vivienda": 1196,
-        "escenario": "1171"
-      },
-      "021510": {
-        "nivel": "A",
-        "poblacion": 1026,
-        "vivienda": 305,
-        "escenario": "1171"
-      },
-      "021511": {
-        "nivel": "MA",
-        "poblacion": 2673,
-        "vivienda": 774,
-        "escenario": "1171"
-      },
-      "021804": {
-        "nivel": "MA",
-        "poblacion": 3125,
-        "vivienda": 975,
-        "escenario": "1171"
-      },
-      "022001": {
-        "nivel": "MA",
-        "poblacion": 20070,
-        "vivienda": 5495,
-        "escenario": "1171"
-      },
-      "022002": {
-        "nivel": "A",
-        "poblacion": 1674,
-        "vivienda": 470,
-        "escenario": "1171"
-      },
-      "022003": {
-        "nivel": "A",
-        "poblacion": 6336,
-        "vivienda": 1976,
-        "escenario": "1171"
-      },
-      "022004": {
-        "nivel": "A",
-        "poblacion": 1343,
-        "vivienda": 372,
-        "escenario": "1171"
-      },
-      "022006": {
-        "nivel": "MA",
-        "poblacion": 2657,
-        "vivienda": 761,
-        "escenario": "1171"
-      },
-      "022007": {
-        "nivel": "A",
-        "poblacion": 1840,
-        "vivienda": 493,
-        "escenario": "1171"
-      },
-      "030210": {
-        "nivel": "MA",
-        "poblacion": 2199,
-        "vivienda": 714,
-        "escenario": "1171"
-      },
-      "030301": {
-        "nivel": "MA",
-        "poblacion": 2776,
-        "vivienda": 994,
-        "escenario": "1171"
-      },
-      "030304": {
-        "nivel": "MA",
-        "poblacion": 1711,
-        "vivienda": 662,
-        "escenario": "1171"
-      },
-      "030305": {
-        "nivel": "MA",
-        "poblacion": 2268,
-        "vivienda": 740,
-        "escenario": "1171"
-      },
-      "030403": {
-        "nivel": "A",
-        "poblacion": 929,
-        "vivienda": 357,
-        "escenario": "1171"
-      },
-      "030406": {
-        "nivel": "MA",
-        "poblacion": 2570,
-        "vivienda": 818,
-        "escenario": "1171"
-      },
-      "030412": {
-        "nivel": "MA",
-        "poblacion": 1107,
-        "vivienda": 409,
-        "escenario": "1171"
-      },
-      "040404": {
-        "nivel": "MA",
-        "poblacion": 1646,
-        "vivienda": 492,
-        "escenario": "1171"
-      },
-      "040406": {
-        "nivel": "MA",
-        "poblacion": 702,
-        "vivienda": 297,
-        "escenario": "1171"
-      },
-      "040409": {
-        "nivel": "A",
-        "poblacion": 8177,
-        "vivienda": 1978,
-        "escenario": "1171"
-      },
-      "040504": {
-        "nivel": "A",
-        "poblacion": 1458,
-        "vivienda": 614,
-        "escenario": "1171"
-      },
-      "040505": {
-        "nivel": "MA",
-        "poblacion": 3697,
-        "vivienda": 777,
-        "escenario": "1171"
-      },
-      "040514": {
-        "nivel": "MA",
-        "poblacion": 886,
-        "vivienda": 328,
-        "escenario": "1171"
-      },
-      "040515": {
-        "nivel": "A",
-        "poblacion": 669,
-        "vivienda": 247,
-        "escenario": "1171"
-      },
-      "040517": {
-        "nivel": "MA",
-        "poblacion": 1441,
-        "vivienda": 607,
-        "escenario": "1171"
-      },
-      "040603": {
-        "nivel": "MA",
-        "poblacion": 3212,
-        "vivienda": 731,
-        "escenario": "1171"
-      },
-      "040804": {
-        "nivel": "MA",
-        "poblacion": 1913,
-        "vivienda": 615,
-        "escenario": "1171"
-      },
-      "040805": {
-        "nivel": "MA",
-        "poblacion": 1122,
-        "vivienda": 400,
-        "escenario": "1171"
-      },
-      "040806": {
-        "nivel": "MA",
-        "poblacion": 2342,
-        "vivienda": 759,
-        "escenario": "1171"
-      },
-      "050114": {
-        "nivel": "MA",
-        "poblacion": 13634,
-        "vivienda": 4117,
-        "escenario": "1171"
-      },
-      "050202": {
-        "nivel": "MA",
-        "poblacion": 8321,
-        "vivienda": 2733,
-        "escenario": "1171"
-      },
-      "050205": {
-        "nivel": "MA",
-        "poblacion": 4104,
-        "vivienda": 1294,
-        "escenario": "1171"
-      },
-      "050206": {
-        "nivel": "MA",
-        "poblacion": 3009,
-        "vivienda": 1200,
-        "escenario": "1171"
-      },
-      "050301": {
-        "nivel": "MA",
-        "poblacion": 3202,
-        "vivienda": 1002,
-        "escenario": "1171"
-      },
-      "050302": {
-        "nivel": "MA",
-        "poblacion": 1826,
-        "vivienda": 684,
-        "escenario": "1171"
-      },
-      "050303": {
-        "nivel": "MA",
-        "poblacion": 1313,
-        "vivienda": 500,
-        "escenario": "1171"
-      },
-      "050304": {
-        "nivel": "MA",
-        "poblacion": 2068,
-        "vivienda": 718,
-        "escenario": "1171"
-      },
-      "050601": {
-        "nivel": "A",
-        "poblacion": 13919,
-        "vivienda": 3852,
-        "escenario": "1171"
-      },
-      "050602": {
-        "nivel": "MA",
-        "poblacion": 2903,
-        "vivienda": 1597,
-        "escenario": "1171"
-      },
-      "050603": {
-        "nivel": "MA",
-        "poblacion": 2189,
-        "vivienda": 727,
-        "escenario": "1171"
-      },
-      "050604": {
-        "nivel": "MA",
-        "poblacion": 1681,
-        "vivienda": 599,
-        "escenario": "1171"
-      },
-      "050606": {
-        "nivel": "MA",
-        "poblacion": 2554,
-        "vivienda": 982,
-        "escenario": "1171"
-      },
-      "050611": {
-        "nivel": "A",
-        "poblacion": 2726,
-        "vivienda": 875,
-        "escenario": "1171"
-      },
-      "050618": {
-        "nivel": "A",
-        "poblacion": 927,
-        "vivienda": 356,
-        "escenario": "1171"
-      },
-      "050620": {
-        "nivel": "MA",
-        "poblacion": 796,
-        "vivienda": 385,
-        "escenario": "1171"
-      },
-      "050701": {
-        "nivel": "MA",
-        "poblacion": 13124,
-        "vivienda": 3456,
-        "escenario": "1171"
-      },
-      "050703": {
-        "nivel": "MA",
-        "poblacion": 1722,
-        "vivienda": 239,
-        "escenario": "1171"
-      },
-      "050704": {
-        "nivel": "A",
-        "poblacion": 630,
-        "vivienda": 249,
-        "escenario": "1171"
-      },
-      "050707": {
-        "nivel": "A",
-        "poblacion": 516,
-        "vivienda": 190,
-        "escenario": "1171"
-      },
-      "050708": {
-        "nivel": "A",
-        "poblacion": 1148,
-        "vivienda": 445,
-        "escenario": "1171"
-      },
-      "050806": {
-        "nivel": "MA",
-        "poblacion": 1453,
-        "vivienda": 303,
-        "escenario": "1171"
-      },
-      "050905": {
-        "nivel": "MA",
-        "poblacion": 374,
-        "vivienda": 152,
-        "escenario": "1171"
-      },
-      "050906": {
-        "nivel": "MA",
-        "poblacion": 1240,
-        "vivienda": 412,
-        "escenario": "1171"
-      },
-      "050908": {
-        "nivel": "MA",
-        "poblacion": 808,
-        "vivienda": 276,
-        "escenario": "1171"
-      },
-      "050911": {
-        "nivel": "MA",
-        "poblacion": 1025,
-        "vivienda": 343,
-        "escenario": "1171"
-      },
-      "051003": {
-        "nivel": "A",
-        "poblacion": 630,
-        "vivienda": 318,
-        "escenario": "1171"
-      },
-      "051011": {
-        "nivel": "MA",
-        "poblacion": 2616,
-        "vivienda": 772,
-        "escenario": "1171"
-      },
-      "051012": {
-        "nivel": "MA",
-        "poblacion": 2389,
-        "vivienda": 846,
-        "escenario": "1171"
-      },
-      "060101": {
-        "nivel": "A",
-        "poblacion": 218741,
-        "vivienda": 51111,
-        "escenario": "1171"
-      },
-      "060102": {
-        "nivel": "MA",
-        "poblacion": 7939,
-        "vivienda": 2377,
-        "escenario": "1171"
-      },
-      "060103": {
-        "nivel": "MA",
-        "poblacion": 3660,
-        "vivienda": 1023,
-        "escenario": "1171"
-      },
-      "060104": {
-        "nivel": "MA",
-        "poblacion": 6760,
-        "vivienda": 1839,
-        "escenario": "1171"
-      },
-      "060105": {
-        "nivel": "A",
-        "poblacion": 19175,
-        "vivienda": 5947,
-        "escenario": "1171"
-      },
-      "060106": {
-        "nivel": "MA",
-        "poblacion": 15020,
-        "vivienda": 4067,
-        "escenario": "1171"
-      },
-      "060107": {
-        "nivel": "MA",
-        "poblacion": 5639,
-        "vivienda": 1637,
-        "escenario": "1171"
-      },
-      "060108": {
-        "nivel": "A",
-        "poblacion": 46149,
-        "vivienda": 11922,
-        "escenario": "1171"
-      },
-      "060109": {
-        "nivel": "MA",
-        "poblacion": 8271,
-        "vivienda": 2393,
-        "escenario": "1171"
-      },
-      "060111": {
-        "nivel": "MA",
-        "poblacion": 9267,
-        "vivienda": 2731,
-        "escenario": "1172"
-      },
-      "060112": {
-        "nivel": "MA",
-        "poblacion": 4343,
-        "vivienda": 1273,
-        "escenario": "1171"
-      },
-      "060202": {
-        "nivel": "MA",
-        "poblacion": 23524,
-        "vivienda": 5771,
-        "escenario": "1171"
-      },
-      "060501": {
-        "nivel": "MA",
-        "poblacion": 7461,
-        "vivienda": 2181,
-        "escenario": "1171"
-      },
-      "060502": {
-        "nivel": "MA",
-        "poblacion": 2635,
-        "vivienda": 798,
-        "escenario": "1171"
-      },
-      "060503": {
-        "nivel": "MA",
-        "poblacion": 1338,
-        "vivienda": 440,
-        "escenario": "1172"
-      },
-      "060504": {
-        "nivel": "MA",
-        "poblacion": 2679,
-        "vivienda": 869,
-        "escenario": "1171"
-      },
-      "060505": {
-        "nivel": "MA",
-        "poblacion": 3399,
-        "vivienda": 1037,
-        "escenario": "1171"
-      },
-      "060506": {
-        "nivel": "MA",
-        "poblacion": 994,
-        "vivienda": 309,
-        "escenario": "1171"
-      },
-      "060507": {
-        "nivel": "MA",
-        "poblacion": 2461,
-        "vivienda": 874,
-        "escenario": "1171"
-      },
-      "060508": {
-        "nivel": "A",
-        "poblacion": 6726,
-        "vivienda": 2231,
-        "escenario": "1171"
-      },
-      "060703": {
-        "nivel": "A",
-        "poblacion": 15111,
-        "vivienda": 4223,
-        "escenario": "1171"
-      },
-      "061001": {
-        "nivel": "A",
-        "poblacion": 19870,
-        "vivienda": 5830,
-        "escenario": "1171"
-      },
-      "061101": {
-        "nivel": "MA",
-        "poblacion": 13432,
-        "vivienda": 4394,
-        "escenario": "1171"
-      },
-      "061102": {
-        "nivel": "MA",
-        "poblacion": 1319,
-        "vivienda": 462,
-        "escenario": "1172"
-      },
-      "061103": {
-        "nivel": "MA",
-        "poblacion": 4094,
-        "vivienda": 1306,
-        "escenario": "1171"
-      },
-      "061104": {
-        "nivel": "MA",
-        "poblacion": 2747,
-        "vivienda": 857,
-        "escenario": "1171"
-      },
-      "061105": {
-        "nivel": "MA",
-        "poblacion": 1627,
-        "vivienda": 543,
-        "escenario": "1171"
-      },
-      "061106": {
-        "nivel": "MA",
-        "poblacion": 2165,
-        "vivienda": 766,
-        "escenario": "1172"
-      },
-      "061107": {
-        "nivel": "MA",
-        "poblacion": 4481,
-        "vivienda": 1470,
-        "escenario": "1171"
-      },
-      "061108": {
-        "nivel": "MA",
-        "poblacion": 1290,
-        "vivienda": 461,
-        "escenario": "1171"
-      },
-      "061109": {
-        "nivel": "MA",
-        "poblacion": 3293,
-        "vivienda": 1094,
-        "escenario": "1171"
-      },
-      "061110": {
-        "nivel": "MA",
-        "poblacion": 2229,
-        "vivienda": 760,
-        "escenario": "1171"
-      },
-      "061111": {
-        "nivel": "A",
-        "poblacion": 3652,
-        "vivienda": 1183,
-        "escenario": "1171"
-      },
-      "061112": {
-        "nivel": "MA",
-        "poblacion": 2688,
-        "vivienda": 854,
-        "escenario": "1171"
-      },
-      "061113": {
-        "nivel": "MA",
-        "poblacion": 3026,
-        "vivienda": 954,
-        "escenario": "1171"
-      },
-      "061201": {
-        "nivel": "MA",
-        "poblacion": 12463,
-        "vivienda": 3842,
-        "escenario": "1171"
-      },
-      "061202": {
-        "nivel": "MA",
-        "poblacion": 4294,
-        "vivienda": 1306,
-        "escenario": "1171"
-      },
-      "061203": {
-        "nivel": "MA",
-        "poblacion": 958,
-        "vivienda": 327,
-        "escenario": "1171"
-      },
-      "061204": {
-        "nivel": "MA",
-        "poblacion": 3387,
-        "vivienda": 933,
-        "escenario": "1171"
-      },
-      "061301": {
-        "nivel": "A",
-        "poblacion": 9226,
-        "vivienda": 2902,
-        "escenario": "1171"
-      },
-      "061303": {
-        "nivel": "MA",
-        "poblacion": 8958,
-        "vivienda": 2408,
-        "escenario": "1171"
-      },
-      "061306": {
-        "nivel": "MA",
-        "poblacion": 2097,
-        "vivienda": 656,
-        "escenario": "1172"
-      },
-      "061307": {
-        "nivel": "MA",
-        "poblacion": 3896,
-        "vivienda": 1281,
-        "escenario": "1171"
-      },
-      "061308": {
-        "nivel": "MA",
-        "poblacion": 1446,
-        "vivienda": 494,
-        "escenario": "1171"
-      },
-      "061311": {
-        "nivel": "MA",
-        "poblacion": 2844,
-        "vivienda": 808,
-        "escenario": "1171"
-      },
-      "080701": {
-        "nivel": "MA",
-        "poblacion": 21728,
-        "vivienda": 6990,
-        "escenario": "1172"
-      },
-      "080801": {
-        "nivel": "A",
-        "poblacion": 34861,
-        "vivienda": 9442,
-        "escenario": "1171"
-      },
-      "080802": {
-        "nivel": "A",
-        "poblacion": 870,
-        "vivienda": 333,
-        "escenario": "1171"
-      },
-      "080803": {
-        "nivel": "MA",
-        "poblacion": 9627,
-        "vivienda": 3610,
-        "escenario": "1172"
-      },
-      "080804": {
-        "nivel": "A",
-        "poblacion": 1019,
-        "vivienda": 478,
-        "escenario": "1171"
-      },
-      "080807": {
-        "nivel": "MA",
-        "poblacion": 1643,
-        "vivienda": 647,
-        "escenario": "1172"
-      },
-      "090101": {
-        "nivel": "A",
-        "poblacion": 39776,
-        "vivienda": 11699,
-        "escenario": "1171"
-      },
-      "090102": {
-        "nivel": "MA",
-        "poblacion": 2020,
-        "vivienda": 674,
-        "escenario": "1171"
-      },
-      "090106": {
-        "nivel": "MA",
-        "poblacion": 1875,
-        "vivienda": 491,
-        "escenario": "1171"
-      },
-      "090113": {
-        "nivel": "MA",
-        "poblacion": 1686,
-        "vivienda": 525,
-        "escenario": "1172"
-      },
-      "090118": {
-        "nivel": "A",
-        "poblacion": 15566,
-        "vivienda": 3385,
-        "escenario": "1171"
-      },
-      "090301": {
-        "nivel": "MA",
-        "poblacion": 22991,
-        "vivienda": 6174,
-        "escenario": "1171"
-      },
-      "090401": {
-        "nivel": "MA",
-        "poblacion": 2929,
-        "vivienda": 980,
-        "escenario": "1171"
-      },
-      "090403": {
-        "nivel": "A",
-        "poblacion": 1468,
-        "vivienda": 496,
-        "escenario": "1171"
-      },
-      "090405": {
-        "nivel": "MA",
-        "poblacion": 888,
-        "vivienda": 330,
-        "escenario": "1171"
-      },
-      "090411": {
-        "nivel": "MA",
-        "poblacion": 863,
-        "vivienda": 347,
-        "escenario": "1171"
-      },
-      "090607": {
-        "nivel": "MA",
-        "poblacion": 2758,
-        "vivienda": 936,
-        "escenario": "1171"
-      },
-      "120108": {
-        "nivel": "A",
-        "poblacion": 1484,
-        "vivienda": 468,
-        "escenario": "1171"
-      },
-      "120810": {
-        "nivel": "M",
-        "poblacion": 5341,
-        "vivienda": 1220,
-        "escenario": "1171"
-      },
-      "130501": {
-        "nivel": "MA",
-        "poblacion": 11505,
-        "vivienda": 3839,
-        "escenario": "1171"
-      },
-      "130502": {
-        "nivel": "MA",
-        "poblacion": 4866,
-        "vivienda": 1594,
-        "escenario": "1171"
-      },
-      "130503": {
-        "nivel": "MA",
-        "poblacion": 6221,
-        "vivienda": 1879,
-        "escenario": "1171"
-      },
-      "130504": {
-        "nivel": "MA",
-        "poblacion": 5432,
-        "vivienda": 1562,
-        "escenario": "1171"
-      },
-      "130601": {
-        "nivel": "MA",
-        "poblacion": 24169,
-        "vivienda": 6933,
-        "escenario": "1171"
-      },
-      "130602": {
-        "nivel": "MA",
-        "poblacion": 9252,
-        "vivienda": 2642,
-        "escenario": "1171"
-      },
-      "130604": {
-        "nivel": "MA",
-        "poblacion": 2420,
-        "vivienda": 846,
-        "escenario": "1171"
-      },
-      "130605": {
-        "nivel": "MA",
-        "poblacion": 3940,
-        "vivienda": 1153,
-        "escenario": "1171"
-      },
-      "130606": {
-        "nivel": "MA",
-        "poblacion": 614,
-        "vivienda": 214,
-        "escenario": "1171"
-      },
-      "130608": {
-        "nivel": "MA",
-        "poblacion": 2693,
-        "vivienda": 826,
-        "escenario": "1171"
-      },
-      "130610": {
-        "nivel": "MA",
-        "poblacion": 523,
-        "vivienda": 146,
-        "escenario": "1171"
-      },
-      "130611": {
-        "nivel": "MA",
-        "poblacion": 5831,
-        "vivienda": 1865,
-        "escenario": "1171"
-      },
-      "130613": {
-        "nivel": "MA",
-        "poblacion": 7032,
-        "vivienda": 2091,
-        "escenario": "1171"
-      },
-      "130614": {
-        "nivel": "MA",
-        "poblacion": 21388,
-        "vivienda": 6349,
-        "escenario": "1171"
-      },
-      "130901": {
-        "nivel": "MA",
-        "poblacion": 66902,
-        "vivienda": 15399,
-        "escenario": "1171"
-      },
-      "130906": {
-        "nivel": "MA",
-        "poblacion": 12922,
-        "vivienda": 3424,
-        "escenario": "1171"
-      },
-      "130907": {
-        "nivel": "MA",
-        "poblacion": 8916,
-        "vivienda": 2348,
-        "escenario": "1171"
-      },
-      "131001": {
-        "nivel": "MA",
-        "poblacion": 18311,
-        "vivienda": 5052,
-        "escenario": "1171"
-      },
-      "131002": {
-        "nivel": "MA",
-        "poblacion": 4810,
-        "vivienda": 1300,
-        "escenario": "1171"
-      },
-      "131003": {
-        "nivel": "MA",
-        "poblacion": 5319,
-        "vivienda": 1395,
-        "escenario": "1171"
-      },
-      "131004": {
-        "nivel": "MA",
-        "poblacion": 1734,
-        "vivienda": 496,
-        "escenario": "1171"
-      },
-      "131005": {
-        "nivel": "MA",
-        "poblacion": 2339,
-        "vivienda": 716,
-        "escenario": "1171"
-      },
-      "131006": {
-        "nivel": "MA",
-        "poblacion": 12291,
-        "vivienda": 2978,
-        "escenario": "1171"
-      },
-      "131007": {
-        "nivel": "MA",
-        "poblacion": 2852,
-        "vivienda": 829,
-        "escenario": "1171"
-      },
-      "131101": {
-        "nivel": "A",
-        "poblacion": 13374,
-        "vivienda": 3945,
-        "escenario": "1171"
-      },
-      "131102": {
-        "nivel": "MA",
-        "poblacion": 4725,
-        "vivienda": 1446,
-        "escenario": "1171"
-      },
-      "131103": {
-        "nivel": "MA",
-        "poblacion": 2407,
-        "vivienda": 709,
-        "escenario": "1171"
-      },
-      "131104": {
-        "nivel": "MA",
-        "poblacion": 6386,
-        "vivienda": 1677,
-        "escenario": "1171"
-      },
-      "140203": {
-        "nivel": "MA",
-        "poblacion": 13858,
-        "vivienda": 3436,
-        "escenario": "1171"
-      },
-      "140205": {
-        "nivel": "A",
-        "poblacion": 19651,
-        "vivienda": 5328,
-        "escenario": "1172"
-      },
-      "140302": {
-        "nivel": "A",
-        "poblacion": 1407,
-        "vivienda": 396,
-        "escenario": "1171"
-      },
-      "140304": {
-        "nivel": "A",
-        "poblacion": 17204,
-        "vivienda": 4423,
-        "escenario": "1172"
-      },
-      "140307": {
-        "nivel": "A",
-        "poblacion": 29836,
-        "vivienda": 7416,
-        "escenario": "1172"
-      },
-      "140308": {
-        "nivel": "M",
-        "poblacion": 46484,
-        "vivienda": 11513,
-        "escenario": "1171"
-      },
-      "140310": {
-        "nivel": "MA",
-        "poblacion": 12595,
-        "vivienda": 3509,
-        "escenario": "1171"
-      },
-      "150401": {
-        "nivel": "A",
-        "poblacion": 2385,
-        "vivienda": 682,
-        "escenario": "1171"
-      },
-      "150404": {
-        "nivel": "A",
-        "poblacion": 760,
-        "vivienda": 299,
-        "escenario": "1171"
-      },
-      "150602": {
-        "nivel": "A",
-        "poblacion": 687,
-        "vivienda": 276,
-        "escenario": "1171"
-      },
-      "150610": {
-        "nivel": "A",
-        "poblacion": 830,
-        "vivienda": 157,
-        "escenario": "1171"
-      },
-      "150704": {
-        "nivel": "A",
-        "poblacion": 331,
-        "vivienda": 158,
-        "escenario": "1171"
-      },
-      "150705": {
-        "nivel": "A",
-        "poblacion": 3826,
-        "vivienda": 767,
-        "escenario": "1171"
-      },
-      "150708": {
-        "nivel": "A",
-        "poblacion": 875,
-        "vivienda": 284,
-        "escenario": "1171"
-      },
-      "150709": {
-        "nivel": "A",
-        "poblacion": 1302,
-        "vivienda": 448,
-        "escenario": "1171"
-      },
-      "150712": {
-        "nivel": "A",
-        "poblacion": 666,
-        "vivienda": 198,
-        "escenario": "1171"
-      },
-      "150720": {
-        "nivel": "A",
-        "poblacion": 374,
-        "vivienda": 129,
-        "escenario": "1171"
-      },
-      "150721": {
-        "nivel": "A",
-        "poblacion": 1223,
-        "vivienda": 468,
-        "escenario": "1171"
-      },
-      "150722": {
-        "nivel": "A",
-        "poblacion": 4245,
-        "vivienda": 1132,
-        "escenario": "1171"
-      },
-      "151001": {
-        "nivel": "A",
-        "poblacion": 1481,
-        "vivienda": 464,
-        "escenario": "1171"
-      },
-      "151002": {
-        "nivel": "A",
-        "poblacion": 1534,
-        "vivienda": 97,
-        "escenario": "1171"
-      },
-      "151006": {
-        "nivel": "A",
-        "poblacion": 507,
-        "vivienda": 196,
-        "escenario": "1171"
-      },
-      "151007": {
-        "nivel": "MA",
-        "poblacion": 162,
-        "vivienda": 75,
-        "escenario": "1171"
-      },
-      "151011": {
-        "nivel": "A",
-        "poblacion": 1109,
-        "vivienda": 454,
-        "escenario": "1171"
-      },
-      "151014": {
-        "nivel": "A",
-        "poblacion": 596,
-        "vivienda": 123,
-        "escenario": "1171"
-      },
-      "151016": {
-        "nivel": "MA",
-        "poblacion": 941,
-        "vivienda": 242,
-        "escenario": "1171"
-      },
-      "151018": {
-        "nivel": "A",
-        "poblacion": 546,
-        "vivienda": 214,
-        "escenario": "1171"
-      },
-      "151021": {
-        "nivel": "A",
-        "poblacion": 229,
-        "vivienda": 89,
-        "escenario": "1171"
-      },
-      "151028": {
-        "nivel": "A",
-        "poblacion": 507,
-        "vivienda": 146,
-        "escenario": "1171"
-      },
-      "151030": {
-        "nivel": "A",
-        "poblacion": 520,
-        "vivienda": 172,
-        "escenario": "1171"
-      },
-      "151033": {
-        "nivel": "A",
-        "poblacion": 311,
-        "vivienda": 105,
-        "escenario": "1171"
-      },
-      "200101": {
-        "nivel": "M",
-        "poblacion": 158495,
-        "vivienda": 33987,
-        "escenario": "1171"
-      },
-      "200104": {
-        "nivel": "M",
-        "poblacion": 160201,
-        "vivienda": 38185,
-        "escenario": "1171"
-      },
-      "200105": {
-        "nivel": "M",
-        "poblacion": 75870,
-        "vivienda": 18280,
-        "escenario": "1171"
-      },
-      "200107": {
-        "nivel": "A",
-        "poblacion": 18671,
-        "vivienda": 5733,
-        "escenario": "1171"
-      },
-      "200109": {
-        "nivel": "A",
-        "poblacion": 38734,
-        "vivienda": 9569,
-        "escenario": "1172"
-      },
-      "200111": {
-        "nivel": "MA",
-        "poblacion": 26947,
-        "vivienda": 7353,
-        "escenario": "1171"
-      },
-      "200114": {
-        "nivel": "A",
-        "poblacion": 107495,
-        "vivienda": 27755,
-        "escenario": "1171"
-      },
-      "200201": {
-        "nivel": "MA",
-        "poblacion": 30852,
-        "vivienda": 7996,
-        "escenario": "1171"
-      },
-      "200202": {
-        "nivel": "MA",
-        "poblacion": 19896,
-        "vivienda": 5053,
-        "escenario": "1171"
-      },
-      "200203": {
-        "nivel": "MA",
-        "poblacion": 2405,
-        "vivienda": 665,
-        "escenario": "1171"
-      },
-      "200204": {
-        "nivel": "MA",
-        "poblacion": 5734,
-        "vivienda": 1307,
-        "escenario": "1171"
-      },
-      "200205": {
-        "nivel": "MA",
-        "poblacion": 6179,
-        "vivienda": 1673,
-        "escenario": "1171"
-      },
-      "200206": {
-        "nivel": "MA",
-        "poblacion": 21257,
-        "vivienda": 5189,
-        "escenario": "1171"
-      },
-      "200207": {
-        "nivel": "MA",
-        "poblacion": 9621,
-        "vivienda": 2474,
-        "escenario": "1171"
-      },
-      "200208": {
-        "nivel": "MA",
-        "poblacion": 10510,
-        "vivienda": 2551,
-        "escenario": "1171"
-      },
-      "200209": {
-        "nivel": "MA",
-        "poblacion": 1654,
-        "vivienda": 480,
-        "escenario": "1171"
-      },
-      "200210": {
-        "nivel": "A",
-        "poblacion": 11179,
-        "vivienda": 3074,
-        "escenario": "1171"
-      },
-      "200301": {
-        "nivel": "MA",
-        "poblacion": 27599,
-        "vivienda": 7804,
-        "escenario": "1171"
-      },
-      "200302": {
-        "nivel": "MA",
-        "poblacion": 7317,
-        "vivienda": 2189,
-        "escenario": "1171"
-      },
-      "200304": {
-        "nivel": "MA",
-        "poblacion": 35548,
-        "vivienda": 9665,
-        "escenario": "1171"
-      },
-      "200305": {
-        "nivel": "MA",
-        "poblacion": 3871,
-        "vivienda": 1253,
-        "escenario": "1171"
-      },
-      "200306": {
-        "nivel": "MA",
-        "poblacion": 8678,
-        "vivienda": 2446,
-        "escenario": "1171"
-      },
-      "200401": {
-        "nivel": "A",
-        "poblacion": 82521,
-        "vivienda": 21683,
-        "escenario": "1171"
-      },
-      "200402": {
-        "nivel": "MA",
-        "poblacion": 9410,
-        "vivienda": 2764,
-        "escenario": "1171"
-      },
-      "200403": {
-        "nivel": "MA",
-        "poblacion": 7789,
-        "vivienda": 2274,
-        "escenario": "1171"
-      },
-      "200404": {
-        "nivel": "MA",
-        "poblacion": 13997,
-        "vivienda": 3793,
-        "escenario": "1171"
-      },
-      "200405": {
-        "nivel": "A",
-        "poblacion": 15239,
-        "vivienda": 4394,
-        "escenario": "1171"
-      },
-      "200406": {
-        "nivel": "MA",
-        "poblacion": 8527,
-        "vivienda": 2552,
-        "escenario": "1172"
-      },
-      "200407": {
-        "nivel": "MA",
-        "poblacion": 6433,
-        "vivienda": 2043,
-        "escenario": "1171"
-      },
-      "200408": {
-        "nivel": "A",
-        "poblacion": 3650,
-        "vivienda": 1075,
-        "escenario": "1171"
-      },
-      "200409": {
-        "nivel": "MA",
-        "poblacion": 5960,
-        "vivienda": 1943,
-        "escenario": "1171"
-      },
-      "200410": {
-        "nivel": "MA",
-        "poblacion": 8501,
-        "vivienda": 2423,
-        "escenario": "1171"
-      },
-      "200502": {
-        "nivel": "A",
-        "poblacion": 2413,
-        "vivienda": 673,
-        "escenario": "1171"
-      },
-      "200503": {
-        "nivel": "M",
-        "poblacion": 1136,
-        "vivienda": 332,
-        "escenario": "1171"
-      },
-      "200504": {
-        "nivel": "A",
-        "poblacion": 14869,
-        "vivienda": 3704,
-        "escenario": "1171"
-      },
-      "200505": {
-        "nivel": "A",
-        "poblacion": 12950,
-        "vivienda": 3343,
-        "escenario": "1171"
-      },
-      "200506": {
-        "nivel": "MA",
-        "poblacion": 4923,
-        "vivienda": 1440,
-        "escenario": "1172"
-      },
-      "200507": {
-        "nivel": "MA",
-        "poblacion": 5622,
-        "vivienda": 1547,
-        "escenario": "1172"
-      },
-      "200601": {
-        "nivel": "M",
-        "poblacion": 169335,
-        "vivienda": 41441,
-        "escenario": "1171"
-      },
-      "200602": {
-        "nivel": "M",
-        "poblacion": 37530,
-        "vivienda": 8711,
-        "escenario": "1171"
-      },
-      "200603": {
-        "nivel": "A",
-        "poblacion": 20423,
-        "vivienda": 5457,
-        "escenario": "1171"
-      },
-      "200604": {
-        "nivel": "A",
-        "poblacion": 12119,
-        "vivienda": 3567,
-        "escenario": "1171"
-      },
-      "200605": {
-        "nivel": "A",
-        "poblacion": 29569,
-        "vivienda": 8110,
-        "escenario": "1171"
-      },
-      "200606": {
-        "nivel": "A",
-        "poblacion": 9036,
-        "vivienda": 2305,
-        "escenario": "1171"
-      },
-      "200607": {
-        "nivel": "A",
-        "poblacion": 26395,
-        "vivienda": 7230,
-        "escenario": "1171"
-      },
-      "200608": {
-        "nivel": "M",
-        "poblacion": 7047,
-        "vivienda": 1883,
-        "escenario": "1171"
-      },
-      "200701": {
-        "nivel": "A",
-        "poblacion": 98309,
-        "vivienda": 24206,
-        "escenario": "1171"
-      },
-      "200702": {
-        "nivel": "A",
-        "poblacion": 8316,
-        "vivienda": 2318,
-        "escenario": "1171"
-      },
-      "200703": {
-        "nivel": "A",
-        "poblacion": 12486,
-        "vivienda": 3301,
-        "escenario": "1172"
-      },
-      "200704": {
-        "nivel": "A",
-        "poblacion": 1312,
-        "vivienda": 355,
-        "escenario": "1171"
-      },
-      "200705": {
-        "nivel": "A",
-        "poblacion": 10699,
-        "vivienda": 2909,
-        "escenario": "1172"
-      },
-      "200706": {
-        "nivel": "A",
-        "poblacion": 13028,
-        "vivienda": 3498,
-        "escenario": "1172"
-      },
-      "200801": {
-        "nivel": "M",
-        "poblacion": 44590,
-        "vivienda": 11264,
-        "escenario": "1171"
-      },
-      "210109": {
-        "nivel": "A",
-        "poblacion": 5144,
-        "vivienda": 1866,
-        "escenario": "1171"
-      },
-      "210702": {
-        "nivel": "A",
-        "poblacion": 5352,
-        "vivienda": 2129,
-        "escenario": "1172"
-      },
-      "210705": {
-        "nivel": "A",
-        "poblacion": 2237,
-        "vivienda": 748,
-        "escenario": "1171"
-      },
-      "210707": {
-        "nivel": "A",
-        "poblacion": 2732,
-        "vivienda": 1256,
-        "escenario": "1171"
-      },
-      "210709": {
-        "nivel": "A",
-        "poblacion": 7028,
-        "vivienda": 2179,
-        "escenario": "1171"
-      },
-      "211103": {
-        "nivel": "A",
-        "poblacion": 4567,
-        "vivienda": 1653,
-        "escenario": "1172"
-      },
-      "240101": {
-        "nivel": "A",
-        "poblacion": 102306,
-        "vivienda": 26748,
-        "escenario": "1171"
-      },
-      "240102": {
-        "nivel": "A",
-        "poblacion": 23337,
-        "vivienda": 6409,
-        "escenario": "1171"
-      },
-      "240103": {
-        "nivel": "A",
-        "poblacion": 9507,
-        "vivienda": 2628,
-        "escenario": "1171"
-      },
-      "240104": {
-        "nivel": "A",
-        "poblacion": 6728,
-        "vivienda": 1942,
-        "escenario": "1171"
-      },
-      "240105": {
-        "nivel": "A",
-        "poblacion": 8512,
-        "vivienda": 2503,
-        "escenario": "1171"
-      },
-      "240106": {
-        "nivel": "A",
-        "poblacion": 4572,
-        "vivienda": 1361,
-        "escenario": "1171"
-      },
-      "240201": {
-        "nivel": "A",
-        "poblacion": 12371,
-        "vivienda": 3300,
-        "escenario": "1171"
-      },
-      "240202": {
-        "nivel": "A",
-        "poblacion": 2350,
-        "vivienda": 739,
-        "escenario": "1171"
-      },
-      "240203": {
-        "nivel": "A",
-        "poblacion": 6336,
-        "vivienda": 1584,
-        "escenario": "1171"
-      },
-      "240301": {
-        "nivel": "M",
-        "poblacion": 21776,
-        "vivienda": 6065,
-        "escenario": "1171"
-      },
-      "240302": {
-        "nivel": "M",
-        "poblacion": 17366,
-        "vivienda": 4947,
-        "escenario": "1171"
-      },
-      "240303": {
-        "nivel": "M",
-        "poblacion": 3428,
-        "vivienda": 905,
-        "escenario": "1171"
-      },
-      "240304": {
-        "nivel": "A",
-        "poblacion": 6274,
-        "vivienda": 1771,
-        "escenario": "1171"
-      },
-      "030203": {
-        "nivel": "A",
-        "poblacion": 1186,
-        "vivienda": 429,
-        "escenario": "1172"
-      },
-      "030206": {
-        "nivel": "MA",
-        "poblacion": 750,
-        "vivienda": 256,
-        "escenario": "1172"
-      },
-      "030214": {
-        "nivel": "MA",
-        "poblacion": 1613,
-        "vivienda": 502,
-        "escenario": "1172"
-      },
-      "030217": {
-        "nivel": "MA",
-        "poblacion": 1864,
-        "vivienda": 651,
-        "escenario": "1172"
-      },
-      "030401": {
-        "nivel": "A",
-        "poblacion": 4928,
-        "vivienda": 1399,
-        "escenario": "1172"
-      },
-      "050201": {
-        "nivel": "A",
-        "poblacion": 5479,
-        "vivienda": 1833,
-        "escenario": "1172"
-      },
-      "050203": {
-        "nivel": "A",
-        "poblacion": 7463,
-        "vivienda": 2509,
-        "escenario": "1172"
-      },
-      "050204": {
-        "nivel": "MA",
-        "poblacion": 2067,
-        "vivienda": 708,
-        "escenario": "1172"
-      },
-      "050901": {
-        "nivel": "A",
-        "poblacion": 2570,
-        "vivienda": 807,
-        "escenario": "1172"
-      },
-      "050903": {
-        "nivel": "A",
-        "poblacion": 478,
-        "vivienda": 176,
-        "escenario": "1172"
-      },
-      "050904": {
-        "nivel": "MA",
-        "poblacion": 496,
-        "vivienda": 188,
-        "escenario": "1172"
-      },
-      "050907": {
-        "nivel": "MA",
-        "poblacion": 553,
-        "vivienda": 237,
-        "escenario": "1172"
-      },
-      "050909": {
-        "nivel": "MA",
-        "poblacion": 978,
-        "vivienda": 379,
-        "escenario": "1172"
-      },
-      "050910": {
-        "nivel": "A",
-        "poblacion": 594,
-        "vivienda": 243,
-        "escenario": "1172"
-      },
-      "051001": {
-        "nivel": "MA",
-        "poblacion": 1887,
-        "vivienda": 635,
-        "escenario": "1172"
-      },
-      "051002": {
-        "nivel": "MA",
-        "poblacion": 1526,
-        "vivienda": 608,
-        "escenario": "1172"
-      },
-      "051004": {
-        "nivel": "A",
-        "poblacion": 460,
-        "vivienda": 229,
-        "escenario": "1172"
-      },
-      "051005": {
-        "nivel": "A",
-        "poblacion": 3977,
-        "vivienda": 1245,
-        "escenario": "1172"
-      },
-      "051006": {
-        "nivel": "MA",
-        "poblacion": 1138,
-        "vivienda": 519,
-        "escenario": "1172"
-      },
-      "051007": {
-        "nivel": "MA",
-        "poblacion": 1011,
-        "vivienda": 377,
-        "escenario": "1172"
-      },
-      "051008": {
-        "nivel": "A",
-        "poblacion": 1089,
-        "vivienda": 365,
-        "escenario": "1172"
-      },
-      "051009": {
-        "nivel": "A",
-        "poblacion": 1294,
-        "vivienda": 478,
-        "escenario": "1172"
-      },
-      "051010": {
-        "nivel": "MA",
-        "poblacion": 2092,
-        "vivienda": 820,
-        "escenario": "1172"
-      },
-      "051102": {
-        "nivel": "A",
-        "poblacion": 886,
-        "vivienda": 397,
-        "escenario": "1172"
-      },
-      "051106": {
-        "nivel": "MA",
-        "poblacion": 1105,
-        "vivienda": 421,
-        "escenario": "1172"
-      },
-      "060110": {
-        "nivel": "MA",
-        "poblacion": 3469,
-        "vivienda": 1204,
-        "escenario": "1172"
-      },
-      "060411": {
-        "nivel": "MA",
-        "poblacion": 7075,
-        "vivienda": 2264,
-        "escenario": "1172"
-      },
-      "060412": {
-        "nivel": "MA",
-        "poblacion": 3203,
-        "vivienda": 900,
-        "escenario": "1172"
-      },
-      "060416": {
-        "nivel": "MA",
-        "poblacion": 958,
-        "vivienda": 316,
-        "escenario": "1172"
-      },
-      "060418": {
-        "nivel": "MA",
-        "poblacion": 859,
-        "vivienda": 312,
-        "escenario": "1172"
-      },
-      "061004": {
-        "nivel": "A",
-        "poblacion": 5136,
-        "vivienda": 1728,
-        "escenario": "1172"
-      },
-      "061302": {
-        "nivel": "MA",
-        "poblacion": 1337,
-        "vivienda": 438,
-        "escenario": "1172"
-      },
-      "061305": {
-        "nivel": "MA",
-        "poblacion": 2321,
-        "vivienda": 796,
-        "escenario": "1172"
-      },
-      "061309": {
-        "nivel": "A",
-        "poblacion": 425,
-        "vivienda": 109,
-        "escenario": "1172"
-      },
-      "080708": {
-        "nivel": "MA",
-        "poblacion": 9143,
-        "vivienda": 2491,
-        "escenario": "1172"
-      },
-      "080805": {
-        "nivel": "M",
-        "poblacion": 4823,
-        "vivienda": 1654,
-        "escenario": "1172"
-      },
-      "090103": {
-        "nivel": "MA",
-        "poblacion": 17800,
-        "vivienda": 5362,
-        "escenario": "1172"
-      },
-      "090104": {
-        "nivel": "A",
-        "poblacion": 851,
-        "vivienda": 360,
-        "escenario": "1172"
-      },
-      "090105": {
-        "nivel": "MA",
-        "poblacion": 1137,
-        "vivienda": 394,
-        "escenario": "1172"
-      },
-      "090109": {
-        "nivel": "MA",
-        "poblacion": 746,
-        "vivienda": 327,
-        "escenario": "1172"
-      },
-      "090110": {
-        "nivel": "MA",
-        "poblacion": 953,
-        "vivienda": 292,
-        "escenario": "1172"
-      },
-      "090112": {
-        "nivel": "MA",
-        "poblacion": 982,
-        "vivienda": 383,
-        "escenario": "1172"
-      },
-      "090114": {
-        "nivel": "MA",
-        "poblacion": 2005,
-        "vivienda": 736,
-        "escenario": "1172"
-      },
-      "090116": {
-        "nivel": "MA",
-        "poblacion": 1891,
-        "vivienda": 678,
-        "escenario": "1172"
-      },
-      "090117": {
-        "nivel": "MA",
-        "poblacion": 19237,
-        "vivienda": 4433,
-        "escenario": "1172"
-      },
-      "090119": {
-        "nivel": "MA",
-        "poblacion": 6037,
-        "vivienda": 1728,
-        "escenario": "1172"
-      },
-      "090302": {
-        "nivel": "A",
-        "poblacion": 7115,
-        "vivienda": 1812,
-        "escenario": "1172"
-      },
-      "090304": {
-        "nivel": "MA",
-        "poblacion": 2956,
-        "vivienda": 755,
-        "escenario": "1172"
-      },
-      "090306": {
-        "nivel": "A",
-        "poblacion": 3544,
-        "vivienda": 1320,
-        "escenario": "1172"
-      },
-      "090307": {
-        "nivel": "A",
-        "poblacion": 1337,
-        "vivienda": 396,
-        "escenario": "1172"
-      },
-      "090311": {
-        "nivel": "A",
-        "poblacion": 1436,
-        "vivienda": 458,
-        "escenario": "1172"
-      },
-      "090312": {
-        "nivel": "MA",
-        "poblacion": 3090,
-        "vivienda": 944,
-        "escenario": "1172"
-      },
-      "120214": {
-        "nivel": "A",
-        "poblacion": 5398,
-        "vivienda": 1531,
-        "escenario": "1172"
-      },
-      "120405": {
-        "nivel": "A",
-        "poblacion": 1601,
-        "vivienda": 479,
-        "escenario": "1172"
-      },
-      "120801": {
-        "nivel": "M",
-        "poblacion": 14021,
-        "vivienda": 3866,
-        "escenario": "1172"
-      },
-      "120802": {
-        "nivel": "A",
-        "poblacion": 687,
-        "vivienda": 260,
-        "escenario": "1172"
-      },
-      "120803": {
-        "nivel": "A",
-        "poblacion": 1947,
-        "vivienda": 389,
-        "escenario": "1172"
-      },
-      "120804": {
-        "nivel": "A",
-        "poblacion": 835,
-        "vivienda": 306,
-        "escenario": "1172"
-      },
-      "120805": {
-        "nivel": "A",
-        "poblacion": 5155,
-        "vivienda": 870,
-        "escenario": "1172"
-      },
-      "120807": {
-        "nivel": "A",
-        "poblacion": 1104,
-        "vivienda": 267,
-        "escenario": "1172"
-      },
-      "120808": {
-        "nivel": "M",
-        "poblacion": 8977,
-        "vivienda": 2316,
-        "escenario": "1172"
-      },
-      "120809": {
-        "nivel": "A",
-        "poblacion": 690,
-        "vivienda": 235,
-        "escenario": "1172"
-      },
-      "120907": {
-        "nivel": "MA",
-        "poblacion": 2658,
-        "vivienda": 895,
-        "escenario": "1172"
-      },
-      "120909": {
-        "nivel": "A",
-        "poblacion": 2578,
-        "vivienda": 749,
-        "escenario": "1172"
-      },
-      "130106": {
-        "nivel": "M",
-        "poblacion": 37206,
-        "vivienda": 9293,
-        "escenario": "1172"
-      },
-      "130108": {
-        "nivel": "A",
-        "poblacion": 3586,
-        "vivienda": 930,
-        "escenario": "1172"
-      },
-      "130109": {
-        "nivel": "M",
-        "poblacion": 18944,
-        "vivienda": 4918,
-        "escenario": "1172"
-      },
-      "130110": {
-        "nivel": "MA",
-        "poblacion": 4061,
-        "vivienda": 1128,
-        "escenario": "1172"
-      },
-      "130201": {
-        "nivel": "A",
-        "poblacion": 6462,
-        "vivienda": 1776,
-        "escenario": "1172"
-      },
-      "130202": {
-        "nivel": "A",
-        "poblacion": 15267,
-        "vivienda": 4005,
-        "escenario": "1172"
-      },
-      "130205": {
-        "nivel": "M",
-        "poblacion": 25913,
-        "vivienda": 6691,
-        "escenario": "1172"
-      },
-      "130208": {
-        "nivel": "A",
-        "poblacion": 28492,
-        "vivienda": 7186,
-        "escenario": "1172"
-      },
-      "130401": {
-        "nivel": "A",
-        "poblacion": 45733,
-        "vivienda": 12267,
-        "escenario": "1172"
-      },
-      "130402": {
-        "nivel": "M",
-        "poblacion": 21056,
-        "vivienda": 5926,
-        "escenario": "1172"
-      },
-      "130403": {
-        "nivel": "M",
-        "poblacion": 11629,
-        "vivienda": 3378,
-        "escenario": "1172"
-      },
-      "130701": {
-        "nivel": "M",
-        "poblacion": 17637,
-        "vivienda": 4730,
-        "escenario": "1172"
-      },
-      "130702": {
-        "nivel": "M",
-        "poblacion": 40217,
-        "vivienda": 11186,
-        "escenario": "1172"
-      },
-      "130703": {
-        "nivel": "M",
-        "poblacion": 4136,
-        "vivienda": 1157,
-        "escenario": "1172"
-      },
-      "130705": {
-        "nivel": "M",
-        "poblacion": 11948,
-        "vivienda": 3560,
-        "escenario": "1172"
-      },
-      "131201": {
-        "nivel": "A",
-        "poblacion": 52407,
-        "vivienda": 12036,
-        "escenario": "1172"
-      },
-      "131202": {
-        "nivel": "A",
-        "poblacion": 32842,
-        "vivienda": 8050,
-        "escenario": "1172"
-      },
-      "140102": {
-        "nivel": "A",
-        "poblacion": 18364,
-        "vivienda": 5205,
-        "escenario": "1172"
-      },
-      "140103": {
-        "nivel": "M",
-        "poblacion": 11993,
-        "vivienda": 3002,
-        "escenario": "1172"
-      },
-      "140107": {
-        "nivel": "M",
-        "poblacion": 9986,
-        "vivienda": 2814,
-        "escenario": "1172"
-      },
-      "140108": {
-        "nivel": "M",
-        "poblacion": 32225,
-        "vivienda": 7443,
-        "escenario": "1172"
-      },
-      "140109": {
-        "nivel": "A",
-        "poblacion": 2458,
-        "vivienda": 808,
-        "escenario": "1172"
-      },
-      "140110": {
-        "nivel": "A",
-        "poblacion": 8201,
-        "vivienda": 2589,
-        "escenario": "1172"
-      },
-      "140114": {
-        "nivel": "M",
-        "poblacion": 12350,
-        "vivienda": 2931,
-        "escenario": "1172"
-      },
-      "140115": {
-        "nivel": "M",
-        "poblacion": 11617,
-        "vivienda": 3401,
-        "escenario": "1172"
-      },
-      "140116": {
-        "nivel": "M",
-        "poblacion": 14809,
-        "vivienda": 4452,
-        "escenario": "1172"
-      },
-      "140117": {
-        "nivel": "A",
-        "poblacion": 22624,
-        "vivienda": 5863,
-        "escenario": "1172"
-      },
-      "140119": {
-        "nivel": "A",
-        "poblacion": 8701,
-        "vivienda": 2511,
-        "escenario": "1172"
-      },
-      "140120": {
-        "nivel": "M",
-        "poblacion": 27782,
-        "vivienda": 7401,
-        "escenario": "1172"
-      },
-      "140202": {
-        "nivel": "MA",
-        "poblacion": 11366,
-        "vivienda": 2733,
-        "escenario": "1172"
-      },
-      "140204": {
-        "nivel": "A",
-        "poblacion": 3808,
-        "vivienda": 1019,
-        "escenario": "1172"
-      },
-      "140206": {
-        "nivel": "M",
-        "poblacion": 14503,
-        "vivienda": 3515,
-        "escenario": "1172"
-      },
-      "140303": {
-        "nivel": "M",
-        "poblacion": 8856,
-        "vivienda": 2190,
-        "escenario": "1172"
-      },
-      "140306": {
-        "nivel": "A",
-        "poblacion": 48209,
-        "vivienda": 10009,
-        "escenario": "1172"
-      },
-      "140309": {
-        "nivel": "M",
-        "poblacion": 8060,
-        "vivienda": 2164,
-        "escenario": "1172"
-      },
-      "140311": {
-        "nivel": "M",
-        "poblacion": 15846,
-        "vivienda": 3714,
-        "escenario": "1172"
-      },
-      "140312": {
-        "nivel": "M",
-        "poblacion": 21847,
-        "vivienda": 4867,
-        "escenario": "1172"
-      },
-      "150608": {
-        "nivel": "A",
-        "poblacion": 1028,
-        "vivienda": 422,
-        "escenario": "1172"
-      },
-      "150809": {
-        "nivel": "A",
-        "poblacion": 775,
-        "vivienda": 288,
-        "escenario": "1172"
-      },
-      "150901": {
-        "nivel": "A",
-        "poblacion": 12150,
-        "vivienda": 2950,
-        "escenario": "1172"
-      },
-      "151012": {
-        "nivel": "MA",
-        "poblacion": 331,
-        "vivienda": 123,
-        "escenario": "1172"
-      },
-      "180102": {
-        "nivel": "A",
-        "poblacion": 2366,
-        "vivienda": 934,
-        "escenario": "1172"
-      },
-      "180202": {
-        "nivel": "A",
-        "poblacion": 708,
-        "vivienda": 342,
-        "escenario": "1172"
-      },
-      "180204": {
-        "nivel": "A",
-        "poblacion": 2901,
-        "vivienda": 1354,
-        "escenario": "1172"
-      },
-      "190104": {
-        "nivel": "A",
-        "poblacion": 9577,
-        "vivienda": 1708,
-        "escenario": "1172"
-      },
-      "200108": {
-        "nivel": "A",
-        "poblacion": 5387,
-        "vivienda": 1408,
-        "escenario": "1172"
-      },
-      "200110": {
-        "nivel": "A",
-        "poblacion": 41742,
-        "vivienda": 10413,
-        "escenario": "1172"
-      },
-      "200115": {
-        "nivel": "M",
-        "poblacion": 165779,
-        "vivienda": 41208,
-        "escenario": "1172"
-      },
-      "200303": {
-        "nivel": "MA",
-        "poblacion": 11186,
-        "vivienda": 3164,
-        "escenario": "1172"
-      },
-      "200308": {
-        "nivel": "MA",
-        "poblacion": 10162,
-        "vivienda": 2800,
-        "escenario": "1172"
-      },
-      "200501": {
-        "nivel": "A",
-        "poblacion": 87979,
-        "vivienda": 22579,
-        "escenario": "1172"
-      },
-      "200802": {
-        "nivel": "M",
-        "poblacion": 4798,
-        "vivienda": 1206,
-        "escenario": "1172"
-      },
-      "200803": {
-        "nivel": "M",
-        "poblacion": 6855,
-        "vivienda": 1849,
-        "escenario": "1172"
-      },
-      "200804": {
-        "nivel": "M",
-        "poblacion": 4300,
-        "vivienda": 1036,
-        "escenario": "1172"
-      },
-      "200805": {
-        "nivel": "M",
-        "poblacion": 15630,
-        "vivienda": 3619,
-        "escenario": "1172"
-      },
-      "200806": {
-        "nivel": "M",
-        "poblacion": 3004,
-        "vivienda": 823,
-        "escenario": "1172"
-      },
-      "210101": {
-        "nivel": "A",
-        "poblacion": 135288,
-        "vivienda": 36644,
-        "escenario": "1172"
-      },
-      "210102": {
-        "nivel": "A",
-        "poblacion": 22961,
-        "vivienda": 10104,
-        "escenario": "1172"
-      },
-      "210104": {
-        "nivel": "A",
-        "poblacion": 4555,
-        "vivienda": 1641,
-        "escenario": "1172"
-      },
-      "210106": {
-        "nivel": "A",
-        "poblacion": 7019,
-        "vivienda": 2784,
-        "escenario": "1172"
-      },
-      "210110": {
-        "nivel": "MA",
-        "poblacion": 4224,
-        "vivienda": 1565,
-        "escenario": "1172"
-      },
-      "210111": {
-        "nivel": "MA",
-        "poblacion": 5679,
-        "vivienda": 2485,
-        "escenario": "1172"
-      },
-      "210112": {
-        "nivel": "A",
-        "poblacion": 7121,
-        "vivienda": 3127,
-        "escenario": "1172"
-      },
-      "210113": {
-        "nivel": "MA",
-        "poblacion": 2413,
-        "vivienda": 997,
-        "escenario": "1172"
-      },
-      "210114": {
-        "nivel": "MA",
-        "poblacion": 1594,
-        "vivienda": 725,
-        "escenario": "1172"
-      },
-      "210115": {
-        "nivel": "A",
-        "poblacion": 2761,
-        "vivienda": 1083,
-        "escenario": "1172"
-      },
-      "210401": {
-        "nivel": "M",
-        "poblacion": 19773,
-        "vivienda": 7975,
-        "escenario": "1172"
-      },
-      "210403": {
-        "nivel": "A",
-        "poblacion": 9237,
-        "vivienda": 3310,
-        "escenario": "1172"
-      },
-      "210405": {
-        "nivel": "A",
-        "poblacion": 8223,
-        "vivienda": 2767,
-        "escenario": "1172"
-      },
-      "210501": {
-        "nivel": "A",
-        "poblacion": 46018,
-        "vivienda": 17098,
-        "escenario": "1172"
-      },
-      "210504": {
-        "nivel": "A",
-        "poblacion": 3529,
-        "vivienda": 1817,
-        "escenario": "1172"
-      },
-      "210505": {
-        "nivel": "A",
-        "poblacion": 2529,
-        "vivienda": 1210,
-        "escenario": "1172"
-      },
-      "210701": {
-        "nivel": "M",
-        "poblacion": 11206,
-        "vivienda": 4201,
-        "escenario": "1172"
-      },
-      "210706": {
-        "nivel": "MA",
-        "poblacion": 1817,
-        "vivienda": 749,
-        "escenario": "1172"
-      },
-      "210710": {
-        "nivel": "A",
-        "poblacion": 1233,
-        "vivienda": 516,
-        "escenario": "1172"
-      },
-      "211102": {
-        "nivel": "A",
-        "poblacion": 4843,
-        "vivienda": 1910,
-        "escenario": "1172"
-      },
       "040202": {
         "nivel": "M",
         "poblacion": 4641,
@@ -4079,10 +1499,2314 @@
         "poblacion": 5137,
         "vivienda": 1251,
         "escenario": "1174"
+      },
+      "020101": {
+        "nivel": "A",
+        "poblacion": 60896,
+        "vivienda": 14093,
+        "escenario": "1175"
+      },
+      "020105": {
+        "nivel": "A",
+        "poblacion": 76088,
+        "vivienda": 19637,
+        "escenario": "1175"
+      },
+      "020106": {
+        "nivel": "MA",
+        "poblacion": 4781,
+        "vivienda": 1340,
+        "escenario": "1175"
+      },
+      "020108": {
+        "nivel": "MA",
+        "poblacion": 2351,
+        "vivienda": 704,
+        "escenario": "1175"
+      },
+      "020111": {
+        "nivel": "MA",
+        "poblacion": 3321,
+        "vivienda": 1000,
+        "escenario": "1175"
+      },
+      "020112": {
+        "nivel": "A",
+        "poblacion": 6338,
+        "vivienda": 1775,
+        "escenario": "1175"
+      },
+      "020301": {
+        "nivel": "A",
+        "poblacion": 3288,
+        "vivienda": 856,
+        "escenario": "1175"
+      },
+      "020302": {
+        "nivel": "MA",
+        "poblacion": 1918,
+        "vivienda": 545,
+        "escenario": "1175"
+      },
+      "020303": {
+        "nivel": "A",
+        "poblacion": 1368,
+        "vivienda": 409,
+        "escenario": "1175"
+      },
+      "020304": {
+        "nivel": "MA",
+        "poblacion": 1851,
+        "vivienda": 540,
+        "escenario": "1175"
+      },
+      "020305": {
+        "nivel": "MA",
+        "poblacion": 4067,
+        "vivienda": 1118,
+        "escenario": "1175"
+      },
+      "020306": {
+        "nivel": "MA",
+        "poblacion": 1158,
+        "vivienda": 318,
+        "escenario": "1175"
+      },
+      "020401": {
+        "nivel": "A",
+        "poblacion": 4563,
+        "vivienda": 1303,
+        "escenario": "1175"
+      },
+      "020402": {
+        "nivel": "MA",
+        "poblacion": 2815,
+        "vivienda": 999,
+        "escenario": "1175"
+      },
+      "020501": {
+        "nivel": "A",
+        "poblacion": 4023,
+        "vivienda": 1067,
+        "escenario": "1175"
+      },
+      "020502": {
+        "nivel": "A",
+        "poblacion": 244,
+        "vivienda": 122,
+        "escenario": "1175"
+      },
+      "020504": {
+        "nivel": "A",
+        "poblacion": 2062,
+        "vivienda": 617,
+        "escenario": "1175"
+      },
+      "020505": {
+        "nivel": "A",
+        "poblacion": 1677,
+        "vivienda": 542,
+        "escenario": "1175"
+      },
+      "020506": {
+        "nivel": "A",
+        "poblacion": 312,
+        "vivienda": 109,
+        "escenario": "1175"
+      },
+      "020508": {
+        "nivel": "A",
+        "poblacion": 6468,
+        "vivienda": 1496,
+        "escenario": "1175"
+      },
+      "020509": {
+        "nivel": "MA",
+        "poblacion": 1432,
+        "vivienda": 511,
+        "escenario": "1175"
+      },
+      "020511": {
+        "nivel": "MA",
+        "poblacion": 457,
+        "vivienda": 165,
+        "escenario": "1175"
+      },
+      "020512": {
+        "nivel": "A",
+        "poblacion": 492,
+        "vivienda": 172,
+        "escenario": "1175"
+      },
+      "020513": {
+        "nivel": "MA",
+        "poblacion": 917,
+        "vivienda": 314,
+        "escenario": "1175"
+      },
+      "020514": {
+        "nivel": "M",
+        "poblacion": 495,
+        "vivienda": 146,
+        "escenario": "1175"
+      },
+      "020515": {
+        "nivel": "MA",
+        "poblacion": 658,
+        "vivienda": 249,
+        "escenario": "1175"
+      },
+      "020601": {
+        "nivel": "MA",
+        "poblacion": 15122,
+        "vivienda": 4183,
+        "escenario": "1175"
+      },
+      "020602": {
+        "nivel": "A",
+        "poblacion": 2472,
+        "vivienda": 723,
+        "escenario": "1175"
+      },
+      "020603": {
+        "nivel": "MA",
+        "poblacion": 1431,
+        "vivienda": 479,
+        "escenario": "1175"
+      },
+      "020604": {
+        "nivel": "MA",
+        "poblacion": 2365,
+        "vivienda": 728,
+        "escenario": "1175"
+      },
+      "020605": {
+        "nivel": "MA",
+        "poblacion": 1469,
+        "vivienda": 465,
+        "escenario": "1175"
+      },
+      "020606": {
+        "nivel": "MA",
+        "poblacion": 9478,
+        "vivienda": 2651,
+        "escenario": "1175"
+      },
+      "020607": {
+        "nivel": "MA",
+        "poblacion": 1381,
+        "vivienda": 423,
+        "escenario": "1175"
+      },
+      "020608": {
+        "nivel": "MA",
+        "poblacion": 2350,
+        "vivienda": 695,
+        "escenario": "1175"
+      },
+      "020609": {
+        "nivel": "MA",
+        "poblacion": 2789,
+        "vivienda": 904,
+        "escenario": "1175"
+      },
+      "020610": {
+        "nivel": "A",
+        "poblacion": 3335,
+        "vivienda": 925,
+        "escenario": "1175"
+      },
+      "020611": {
+        "nivel": "MA",
+        "poblacion": 2992,
+        "vivienda": 827,
+        "escenario": "1175"
+      },
+      "020701": {
+        "nivel": "MA",
+        "poblacion": 10493,
+        "vivienda": 3066,
+        "escenario": "1175"
+      },
+      "020702": {
+        "nivel": "MA",
+        "poblacion": 3131,
+        "vivienda": 872,
+        "escenario": "1175"
+      },
+      "020703": {
+        "nivel": "MA",
+        "poblacion": 4093,
+        "vivienda": 1250,
+        "escenario": "1175"
+      },
+      "020901": {
+        "nivel": "MA",
+        "poblacion": 1677,
+        "vivienda": 471,
+        "escenario": "1175"
+      },
+      "020902": {
+        "nivel": "MA",
+        "poblacion": 379,
+        "vivienda": 123,
+        "escenario": "1175"
+      },
+      "020903": {
+        "nivel": "MA",
+        "poblacion": 445,
+        "vivienda": 122,
+        "escenario": "1175"
+      },
+      "020904": {
+        "nivel": "MA",
+        "poblacion": 2678,
+        "vivienda": 652,
+        "escenario": "1175"
+      },
+      "020905": {
+        "nivel": "A",
+        "poblacion": 1026,
+        "vivienda": 306,
+        "escenario": "1175"
+      },
+      "020906": {
+        "nivel": "A",
+        "poblacion": 634,
+        "vivienda": 216,
+        "escenario": "1175"
+      },
+      "020907": {
+        "nivel": "A",
+        "poblacion": 693,
+        "vivienda": 135,
+        "escenario": "1175"
+      },
+      "021001": {
+        "nivel": "A",
+        "poblacion": 9178,
+        "vivienda": 2430,
+        "escenario": "1175"
+      },
+      "021002": {
+        "nivel": "A",
+        "poblacion": 1362,
+        "vivienda": 420,
+        "escenario": "1175"
+      },
+      "021003": {
+        "nivel": "MA",
+        "poblacion": 2573,
+        "vivienda": 723,
+        "escenario": "1175"
+      },
+      "021004": {
+        "nivel": "MA",
+        "poblacion": 7971,
+        "vivienda": 2344,
+        "escenario": "1175"
+      },
+      "021005": {
+        "nivel": "MA",
+        "poblacion": 1782,
+        "vivienda": 492,
+        "escenario": "1175"
+      },
+      "021007": {
+        "nivel": "MA",
+        "poblacion": 3307,
+        "vivienda": 974,
+        "escenario": "1175"
+      },
+      "021008": {
+        "nivel": "MA",
+        "poblacion": 2571,
+        "vivienda": 843,
+        "escenario": "1175"
+      },
+      "021009": {
+        "nivel": "MA",
+        "poblacion": 1361,
+        "vivienda": 467,
+        "escenario": "1175"
+      },
+      "021011": {
+        "nivel": "A",
+        "poblacion": 2642,
+        "vivienda": 753,
+        "escenario": "1175"
+      },
+      "021012": {
+        "nivel": "A",
+        "poblacion": 705,
+        "vivienda": 177,
+        "escenario": "1175"
+      },
+      "021014": {
+        "nivel": "A",
+        "poblacion": 17033,
+        "vivienda": 3386,
+        "escenario": "1175"
+      },
+      "021015": {
+        "nivel": "M",
+        "poblacion": 2534,
+        "vivienda": 662,
+        "escenario": "1175"
+      },
+      "021016": {
+        "nivel": "A",
+        "poblacion": 1301,
+        "vivienda": 385,
+        "escenario": "1175"
+      },
+      "021201": {
+        "nivel": "A",
+        "poblacion": 24128,
+        "vivienda": 6449,
+        "escenario": "1175"
+      },
+      "021202": {
+        "nivel": "A",
+        "poblacion": 960,
+        "vivienda": 328,
+        "escenario": "1175"
+      },
+      "021203": {
+        "nivel": "MA",
+        "poblacion": 1344,
+        "vivienda": 364,
+        "escenario": "1175"
+      },
+      "021204": {
+        "nivel": "A",
+        "poblacion": 1614,
+        "vivienda": 635,
+        "escenario": "1175"
+      },
+      "021205": {
+        "nivel": "MA",
+        "poblacion": 1849,
+        "vivienda": 553,
+        "escenario": "1175"
+      },
+      "021206": {
+        "nivel": "MA",
+        "poblacion": 7804,
+        "vivienda": 2047,
+        "escenario": "1175"
+      },
+      "021207": {
+        "nivel": "MA",
+        "poblacion": 6371,
+        "vivienda": 1808,
+        "escenario": "1175"
+      },
+      "021208": {
+        "nivel": "MA",
+        "poblacion": 4229,
+        "vivienda": 1222,
+        "escenario": "1175"
+      },
+      "021209": {
+        "nivel": "MA",
+        "poblacion": 1055,
+        "vivienda": 359,
+        "escenario": "1175"
+      },
+      "021210": {
+        "nivel": "MA",
+        "poblacion": 1980,
+        "vivienda": 564,
+        "escenario": "1175"
+      },
+      "021301": {
+        "nivel": "MA",
+        "poblacion": 3024,
+        "vivienda": 843,
+        "escenario": "1175"
+      },
+      "021302": {
+        "nivel": "MA",
+        "poblacion": 3668,
+        "vivienda": 1153,
+        "escenario": "1175"
+      },
+      "021305": {
+        "nivel": "MA",
+        "poblacion": 1020,
+        "vivienda": 327,
+        "escenario": "1175"
+      },
+      "021306": {
+        "nivel": "MA",
+        "poblacion": 5629,
+        "vivienda": 1581,
+        "escenario": "1175"
+      },
+      "021307": {
+        "nivel": "MA",
+        "poblacion": 2732,
+        "vivienda": 820,
+        "escenario": "1175"
+      },
+      "021308": {
+        "nivel": "MA",
+        "poblacion": 977,
+        "vivienda": 279,
+        "escenario": "1175"
+      },
+      "021403": {
+        "nivel": "A",
+        "poblacion": 300,
+        "vivienda": 113,
+        "escenario": "1175"
+      },
+      "021404": {
+        "nivel": "A",
+        "poblacion": 472,
+        "vivienda": 202,
+        "escenario": "1175"
+      },
+      "021407": {
+        "nivel": "A",
+        "poblacion": 279,
+        "vivienda": 113,
+        "escenario": "1175"
+      },
+      "021408": {
+        "nivel": "A",
+        "poblacion": 438,
+        "vivienda": 187,
+        "escenario": "1175"
+      },
+      "021501": {
+        "nivel": "M",
+        "poblacion": 2445,
+        "vivienda": 658,
+        "escenario": "1175"
+      },
+      "021502": {
+        "nivel": "A",
+        "poblacion": 986,
+        "vivienda": 272,
+        "escenario": "1175"
+      },
+      "021503": {
+        "nivel": "MA",
+        "poblacion": 7391,
+        "vivienda": 1782,
+        "escenario": "1175"
+      },
+      "021504": {
+        "nivel": "A",
+        "poblacion": 523,
+        "vivienda": 147,
+        "escenario": "1175"
+      },
+      "021505": {
+        "nivel": "A",
+        "poblacion": 1001,
+        "vivienda": 285,
+        "escenario": "1175"
+      },
+      "021506": {
+        "nivel": "MA",
+        "poblacion": 505,
+        "vivienda": 155,
+        "escenario": "1175"
+      },
+      "021507": {
+        "nivel": "MA",
+        "poblacion": 597,
+        "vivienda": 155,
+        "escenario": "1175"
+      },
+      "021508": {
+        "nivel": "MA",
+        "poblacion": 2364,
+        "vivienda": 676,
+        "escenario": "1175"
+      },
+      "021509": {
+        "nivel": "MA",
+        "poblacion": 3980,
+        "vivienda": 1196,
+        "escenario": "1175"
+      },
+      "021510": {
+        "nivel": "A",
+        "poblacion": 1026,
+        "vivienda": 305,
+        "escenario": "1175"
+      },
+      "021511": {
+        "nivel": "MA",
+        "poblacion": 2673,
+        "vivienda": 774,
+        "escenario": "1175"
+      },
+      "021601": {
+        "nivel": "MA",
+        "poblacion": 13834,
+        "vivienda": 3771,
+        "escenario": "1175"
+      },
+      "021602": {
+        "nivel": "MA",
+        "poblacion": 2954,
+        "vivienda": 895,
+        "escenario": "1175"
+      },
+      "021603": {
+        "nivel": "MA",
+        "poblacion": 5806,
+        "vivienda": 1641,
+        "escenario": "1175"
+      },
+      "021701": {
+        "nivel": "A",
+        "poblacion": 4406,
+        "vivienda": 1299,
+        "escenario": "1175"
+      },
+      "021702": {
+        "nivel": "A",
+        "poblacion": 3907,
+        "vivienda": 950,
+        "escenario": "1175"
+      },
+      "021703": {
+        "nivel": "A",
+        "poblacion": 409,
+        "vivienda": 118,
+        "escenario": "1175"
+      },
+      "021707": {
+        "nivel": "A",
+        "poblacion": 923,
+        "vivienda": 349,
+        "escenario": "1175"
+      },
+      "021710": {
+        "nivel": "A",
+        "poblacion": 2462,
+        "vivienda": 728,
+        "escenario": "1175"
+      },
+      "021802": {
+        "nivel": "A",
+        "poblacion": 4420,
+        "vivienda": 1401,
+        "escenario": "1175"
+      },
+      "021804": {
+        "nivel": "MA",
+        "poblacion": 3125,
+        "vivienda": 975,
+        "escenario": "1175"
+      },
+      "021901": {
+        "nivel": "A",
+        "poblacion": 5411,
+        "vivienda": 1456,
+        "escenario": "1175"
+      },
+      "021904": {
+        "nivel": "MA",
+        "poblacion": 2739,
+        "vivienda": 812,
+        "escenario": "1175"
+      },
+      "021905": {
+        "nivel": "MA",
+        "poblacion": 905,
+        "vivienda": 260,
+        "escenario": "1175"
+      },
+      "021906": {
+        "nivel": "MA",
+        "poblacion": 3518,
+        "vivienda": 999,
+        "escenario": "1175"
+      },
+      "021908": {
+        "nivel": "MA",
+        "poblacion": 2278,
+        "vivienda": 663,
+        "escenario": "1175"
+      },
+      "021909": {
+        "nivel": "MA",
+        "poblacion": 6187,
+        "vivienda": 1733,
+        "escenario": "1175"
+      },
+      "021910": {
+        "nivel": "MA",
+        "poblacion": 1482,
+        "vivienda": 482,
+        "escenario": "1175"
+      },
+      "022001": {
+        "nivel": "MA",
+        "poblacion": 20070,
+        "vivienda": 5495,
+        "escenario": "1175"
+      },
+      "022002": {
+        "nivel": "MA",
+        "poblacion": 1674,
+        "vivienda": 470,
+        "escenario": "1175"
+      },
+      "022003": {
+        "nivel": "A",
+        "poblacion": 6336,
+        "vivienda": 1976,
+        "escenario": "1175"
+      },
+      "022004": {
+        "nivel": "A",
+        "poblacion": 1343,
+        "vivienda": 372,
+        "escenario": "1175"
+      },
+      "022006": {
+        "nivel": "MA",
+        "poblacion": 2657,
+        "vivienda": 761,
+        "escenario": "1175"
+      },
+      "022007": {
+        "nivel": "A",
+        "poblacion": 1840,
+        "vivienda": 493,
+        "escenario": "1175"
+      },
+      "022008": {
+        "nivel": "MA",
+        "poblacion": 5292,
+        "vivienda": 1544,
+        "escenario": "1175"
+      },
+      "060101": {
+        "nivel": "A",
+        "poblacion": 218741,
+        "vivienda": 51111,
+        "escenario": "1175"
+      },
+      "060102": {
+        "nivel": "MA",
+        "poblacion": 7939,
+        "vivienda": 2377,
+        "escenario": "1175"
+      },
+      "060103": {
+        "nivel": "MA",
+        "poblacion": 3660,
+        "vivienda": 1023,
+        "escenario": "1175"
+      },
+      "060104": {
+        "nivel": "MA",
+        "poblacion": 6760,
+        "vivienda": 1839,
+        "escenario": "1175"
+      },
+      "060105": {
+        "nivel": "MA",
+        "poblacion": 19175,
+        "vivienda": 5947,
+        "escenario": "1175"
+      },
+      "060106": {
+        "nivel": "MA",
+        "poblacion": 15020,
+        "vivienda": 4067,
+        "escenario": "1175"
+      },
+      "060107": {
+        "nivel": "MA",
+        "poblacion": 5639,
+        "vivienda": 1637,
+        "escenario": "1175"
+      },
+      "060108": {
+        "nivel": "A",
+        "poblacion": 46149,
+        "vivienda": 11922,
+        "escenario": "1175"
+      },
+      "060109": {
+        "nivel": "MA",
+        "poblacion": 8271,
+        "vivienda": 2393,
+        "escenario": "1175"
+      },
+      "060110": {
+        "nivel": "MA",
+        "poblacion": 3469,
+        "vivienda": 1204,
+        "escenario": "1175"
+      },
+      "060111": {
+        "nivel": "MA",
+        "poblacion": 9267,
+        "vivienda": 2731,
+        "escenario": "1175"
+      },
+      "060112": {
+        "nivel": "MA",
+        "poblacion": 4343,
+        "vivienda": 1273,
+        "escenario": "1175"
+      },
+      "060201": {
+        "nivel": "MA",
+        "poblacion": 31222,
+        "vivienda": 8391,
+        "escenario": "1175"
+      },
+      "060202": {
+        "nivel": "MA",
+        "poblacion": 23524,
+        "vivienda": 5771,
+        "escenario": "1175"
+      },
+      "060203": {
+        "nivel": "MA",
+        "poblacion": 13406,
+        "vivienda": 3863,
+        "escenario": "1175"
+      },
+      "060204": {
+        "nivel": "MA",
+        "poblacion": 7535,
+        "vivienda": 2121,
+        "escenario": "1175"
+      },
+      "060304": {
+        "nivel": "MA",
+        "poblacion": 10657,
+        "vivienda": 3269,
+        "escenario": "1175"
+      },
+      "060309": {
+        "nivel": "MA",
+        "poblacion": 7352,
+        "vivienda": 2526,
+        "escenario": "1175"
+      },
+      "060310": {
+        "nivel": "A",
+        "poblacion": 5055,
+        "vivienda": 1505,
+        "escenario": "1175"
+      },
+      "060401": {
+        "nivel": "A",
+        "poblacion": 47279,
+        "vivienda": 13424,
+        "escenario": "1175"
+      },
+      "060407": {
+        "nivel": "MA",
+        "poblacion": 5546,
+        "vivienda": 1735,
+        "escenario": "1175"
+      },
+      "060409": {
+        "nivel": "MA",
+        "poblacion": 7972,
+        "vivienda": 2468,
+        "escenario": "1175"
+      },
+      "060410": {
+        "nivel": "MA",
+        "poblacion": 11093,
+        "vivienda": 3544,
+        "escenario": "1175"
+      },
+      "060411": {
+        "nivel": "MA",
+        "poblacion": 7075,
+        "vivienda": 2264,
+        "escenario": "1175"
+      },
+      "060412": {
+        "nivel": "MA",
+        "poblacion": 3203,
+        "vivienda": 900,
+        "escenario": "1175"
+      },
+      "060415": {
+        "nivel": "MA",
+        "poblacion": 8023,
+        "vivienda": 2300,
+        "escenario": "1175"
+      },
+      "060416": {
+        "nivel": "MA",
+        "poblacion": 958,
+        "vivienda": 316,
+        "escenario": "1175"
+      },
+      "060418": {
+        "nivel": "MA",
+        "poblacion": 859,
+        "vivienda": 312,
+        "escenario": "1175"
+      },
+      "060419": {
+        "nivel": "MA",
+        "poblacion": 9134,
+        "vivienda": 2993,
+        "escenario": "1175"
+      },
+      "060501": {
+        "nivel": "MA",
+        "poblacion": 7461,
+        "vivienda": 2181,
+        "escenario": "1175"
+      },
+      "060502": {
+        "nivel": "MA",
+        "poblacion": 2635,
+        "vivienda": 798,
+        "escenario": "1175"
+      },
+      "060503": {
+        "nivel": "MA",
+        "poblacion": 1338,
+        "vivienda": 440,
+        "escenario": "1175"
+      },
+      "060504": {
+        "nivel": "MA",
+        "poblacion": 2679,
+        "vivienda": 869,
+        "escenario": "1175"
+      },
+      "060505": {
+        "nivel": "MA",
+        "poblacion": 3399,
+        "vivienda": 1037,
+        "escenario": "1175"
+      },
+      "060506": {
+        "nivel": "MA",
+        "poblacion": 994,
+        "vivienda": 309,
+        "escenario": "1175"
+      },
+      "060507": {
+        "nivel": "MA",
+        "poblacion": 2461,
+        "vivienda": 874,
+        "escenario": "1175"
+      },
+      "060508": {
+        "nivel": "A",
+        "poblacion": 6726,
+        "vivienda": 2231,
+        "escenario": "1175"
+      },
+      "060601": {
+        "nivel": "MA",
+        "poblacion": 50905,
+        "vivienda": 15430,
+        "escenario": "1175"
+      },
+      "060607": {
+        "nivel": "MA",
+        "poblacion": 12987,
+        "vivienda": 3749,
+        "escenario": "1175"
+      },
+      "060701": {
+        "nivel": "MA",
+        "poblacion": 59913,
+        "vivienda": 19982,
+        "escenario": "1175"
+      },
+      "060702": {
+        "nivel": "A",
+        "poblacion": 2920,
+        "vivienda": 848,
+        "escenario": "1175"
+      },
+      "060703": {
+        "nivel": "MA",
+        "poblacion": 15111,
+        "vivienda": 4223,
+        "escenario": "1175"
+      },
+      "060807": {
+        "nivel": "MA",
+        "poblacion": 8344,
+        "vivienda": 2424,
+        "escenario": "1175"
+      },
+      "060808": {
+        "nivel": "A",
+        "poblacion": 6834,
+        "vivienda": 1970,
+        "escenario": "1175"
+      },
+      "060809": {
+        "nivel": "MA",
+        "poblacion": 7033,
+        "vivienda": 1805,
+        "escenario": "1175"
+      },
+      "060810": {
+        "nivel": "MA",
+        "poblacion": 4693,
+        "vivienda": 1425,
+        "escenario": "1175"
+      },
+      "061001": {
+        "nivel": "A",
+        "poblacion": 19870,
+        "vivienda": 5830,
+        "escenario": "1175"
+      },
+      "061002": {
+        "nivel": "MA",
+        "poblacion": 2965,
+        "vivienda": 954,
+        "escenario": "1175"
+      },
+      "061003": {
+        "nivel": "A",
+        "poblacion": 2664,
+        "vivienda": 805,
+        "escenario": "1175"
+      },
+      "061004": {
+        "nivel": "MA",
+        "poblacion": 5136,
+        "vivienda": 1728,
+        "escenario": "1175"
+      },
+      "061005": {
+        "nivel": "MA",
+        "poblacion": 1901,
+        "vivienda": 631,
+        "escenario": "1175"
+      },
+      "061006": {
+        "nivel": "MA",
+        "poblacion": 3544,
+        "vivienda": 1164,
+        "escenario": "1175"
+      },
+      "061007": {
+        "nivel": "MA",
+        "poblacion": 12023,
+        "vivienda": 3472,
+        "escenario": "1175"
+      },
+      "061101": {
+        "nivel": "MA",
+        "poblacion": 13432,
+        "vivienda": 4394,
+        "escenario": "1175"
+      },
+      "061102": {
+        "nivel": "MA",
+        "poblacion": 1319,
+        "vivienda": 462,
+        "escenario": "1175"
+      },
+      "061103": {
+        "nivel": "MA",
+        "poblacion": 4094,
+        "vivienda": 1306,
+        "escenario": "1175"
+      },
+      "061104": {
+        "nivel": "MA",
+        "poblacion": 2747,
+        "vivienda": 857,
+        "escenario": "1175"
+      },
+      "061105": {
+        "nivel": "MA",
+        "poblacion": 1627,
+        "vivienda": 543,
+        "escenario": "1175"
+      },
+      "061106": {
+        "nivel": "MA",
+        "poblacion": 2165,
+        "vivienda": 766,
+        "escenario": "1175"
+      },
+      "061107": {
+        "nivel": "MA",
+        "poblacion": 4481,
+        "vivienda": 1470,
+        "escenario": "1175"
+      },
+      "061108": {
+        "nivel": "MA",
+        "poblacion": 1290,
+        "vivienda": 461,
+        "escenario": "1175"
+      },
+      "061109": {
+        "nivel": "MA",
+        "poblacion": 3293,
+        "vivienda": 1094,
+        "escenario": "1175"
+      },
+      "061110": {
+        "nivel": "MA",
+        "poblacion": 2229,
+        "vivienda": 760,
+        "escenario": "1175"
+      },
+      "061111": {
+        "nivel": "A",
+        "poblacion": 3652,
+        "vivienda": 1183,
+        "escenario": "1175"
+      },
+      "061112": {
+        "nivel": "MA",
+        "poblacion": 2688,
+        "vivienda": 854,
+        "escenario": "1175"
+      },
+      "061113": {
+        "nivel": "MA",
+        "poblacion": 3026,
+        "vivienda": 954,
+        "escenario": "1175"
+      },
+      "061201": {
+        "nivel": "MA",
+        "poblacion": 12463,
+        "vivienda": 3842,
+        "escenario": "1175"
+      },
+      "061202": {
+        "nivel": "MA",
+        "poblacion": 4294,
+        "vivienda": 1306,
+        "escenario": "1175"
+      },
+      "061203": {
+        "nivel": "MA",
+        "poblacion": 958,
+        "vivienda": 327,
+        "escenario": "1175"
+      },
+      "061204": {
+        "nivel": "MA",
+        "poblacion": 3387,
+        "vivienda": 933,
+        "escenario": "1175"
+      },
+      "061301": {
+        "nivel": "A",
+        "poblacion": 9226,
+        "vivienda": 2902,
+        "escenario": "1175"
+      },
+      "061302": {
+        "nivel": "MA",
+        "poblacion": 1337,
+        "vivienda": 438,
+        "escenario": "1175"
+      },
+      "061303": {
+        "nivel": "MA",
+        "poblacion": 8958,
+        "vivienda": 2408,
+        "escenario": "1175"
+      },
+      "061304": {
+        "nivel": "MA",
+        "poblacion": 3355,
+        "vivienda": 1001,
+        "escenario": "1175"
+      },
+      "061305": {
+        "nivel": "MA",
+        "poblacion": 2321,
+        "vivienda": 796,
+        "escenario": "1175"
+      },
+      "061306": {
+        "nivel": "MA",
+        "poblacion": 2097,
+        "vivienda": 656,
+        "escenario": "1175"
+      },
+      "061307": {
+        "nivel": "MA",
+        "poblacion": 3896,
+        "vivienda": 1281,
+        "escenario": "1175"
+      },
+      "061308": {
+        "nivel": "MA",
+        "poblacion": 1446,
+        "vivienda": 494,
+        "escenario": "1175"
+      },
+      "061309": {
+        "nivel": "MA",
+        "poblacion": 425,
+        "vivienda": 109,
+        "escenario": "1175"
+      },
+      "061310": {
+        "nivel": "MA",
+        "poblacion": 1259,
+        "vivienda": 372,
+        "escenario": "1175"
+      },
+      "061311": {
+        "nivel": "MA",
+        "poblacion": 2844,
+        "vivienda": 808,
+        "escenario": "1175"
+      },
+      "130106": {
+        "nivel": "M",
+        "poblacion": 37206,
+        "vivienda": 9293,
+        "escenario": "1175"
+      },
+      "130108": {
+        "nivel": "A",
+        "poblacion": 3586,
+        "vivienda": 930,
+        "escenario": "1175"
+      },
+      "130110": {
+        "nivel": "MA",
+        "poblacion": 4061,
+        "vivienda": 1128,
+        "escenario": "1175"
+      },
+      "130202": {
+        "nivel": "A",
+        "poblacion": 15267,
+        "vivienda": 4005,
+        "escenario": "1175"
+      },
+      "130208": {
+        "nivel": "A",
+        "poblacion": 28492,
+        "vivienda": 7186,
+        "escenario": "1176"
+      },
+      "130401": {
+        "nivel": "M",
+        "poblacion": 45733,
+        "vivienda": 12267,
+        "escenario": "1175"
+      },
+      "130402": {
+        "nivel": "M",
+        "poblacion": 21056,
+        "vivienda": 5926,
+        "escenario": "1175"
+      },
+      "130501": {
+        "nivel": "MA",
+        "poblacion": 11505,
+        "vivienda": 3839,
+        "escenario": "1175"
+      },
+      "130502": {
+        "nivel": "MA",
+        "poblacion": 4866,
+        "vivienda": 1594,
+        "escenario": "1175"
+      },
+      "130503": {
+        "nivel": "MA",
+        "poblacion": 6221,
+        "vivienda": 1879,
+        "escenario": "1175"
+      },
+      "130504": {
+        "nivel": "MA",
+        "poblacion": 5432,
+        "vivienda": 1562,
+        "escenario": "1175"
+      },
+      "130601": {
+        "nivel": "MA",
+        "poblacion": 24169,
+        "vivienda": 6933,
+        "escenario": "1175"
+      },
+      "130602": {
+        "nivel": "MA",
+        "poblacion": 9252,
+        "vivienda": 2642,
+        "escenario": "1175"
+      },
+      "130604": {
+        "nivel": "MA",
+        "poblacion": 2420,
+        "vivienda": 846,
+        "escenario": "1175"
+      },
+      "130605": {
+        "nivel": "MA",
+        "poblacion": 3940,
+        "vivienda": 1153,
+        "escenario": "1175"
+      },
+      "130606": {
+        "nivel": "MA",
+        "poblacion": 614,
+        "vivienda": 214,
+        "escenario": "1175"
+      },
+      "130608": {
+        "nivel": "MA",
+        "poblacion": 2693,
+        "vivienda": 826,
+        "escenario": "1175"
+      },
+      "130610": {
+        "nivel": "MA",
+        "poblacion": 523,
+        "vivienda": 146,
+        "escenario": "1175"
+      },
+      "130611": {
+        "nivel": "MA",
+        "poblacion": 5831,
+        "vivienda": 1865,
+        "escenario": "1175"
+      },
+      "130613": {
+        "nivel": "MA",
+        "poblacion": 7032,
+        "vivienda": 2091,
+        "escenario": "1175"
+      },
+      "130614": {
+        "nivel": "MA",
+        "poblacion": 21388,
+        "vivienda": 6349,
+        "escenario": "1175"
+      },
+      "130702": {
+        "nivel": "M",
+        "poblacion": 40217,
+        "vivienda": 11186,
+        "escenario": "1175"
+      },
+      "130705": {
+        "nivel": "M",
+        "poblacion": 11948,
+        "vivienda": 3560,
+        "escenario": "1175"
+      },
+      "130901": {
+        "nivel": "MA",
+        "poblacion": 66902,
+        "vivienda": 15399,
+        "escenario": "1175"
+      },
+      "130902": {
+        "nivel": "MA",
+        "poblacion": 16769,
+        "vivienda": 4713,
+        "escenario": "1175"
+      },
+      "130904": {
+        "nivel": "MA",
+        "poblacion": 7822,
+        "vivienda": 2167,
+        "escenario": "1175"
+      },
+      "130905": {
+        "nivel": "MA",
+        "poblacion": 10431,
+        "vivienda": 2869,
+        "escenario": "1175"
+      },
+      "130906": {
+        "nivel": "MA",
+        "poblacion": 12922,
+        "vivienda": 3424,
+        "escenario": "1175"
+      },
+      "130907": {
+        "nivel": "MA",
+        "poblacion": 8916,
+        "vivienda": 2348,
+        "escenario": "1175"
+      },
+      "131001": {
+        "nivel": "MA",
+        "poblacion": 18311,
+        "vivienda": 5052,
+        "escenario": "1175"
+      },
+      "131002": {
+        "nivel": "MA",
+        "poblacion": 4810,
+        "vivienda": 1300,
+        "escenario": "1175"
+      },
+      "131003": {
+        "nivel": "MA",
+        "poblacion": 5319,
+        "vivienda": 1395,
+        "escenario": "1175"
+      },
+      "131004": {
+        "nivel": "MA",
+        "poblacion": 1734,
+        "vivienda": 496,
+        "escenario": "1175"
+      },
+      "131005": {
+        "nivel": "MA",
+        "poblacion": 2339,
+        "vivienda": 716,
+        "escenario": "1175"
+      },
+      "131006": {
+        "nivel": "MA",
+        "poblacion": 12291,
+        "vivienda": 2978,
+        "escenario": "1175"
+      },
+      "131007": {
+        "nivel": "MA",
+        "poblacion": 2852,
+        "vivienda": 829,
+        "escenario": "1175"
+      },
+      "131008": {
+        "nivel": "MA",
+        "poblacion": 3240,
+        "vivienda": 873,
+        "escenario": "1175"
+      },
+      "131101": {
+        "nivel": "A",
+        "poblacion": 13374,
+        "vivienda": 3945,
+        "escenario": "1175"
+      },
+      "131102": {
+        "nivel": "MA",
+        "poblacion": 4725,
+        "vivienda": 1446,
+        "escenario": "1175"
+      },
+      "131103": {
+        "nivel": "MA",
+        "poblacion": 2407,
+        "vivienda": 709,
+        "escenario": "1175"
+      },
+      "131104": {
+        "nivel": "MA",
+        "poblacion": 6386,
+        "vivienda": 1677,
+        "escenario": "1175"
+      },
+      "131202": {
+        "nivel": "A",
+        "poblacion": 32842,
+        "vivienda": 8050,
+        "escenario": "1175"
+      },
+      "140102": {
+        "nivel": "A",
+        "poblacion": 18364,
+        "vivienda": 5205,
+        "escenario": "1175"
+      },
+      "140110": {
+        "nivel": "A",
+        "poblacion": 8201,
+        "vivienda": 2589,
+        "escenario": "1175"
+      },
+      "140115": {
+        "nivel": "M",
+        "poblacion": 11617,
+        "vivienda": 3401,
+        "escenario": "1175"
+      },
+      "140116": {
+        "nivel": "M",
+        "poblacion": 14809,
+        "vivienda": 4452,
+        "escenario": "1175"
+      },
+      "140117": {
+        "nivel": "A",
+        "poblacion": 22624,
+        "vivienda": 5863,
+        "escenario": "1176"
+      },
+      "140119": {
+        "nivel": "A",
+        "poblacion": 8701,
+        "vivienda": 2511,
+        "escenario": "1176"
+      },
+      "140120": {
+        "nivel": "M",
+        "poblacion": 27782,
+        "vivienda": 7401,
+        "escenario": "1175"
+      },
+      "140202": {
+        "nivel": "MA",
+        "poblacion": 11366,
+        "vivienda": 2733,
+        "escenario": "1175"
+      },
+      "140203": {
+        "nivel": "MA",
+        "poblacion": 13858,
+        "vivienda": 3436,
+        "escenario": "1175"
+      },
+      "140204": {
+        "nivel": "M",
+        "poblacion": 3808,
+        "vivienda": 1019,
+        "escenario": "1175"
+      },
+      "140205": {
+        "nivel": "A",
+        "poblacion": 19651,
+        "vivienda": 5328,
+        "escenario": "1176"
+      },
+      "140206": {
+        "nivel": "M",
+        "poblacion": 14503,
+        "vivienda": 3515,
+        "escenario": "1175"
+      },
+      "140302": {
+        "nivel": "A",
+        "poblacion": 1407,
+        "vivienda": 396,
+        "escenario": "1175"
+      },
+      "140303": {
+        "nivel": "M",
+        "poblacion": 8856,
+        "vivienda": 2190,
+        "escenario": "1175"
+      },
+      "140304": {
+        "nivel": "A",
+        "poblacion": 17204,
+        "vivienda": 4423,
+        "escenario": "1176"
+      },
+      "140306": {
+        "nivel": "A",
+        "poblacion": 48209,
+        "vivienda": 10009,
+        "escenario": "1176"
+      },
+      "140307": {
+        "nivel": "A",
+        "poblacion": 29836,
+        "vivienda": 7416,
+        "escenario": "1175"
+      },
+      "140308": {
+        "nivel": "M",
+        "poblacion": 46484,
+        "vivienda": 11513,
+        "escenario": "1175"
+      },
+      "140309": {
+        "nivel": "M",
+        "poblacion": 8060,
+        "vivienda": 2164,
+        "escenario": "1175"
+      },
+      "140310": {
+        "nivel": "MA",
+        "poblacion": 12595,
+        "vivienda": 3509,
+        "escenario": "1175"
+      },
+      "140312": {
+        "nivel": "M",
+        "poblacion": 21847,
+        "vivienda": 4867,
+        "escenario": "1175"
+      },
+      "150301": {
+        "nivel": "MA",
+        "poblacion": 2082,
+        "vivienda": 617,
+        "escenario": "1175"
+      },
+      "150302": {
+        "nivel": "MA",
+        "poblacion": 858,
+        "vivienda": 275,
+        "escenario": "1175"
+      },
+      "150303": {
+        "nivel": "MA",
+        "poblacion": 1672,
+        "vivienda": 521,
+        "escenario": "1175"
+      },
+      "150304": {
+        "nivel": "MA",
+        "poblacion": 984,
+        "vivienda": 386,
+        "escenario": "1175"
+      },
+      "150305": {
+        "nivel": "A",
+        "poblacion": 963,
+        "vivienda": 360,
+        "escenario": "1175"
+      },
+      "150401": {
+        "nivel": "A",
+        "poblacion": 2385,
+        "vivienda": 682,
+        "escenario": "1175"
+      },
+      "150404": {
+        "nivel": "A",
+        "poblacion": 760,
+        "vivienda": 299,
+        "escenario": "1175"
+      },
+      "150406": {
+        "nivel": "A",
+        "poblacion": 555,
+        "vivienda": 231,
+        "escenario": "1175"
+      },
+      "150602": {
+        "nivel": "A",
+        "poblacion": 687,
+        "vivienda": 276,
+        "escenario": "1175"
+      },
+      "150608": {
+        "nivel": "A",
+        "poblacion": 1028,
+        "vivienda": 422,
+        "escenario": "1175"
+      },
+      "150610": {
+        "nivel": "A",
+        "poblacion": 830,
+        "vivienda": 157,
+        "escenario": "1175"
+      },
+      "150701": {
+        "nivel": "A",
+        "poblacion": 4058,
+        "vivienda": 1232,
+        "escenario": "1175"
+      },
+      "150704": {
+        "nivel": "A",
+        "poblacion": 331,
+        "vivienda": 158,
+        "escenario": "1175"
+      },
+      "150705": {
+        "nivel": "A",
+        "poblacion": 3826,
+        "vivienda": 767,
+        "escenario": "1175"
+      },
+      "150708": {
+        "nivel": "A",
+        "poblacion": 875,
+        "vivienda": 284,
+        "escenario": "1175"
+      },
+      "150709": {
+        "nivel": "A",
+        "poblacion": 1302,
+        "vivienda": 448,
+        "escenario": "1175"
+      },
+      "150712": {
+        "nivel": "A",
+        "poblacion": 666,
+        "vivienda": 198,
+        "escenario": "1175"
+      },
+      "150718": {
+        "nivel": "MA",
+        "poblacion": 1202,
+        "vivienda": 424,
+        "escenario": "1175"
+      },
+      "150719": {
+        "nivel": "A",
+        "poblacion": 699,
+        "vivienda": 139,
+        "escenario": "1175"
+      },
+      "150720": {
+        "nivel": "A",
+        "poblacion": 374,
+        "vivienda": 129,
+        "escenario": "1175"
+      },
+      "150721": {
+        "nivel": "A",
+        "poblacion": 1223,
+        "vivienda": 468,
+        "escenario": "1175"
+      },
+      "150722": {
+        "nivel": "A",
+        "poblacion": 4245,
+        "vivienda": 1132,
+        "escenario": "1175"
+      },
+      "150729": {
+        "nivel": "A",
+        "poblacion": 320,
+        "vivienda": 144,
+        "escenario": "1175"
+      },
+      "150802": {
+        "nivel": "MA",
+        "poblacion": 2208,
+        "vivienda": 736,
+        "escenario": "1175"
+      },
+      "150901": {
+        "nivel": "A",
+        "poblacion": 12150,
+        "vivienda": 2950,
+        "escenario": "1175"
+      },
+      "150902": {
+        "nivel": "A",
+        "poblacion": 546,
+        "vivienda": 235,
+        "escenario": "1175"
+      },
+      "150903": {
+        "nivel": "A",
+        "poblacion": 576,
+        "vivienda": 193,
+        "escenario": "1175"
+      },
+      "150906": {
+        "nivel": "A",
+        "poblacion": 2526,
+        "vivienda": 579,
+        "escenario": "1175"
+      },
+      "151002": {
+        "nivel": "A",
+        "poblacion": 1534,
+        "vivienda": 97,
+        "escenario": "1175"
+      },
+      "151014": {
+        "nivel": "A",
+        "poblacion": 596,
+        "vivienda": 123,
+        "escenario": "1175"
+      },
+      "151021": {
+        "nivel": "A",
+        "poblacion": 229,
+        "vivienda": 89,
+        "escenario": "1175"
+      },
+      "151028": {
+        "nivel": "A",
+        "poblacion": 507,
+        "vivienda": 146,
+        "escenario": "1175"
+      },
+      "151033": {
+        "nivel": "A",
+        "poblacion": 311,
+        "vivienda": 105,
+        "escenario": "1175"
+      },
+      "200101": {
+        "nivel": "M",
+        "poblacion": 158495,
+        "vivienda": 33987,
+        "escenario": "1175"
+      },
+      "200104": {
+        "nivel": "M",
+        "poblacion": 160201,
+        "vivienda": 38185,
+        "escenario": "1175"
+      },
+      "200105": {
+        "nivel": "M",
+        "poblacion": 75870,
+        "vivienda": 18280,
+        "escenario": "1175"
+      },
+      "200107": {
+        "nivel": "A",
+        "poblacion": 18671,
+        "vivienda": 5733,
+        "escenario": "1175"
+      },
+      "200108": {
+        "nivel": "A",
+        "poblacion": 5387,
+        "vivienda": 1408,
+        "escenario": "1175"
+      },
+      "200109": {
+        "nivel": "A",
+        "poblacion": 38734,
+        "vivienda": 9569,
+        "escenario": "1175"
+      },
+      "200110": {
+        "nivel": "A",
+        "poblacion": 41742,
+        "vivienda": 10413,
+        "escenario": "1175"
+      },
+      "200111": {
+        "nivel": "MA",
+        "poblacion": 26947,
+        "vivienda": 7353,
+        "escenario": "1175"
+      },
+      "200114": {
+        "nivel": "A",
+        "poblacion": 107495,
+        "vivienda": 27755,
+        "escenario": "1175"
+      },
+      "200115": {
+        "nivel": "M",
+        "poblacion": 165779,
+        "vivienda": 41208,
+        "escenario": "1175"
+      },
+      "200201": {
+        "nivel": "MA",
+        "poblacion": 30852,
+        "vivienda": 7996,
+        "escenario": "1175"
+      },
+      "200202": {
+        "nivel": "MA",
+        "poblacion": 19896,
+        "vivienda": 5053,
+        "escenario": "1175"
+      },
+      "200203": {
+        "nivel": "MA",
+        "poblacion": 2405,
+        "vivienda": 665,
+        "escenario": "1175"
+      },
+      "200204": {
+        "nivel": "MA",
+        "poblacion": 5734,
+        "vivienda": 1307,
+        "escenario": "1175"
+      },
+      "200205": {
+        "nivel": "MA",
+        "poblacion": 6179,
+        "vivienda": 1673,
+        "escenario": "1175"
+      },
+      "200206": {
+        "nivel": "MA",
+        "poblacion": 21257,
+        "vivienda": 5189,
+        "escenario": "1175"
+      },
+      "200207": {
+        "nivel": "MA",
+        "poblacion": 9621,
+        "vivienda": 2474,
+        "escenario": "1175"
+      },
+      "200208": {
+        "nivel": "MA",
+        "poblacion": 10510,
+        "vivienda": 2551,
+        "escenario": "1175"
+      },
+      "200209": {
+        "nivel": "MA",
+        "poblacion": 1654,
+        "vivienda": 480,
+        "escenario": "1175"
+      },
+      "200210": {
+        "nivel": "A",
+        "poblacion": 11179,
+        "vivienda": 3074,
+        "escenario": "1175"
+      },
+      "200301": {
+        "nivel": "MA",
+        "poblacion": 27599,
+        "vivienda": 7804,
+        "escenario": "1175"
+      },
+      "200302": {
+        "nivel": "MA",
+        "poblacion": 7317,
+        "vivienda": 2189,
+        "escenario": "1175"
+      },
+      "200303": {
+        "nivel": "MA",
+        "poblacion": 11186,
+        "vivienda": 3164,
+        "escenario": "1175"
+      },
+      "200304": {
+        "nivel": "MA",
+        "poblacion": 35548,
+        "vivienda": 9665,
+        "escenario": "1175"
+      },
+      "200305": {
+        "nivel": "MA",
+        "poblacion": 3871,
+        "vivienda": 1253,
+        "escenario": "1175"
+      },
+      "200306": {
+        "nivel": "MA",
+        "poblacion": 8678,
+        "vivienda": 2446,
+        "escenario": "1175"
+      },
+      "200307": {
+        "nivel": "MA",
+        "poblacion": 7140,
+        "vivienda": 1948,
+        "escenario": "1175"
+      },
+      "200308": {
+        "nivel": "MA",
+        "poblacion": 10162,
+        "vivienda": 2800,
+        "escenario": "1175"
+      },
+      "200401": {
+        "nivel": "A",
+        "poblacion": 82521,
+        "vivienda": 21683,
+        "escenario": "1175"
+      },
+      "200402": {
+        "nivel": "MA",
+        "poblacion": 9410,
+        "vivienda": 2764,
+        "escenario": "1175"
+      },
+      "200403": {
+        "nivel": "MA",
+        "poblacion": 7789,
+        "vivienda": 2274,
+        "escenario": "1175"
+      },
+      "200404": {
+        "nivel": "MA",
+        "poblacion": 13997,
+        "vivienda": 3793,
+        "escenario": "1175"
+      },
+      "200405": {
+        "nivel": "A",
+        "poblacion": 15239,
+        "vivienda": 4394,
+        "escenario": "1175"
+      },
+      "200406": {
+        "nivel": "MA",
+        "poblacion": 8527,
+        "vivienda": 2552,
+        "escenario": "1175"
+      },
+      "200407": {
+        "nivel": "MA",
+        "poblacion": 6433,
+        "vivienda": 2043,
+        "escenario": "1175"
+      },
+      "200408": {
+        "nivel": "A",
+        "poblacion": 3650,
+        "vivienda": 1075,
+        "escenario": "1175"
+      },
+      "200409": {
+        "nivel": "MA",
+        "poblacion": 5960,
+        "vivienda": 1943,
+        "escenario": "1175"
+      },
+      "200410": {
+        "nivel": "MA",
+        "poblacion": 8501,
+        "vivienda": 2423,
+        "escenario": "1175"
+      },
+      "200501": {
+        "nivel": "A",
+        "poblacion": 87979,
+        "vivienda": 22579,
+        "escenario": "1175"
+      },
+      "200502": {
+        "nivel": "A",
+        "poblacion": 2413,
+        "vivienda": 673,
+        "escenario": "1175"
+      },
+      "200503": {
+        "nivel": "M",
+        "poblacion": 1136,
+        "vivienda": 332,
+        "escenario": "1175"
+      },
+      "200504": {
+        "nivel": "A",
+        "poblacion": 14869,
+        "vivienda": 3704,
+        "escenario": "1175"
+      },
+      "200505": {
+        "nivel": "A",
+        "poblacion": 12950,
+        "vivienda": 3343,
+        "escenario": "1175"
+      },
+      "200506": {
+        "nivel": "MA",
+        "poblacion": 4923,
+        "vivienda": 1440,
+        "escenario": "1175"
+      },
+      "200507": {
+        "nivel": "MA",
+        "poblacion": 5622,
+        "vivienda": 1547,
+        "escenario": "1175"
+      },
+      "200601": {
+        "nivel": "M",
+        "poblacion": 169335,
+        "vivienda": 41441,
+        "escenario": "1175"
+      },
+      "200602": {
+        "nivel": "M",
+        "poblacion": 37530,
+        "vivienda": 8711,
+        "escenario": "1175"
+      },
+      "200603": {
+        "nivel": "A",
+        "poblacion": 20423,
+        "vivienda": 5457,
+        "escenario": "1175"
+      },
+      "200604": {
+        "nivel": "A",
+        "poblacion": 12119,
+        "vivienda": 3567,
+        "escenario": "1175"
+      },
+      "200605": {
+        "nivel": "A",
+        "poblacion": 29569,
+        "vivienda": 8110,
+        "escenario": "1175"
+      },
+      "200606": {
+        "nivel": "A",
+        "poblacion": 9036,
+        "vivienda": 2305,
+        "escenario": "1175"
+      },
+      "200607": {
+        "nivel": "A",
+        "poblacion": 26395,
+        "vivienda": 7230,
+        "escenario": "1175"
+      },
+      "200608": {
+        "nivel": "M",
+        "poblacion": 7047,
+        "vivienda": 1883,
+        "escenario": "1175"
+      },
+      "200701": {
+        "nivel": "A",
+        "poblacion": 98309,
+        "vivienda": 24206,
+        "escenario": "1175"
+      },
+      "200702": {
+        "nivel": "A",
+        "poblacion": 8316,
+        "vivienda": 2318,
+        "escenario": "1175"
+      },
+      "200703": {
+        "nivel": "A",
+        "poblacion": 12486,
+        "vivienda": 3301,
+        "escenario": "1175"
+      },
+      "200704": {
+        "nivel": "A",
+        "poblacion": 1312,
+        "vivienda": 355,
+        "escenario": "1175"
+      },
+      "200705": {
+        "nivel": "A",
+        "poblacion": 10699,
+        "vivienda": 2909,
+        "escenario": "1175"
+      },
+      "200706": {
+        "nivel": "A",
+        "poblacion": 13028,
+        "vivienda": 3498,
+        "escenario": "1175"
+      },
+      "200801": {
+        "nivel": "M",
+        "poblacion": 44590,
+        "vivienda": 11264,
+        "escenario": "1175"
+      },
+      "200802": {
+        "nivel": "M",
+        "poblacion": 4798,
+        "vivienda": 1206,
+        "escenario": "1175"
+      },
+      "200803": {
+        "nivel": "M",
+        "poblacion": 6855,
+        "vivienda": 1849,
+        "escenario": "1175"
+      },
+      "200804": {
+        "nivel": "M",
+        "poblacion": 4300,
+        "vivienda": 1036,
+        "escenario": "1175"
+      },
+      "200805": {
+        "nivel": "M",
+        "poblacion": 15630,
+        "vivienda": 3619,
+        "escenario": "1175"
+      },
+      "200806": {
+        "nivel": "M",
+        "poblacion": 3004,
+        "vivienda": 823,
+        "escenario": "1175"
+      },
+      "240101": {
+        "nivel": "A",
+        "poblacion": 102306,
+        "vivienda": 26748,
+        "escenario": "1175"
+      },
+      "240102": {
+        "nivel": "A",
+        "poblacion": 23337,
+        "vivienda": 6409,
+        "escenario": "1175"
+      },
+      "240103": {
+        "nivel": "A",
+        "poblacion": 9507,
+        "vivienda": 2628,
+        "escenario": "1175"
+      },
+      "240104": {
+        "nivel": "A",
+        "poblacion": 6728,
+        "vivienda": 1942,
+        "escenario": "1175"
+      },
+      "240105": {
+        "nivel": "A",
+        "poblacion": 8512,
+        "vivienda": 2503,
+        "escenario": "1175"
+      },
+      "240106": {
+        "nivel": "A",
+        "poblacion": 4572,
+        "vivienda": 1361,
+        "escenario": "1175"
+      },
+      "240201": {
+        "nivel": "A",
+        "poblacion": 12371,
+        "vivienda": 3300,
+        "escenario": "1175"
+      },
+      "240202": {
+        "nivel": "A",
+        "poblacion": 2350,
+        "vivienda": 739,
+        "escenario": "1175"
+      },
+      "240203": {
+        "nivel": "A",
+        "poblacion": 6336,
+        "vivienda": 1584,
+        "escenario": "1175"
+      },
+      "240301": {
+        "nivel": "A",
+        "poblacion": 21776,
+        "vivienda": 6065,
+        "escenario": "1175"
+      },
+      "240302": {
+        "nivel": "A",
+        "poblacion": 17366,
+        "vivienda": 4947,
+        "escenario": "1175"
+      },
+      "240303": {
+        "nivel": "M",
+        "poblacion": 3428,
+        "vivienda": 905,
+        "escenario": "1175"
+      },
+      "240304": {
+        "nivel": "A",
+        "poblacion": 6274,
+        "vivienda": 1771,
+        "escenario": "1175"
+      },
+      "130201": {
+        "nivel": "A",
+        "poblacion": 6462,
+        "vivienda": 1776,
+        "escenario": "1176"
+      },
+      "131201": {
+        "nivel": "M",
+        "poblacion": 52407,
+        "vivienda": 12036,
+        "escenario": "1176"
+      },
+      "140103": {
+        "nivel": "M",
+        "poblacion": 11993,
+        "vivienda": 3002,
+        "escenario": "1176"
+      },
+      "140107": {
+        "nivel": "M",
+        "poblacion": 9986,
+        "vivienda": 2814,
+        "escenario": "1176"
+      },
+      "140108": {
+        "nivel": "M",
+        "poblacion": 32225,
+        "vivienda": 7443,
+        "escenario": "1176"
+      },
+      "140109": {
+        "nivel": "A",
+        "poblacion": 2458,
+        "vivienda": 808,
+        "escenario": "1176"
+      },
+      "140114": {
+        "nivel": "M",
+        "poblacion": 12350,
+        "vivienda": 2931,
+        "escenario": "1176"
+      },
+      "140311": {
+        "nivel": "M",
+        "poblacion": 15846,
+        "vivienda": 3714,
+        "escenario": "1176"
+      },
+      "150405": {
+        "nivel": "MA",
+        "poblacion": 856,
+        "vivienda": 448,
+        "escenario": "1176"
+      },
+      "150603": {
+        "nivel": "A",
+        "poblacion": 902,
+        "vivienda": 346,
+        "escenario": "1176"
+      },
+      "150725": {
+        "nivel": "A",
+        "poblacion": 210,
+        "vivienda": 93,
+        "escenario": "1176"
+      },
+      "151007": {
+        "nivel": "MA",
+        "poblacion": 162,
+        "vivienda": 75,
+        "escenario": "1176"
+      },
+      "151018": {
+        "nivel": "M",
+        "poblacion": 546,
+        "vivienda": 214,
+        "escenario": "1176"
+      },
+      "151030": {
+        "nivel": "A",
+        "poblacion": 520,
+        "vivienda": 172,
+        "escenario": "1176"
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-30T00:45:42Z"
+    "leido": "2026-12-30T08:13:41Z"
   },
   "quebradas": {
     "fecha": "2026-12-27",
@@ -21554,7 +21278,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-30T00:48:44Z"
+    "leido": "2026-12-30T08:16:43Z"
   },
   "agua": {
     "total": 40,
@@ -22124,7 +21848,7 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-30T00:48:45Z"
+    "leido": "2026-12-30T08:16:44Z"
   },
   "incendios": {
     "total": 10,
@@ -22221,7 +21945,7 @@
       }
     ],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-30T00:48:46Z"
+    "leido": "2026-12-30T08:16:49Z"
   },
   "phisis": {
     "estaciones": [
@@ -24473,7 +24197,7 @@
       "clasificacion": 99.96
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-30T00:48:49Z"
+    "leido": "2026-12-30T08:16:51Z"
   },
   "dhn": {
     "generado": "2026-12-28T13:57:05Z",
@@ -24985,7 +24709,7 @@
         }
       ]
     },
-    "leido": "2026-12-30T00:48:50Z"
+    "leido": "2026-12-30T08:16:53Z"
   },
   "inaigem": {
     "estaciones": [
@@ -25031,7 +24755,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-30T00:48:50Z"
+    "leido": "2026-12-30T08:16:53Z"
   },
   "enfen_docs": {
     "docs": [
