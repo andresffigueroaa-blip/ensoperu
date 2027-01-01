@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2026-12-31T18:56:48Z",
+  "actualizado": "2027-01-01T00:48:59Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -3807,7 +3807,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2026-12-31T18:58:26Z"
+    "leido": "2027-01-01T00:50:37Z"
   },
   "quebradas": {
     "fecha": "2026-12-27",
@@ -21283,11 +21283,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2026-12-31T19:01:28Z"
+    "leido": "2027-01-01T00:53:38Z"
   },
   "agua": {
-    "total": 53,
-    "conexiones": 270213,
+    "total": 37,
+    "conexiones": 234461,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -21331,12 +21331,22 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Villa Maria Del Triunfo, Lima",
-        "conexiones": 24507,
+        "lugar": "Villa El Salvador, Lima",
+        "conexiones": 13371,
         "tipo": "Imprevista",
-        "motivo": "Rotura de tubería por tercero",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
+        "motivo": "Otros",
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-01",
+        "distrito": "150142"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Villa Maria Del Triunfo, Lima",
+        "conexiones": 12549,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-01",
         "distrito": "150143"
       },
       {
@@ -21380,16 +21390,6 @@
         "distrito": "200115"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "San Bartolo, Lima",
-        "conexiones": 5867,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150129"
-      },
-      {
         "eps": "EPS GRAU S.A.",
         "lugar": "Castilla, Piura",
         "conexiones": 5601,
@@ -21410,16 +21410,6 @@
         "distrito": "080901"
       },
       {
-        "eps": "UE AGUA TUMBES",
-        "lugar": "La Cruz, Tumbes",
-        "conexiones": 4500,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-31",
-        "restablece": "2027-01-02",
-        "distrito": "240103"
-      },
-      {
         "eps": "SEDAPAR  S.A.",
         "lugar": "Mollendo, Arequipa",
         "conexiones": 4393,
@@ -21428,26 +21418,6 @@
         "inicio": "2026-12-31",
         "restablece": "2027-01-01",
         "distrito": "040701"
-      },
-      {
-        "eps": "EPSEL S.A.",
-        "lugar": "Pimentel, Lambayeque",
-        "conexiones": 4000,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "140112"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Lurigancho, Lima",
-        "conexiones": 3948,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "150118"
       },
       {
         "eps": "SEDAPAL",
@@ -21461,26 +21431,6 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Villa El Salvador, Lima",
-        "conexiones": 3754,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "150142"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Cerro Colorado, Arequipa",
-        "conexiones": 3655,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "040104"
-      },
-      {
-        "eps": "SEDAPAL",
         "lugar": "Comas, Lima",
         "conexiones": 3646,
         "tipo": "Programada",
@@ -21491,33 +21441,33 @@
       },
       {
         "eps": "SEDAPAR  S.A.",
-        "lugar": "Majes, Arequipa",
-        "conexiones": 3500,
+        "lugar": "Cerro Colorado, Arequipa",
+        "conexiones": 3616,
+        "tipo": "Programada",
+        "motivo": "Ejecución de empalme",
+        "inicio": "2027-01-07",
+        "restablece": "2027-01-07",
+        "distrito": "040104"
+      },
+      {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "La Cruz, Tumbes",
+        "conexiones": 3000,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-02",
+        "distrito": "240103"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Cayma, Arequipa",
+        "conexiones": 2457,
         "tipo": "Imprevista",
         "motivo": "Rotura de tubería de agua potable",
         "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "040520"
-      },
-      {
-        "eps": "EPS ILO S.A.",
-        "lugar": "Ilo, Moquegua",
-        "conexiones": 3307,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "180301"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "La Molina, Lima",
-        "conexiones": 2503,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150114"
+        "restablece": "2027-01-01",
+        "distrito": "040103"
       },
       {
         "eps": "SEDAPAL",
@@ -21528,16 +21478,6 @@
         "inicio": "2027-01-02",
         "restablece": "2027-01-03",
         "distrito": "150111"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "San Juan De Miraflores, Lima",
-        "conexiones": 2407,
-        "tipo": "Imprevista",
-        "motivo": "Mantenimiento de redes secundarias",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "150133"
       },
       {
         "eps": "EPS EMAPAT S.A._",
@@ -21560,16 +21500,6 @@
         "distrito": "150106"
       },
       {
-        "eps": "EPS SEDA HUANCAYO S.A.",
-        "lugar": "Huancayo, Junin",
-        "conexiones": 2000,
-        "tipo": "Imprevista",
-        "motivo": "Linea de conduccion de agua cruda",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "120101"
-      },
-      {
         "eps": "EPS SEDA HUANUCO S.A.",
         "lugar": "Jose Crespo Y Castillo, Huanuco",
         "conexiones": 1955,
@@ -21581,43 +21511,23 @@
       },
       {
         "eps": "SEDAPAL",
-        "lugar": "Santiago De Surco, Lima",
-        "conexiones": 1870,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "150140"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Puente Piedra, Lima",
-        "conexiones": 1680,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150125"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Cayma, Arequipa",
-        "conexiones": 1480,
-        "tipo": "Programada",
-        "motivo": "Ejecución de empalme",
-        "inicio": "2027-01-06",
-        "restablece": "2027-01-06",
-        "distrito": "040103"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Magdalena Del Mar, Lima",
-        "conexiones": 1460,
+        "lugar": "Lurigancho, Lima",
+        "conexiones": 1880,
         "tipo": "Imprevista",
         "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150120"
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-01",
+        "distrito": "150118"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 1353,
+        "tipo": "Programada",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-01",
+        "distrito": "150114"
       },
       {
         "eps": "SEDAPAL",
@@ -21628,16 +21538,6 @@
         "inicio": "2027-01-07",
         "restablece": "2027-01-08",
         "distrito": "150113"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Paucarpata, Arequipa",
-        "conexiones": 1301,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "040112"
       },
       {
         "eps": "SEDAPAL",
@@ -21660,14 +21560,14 @@
         "distrito": "240203"
       },
       {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "San Luis, Lima",
-        "conexiones": 1038,
+        "eps": "SEDAPAL",
+        "lugar": "Santa Anita, Lima",
+        "conexiones": 1066,
         "tipo": "Imprevista",
-        "motivo": "Rotura de tubería por tercero",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150514"
+        "motivo": "Fuga en conexión",
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-01",
+        "distrito": "150137"
       },
       {
         "eps": "SEDAPAL",
@@ -21680,46 +21580,6 @@
         "distrito": "150104"
       },
       {
-        "eps": "UE AGUA TUMBES",
-        "lugar": "Pampas De Hospital, Tumbes",
-        "conexiones": 675,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-31",
-        "restablece": "2027-01-02",
-        "distrito": "240104"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Arequipa, Arequipa",
-        "conexiones": 543,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "040101"
-      },
-      {
-        "eps": "EPS EMAPA CAÑETE S.A",
-        "lugar": "Mala, Lima",
-        "conexiones": 467,
-        "tipo": "Imprevista",
-        "motivo": "Otros",
-        "inicio": "2026-12-27",
-        "restablece": "2026-12-31",
-        "distrito": "150509"
-      },
-      {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Punta De Bombon, Arequipa",
-        "conexiones": 437,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "040706"
-      },
-      {
         "eps": "SEDAPAR  S.A.",
         "lugar": "Sachaca, Arequipa",
         "conexiones": 428,
@@ -21730,14 +21590,24 @@
         "distrito": "040117"
       },
       {
-        "eps": "SEDAPAR  S.A.",
-        "lugar": "Islay, Arequipa",
-        "conexiones": 409,
+        "eps": "SEDAPAL",
+        "lugar": "Santiago De Surco, Lima",
+        "conexiones": 391,
+        "tipo": "Programada",
+        "motivo": "Ejecución de empalme",
+        "inicio": "2027-01-06",
+        "restablece": "2027-01-07",
+        "distrito": "150140"
+      },
+      {
+        "eps": "UE AGUA TUMBES",
+        "lugar": "Pampas De Hospital, Tumbes",
+        "conexiones": 375,
         "tipo": "Imprevista",
         "motivo": "Otros",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "040704"
+        "inicio": "2026-12-31",
+        "restablece": "2027-01-02",
+        "distrito": "240104"
       },
       {
         "eps": "SEDAPAL",
@@ -21760,46 +21630,6 @@
         "distrito": "150504"
       },
       {
-        "eps": "EMUSAP S.A.",
-        "lugar": "Chachapoyas, Amazonas",
-        "conexiones": 170,
-        "tipo": "Imprevista",
-        "motivo": "Baja producción en planta",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "010101"
-      },
-      {
-        "eps": "EPS SEDACUSCO S.A.",
-        "lugar": "Wanchaq, Cusco",
-        "conexiones": 150,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "080108"
-      },
-      {
-        "eps": "SEDA AYACUCHO S.A.",
-        "lugar": "San Juan Bautista, Ayacucho",
-        "conexiones": 150,
-        "tipo": "Imprevista",
-        "motivo": "Rotura de tubería de agua potable",
-        "inicio": "2026-12-31",
-        "restablece": "2026-12-31",
-        "distrito": "050110"
-      },
-      {
-        "eps": "SEDAPAL",
-        "lugar": "Surquillo, Lima",
-        "conexiones": 115,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2026-12-30",
-        "restablece": "2026-12-31",
-        "distrito": "150141"
-      },
-      {
         "eps": "SEDAPAL",
         "lugar": "San Martin De Porres, Lima",
         "conexiones": 111,
@@ -21808,6 +21638,16 @@
         "inicio": "2027-01-09",
         "restablece": "2027-01-10",
         "distrito": "150135"
+      },
+      {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Alto Selva Alegre, Arequipa",
+        "conexiones": 83,
+        "tipo": "Programada",
+        "motivo": "Ejecución de empalme",
+        "inicio": "2027-01-07",
+        "restablece": "2027-01-07",
+        "distrito": "040102"
       },
       {
         "eps": "SEDAPAR  S.A.",
@@ -21837,9 +21677,13 @@
         "cortes": 1,
         "conexiones": 25742
       },
+      "150142": {
+        "cortes": 1,
+        "conexiones": 13371
+      },
       "150143": {
         "cortes": 1,
-        "conexiones": 24507
+        "conexiones": 12549
       },
       "150103": {
         "cortes": 1,
@@ -21857,10 +21701,6 @@
         "cortes": 1,
         "conexiones": 6598
       },
-      "150129": {
-        "cortes": 1,
-        "conexiones": 5867
-      },
       "200104": {
         "cortes": 1,
         "conexiones": 5601
@@ -21869,57 +21709,33 @@
         "cortes": 1,
         "conexiones": 4943
       },
-      "240103": {
-        "cortes": 1,
-        "conexiones": 4500
-      },
       "040701": {
         "cortes": 1,
         "conexiones": 4393
-      },
-      "140112": {
-        "cortes": 1,
-        "conexiones": 4000
-      },
-      "150118": {
-        "cortes": 1,
-        "conexiones": 3948
       },
       "150109": {
         "cortes": 1,
         "conexiones": 3896
       },
-      "150142": {
-        "cortes": 1,
-        "conexiones": 3754
-      },
-      "040104": {
-        "cortes": 1,
-        "conexiones": 3655
-      },
       "150110": {
         "cortes": 1,
         "conexiones": 3646
       },
-      "040520": {
+      "040104": {
         "cortes": 1,
-        "conexiones": 3500
+        "conexiones": 3616
       },
-      "180301": {
+      "240103": {
         "cortes": 1,
-        "conexiones": 3307
+        "conexiones": 3000
       },
-      "150114": {
+      "040103": {
         "cortes": 1,
-        "conexiones": 2503
+        "conexiones": 2457
       },
       "150111": {
         "cortes": 1,
         "conexiones": 2412
-      },
-      "150133": {
-        "cortes": 1,
-        "conexiones": 2407
       },
       "170103": {
         "cortes": 1,
@@ -21929,37 +21745,21 @@
         "cortes": 1,
         "conexiones": 2033
       },
-      "120101": {
-        "cortes": 1,
-        "conexiones": 2000
-      },
       "100604": {
         "cortes": 1,
         "conexiones": 1955
       },
-      "150140": {
+      "150118": {
         "cortes": 1,
-        "conexiones": 1870
+        "conexiones": 1880
       },
-      "150125": {
+      "150114": {
         "cortes": 1,
-        "conexiones": 1680
-      },
-      "040103": {
-        "cortes": 1,
-        "conexiones": 1480
-      },
-      "150120": {
-        "cortes": 1,
-        "conexiones": 1460
+        "conexiones": 1353
       },
       "150113": {
         "cortes": 1,
         "conexiones": 1323
-      },
-      "040112": {
-        "cortes": 1,
-        "conexiones": 1301
       },
       "150116": {
         "cortes": 1,
@@ -21969,37 +21769,25 @@
         "cortes": 1,
         "conexiones": 1175
       },
-      "150514": {
+      "150137": {
         "cortes": 1,
-        "conexiones": 1038
+        "conexiones": 1066
       },
       "150104": {
         "cortes": 1,
         "conexiones": 787
       },
-      "240104": {
-        "cortes": 1,
-        "conexiones": 675
-      },
-      "040101": {
-        "cortes": 1,
-        "conexiones": 543
-      },
-      "150509": {
-        "cortes": 1,
-        "conexiones": 467
-      },
-      "040706": {
-        "cortes": 1,
-        "conexiones": 437
-      },
       "040117": {
         "cortes": 1,
         "conexiones": 428
       },
-      "040704": {
+      "150140": {
         "cortes": 1,
-        "conexiones": 409
+        "conexiones": 391
+      },
+      "240104": {
+        "cortes": 1,
+        "conexiones": 375
       },
       "150108": {
         "cortes": 1,
@@ -22009,25 +21797,13 @@
         "cortes": 1,
         "conexiones": 301
       },
-      "010101": {
-        "cortes": 1,
-        "conexiones": 170
-      },
-      "080108": {
-        "cortes": 1,
-        "conexiones": 150
-      },
-      "050110": {
-        "cortes": 1,
-        "conexiones": 150
-      },
-      "150141": {
-        "cortes": 1,
-        "conexiones": 115
-      },
       "150135": {
         "cortes": 1,
         "conexiones": 111
+      },
+      "040102": {
+        "cortes": 1,
+        "conexiones": 83
       },
       "040107": {
         "cortes": 1,
@@ -22035,13 +21811,13 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2026-12-31T19:01:30Z"
+    "leido": "2027-01-01T00:53:39Z"
   },
   "incendios": {
     "total": 0,
     "lista": [],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2026-12-31T19:01:31Z"
+    "leido": "2027-01-01T00:53:40Z"
   },
   "phisis": {
     "estaciones": [
@@ -24293,7 +24069,7 @@
       "clasificacion": 99.96
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2026-12-31T19:01:33Z"
+    "leido": "2027-01-01T00:53:42Z"
   },
   "dhn": {
     "generado": "2026-12-31T13:40:09Z",
@@ -24805,7 +24581,7 @@
         }
       ]
     },
-    "leido": "2026-12-31T19:01:34Z"
+    "leido": "2027-01-01T00:53:43Z"
   },
   "inaigem": {
     "estaciones": [
@@ -24851,7 +24627,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2026-12-31T19:01:34Z"
+    "leido": "2027-01-01T00:53:43Z"
   },
   "enfen_docs": {
     "docs": [
