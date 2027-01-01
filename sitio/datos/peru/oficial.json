@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2027-01-01T00:48:59Z",
+  "actualizado": "2027-01-01T08:34:58Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -501,13 +501,6 @@
     "vigente": true,
     "escenarios": [
       {
-        "id": "1173",
-        "inicio_vigencia": "2026-12-29 00:00:21",
-        "fin_vigencia": "2026-12-31 23:59:21",
-        "ambito": "COSTA SUR",
-        "distritos": 35
-      },
-      {
         "id": "1174",
         "inicio_vigencia": "2026-12-29 00:00:40",
         "fin_vigencia": "2027-01-01 23:59:40",
@@ -527,6 +520,13 @@
         "fin_vigencia": "2027-01-01 23:59:44",
         "ambito": "COSTA NORTE Y CENTRO Y LA SIERRA",
         "distritos": 396
+      },
+      {
+        "id": "1177",
+        "inicio_vigencia": "2027-01-01 00:00:03",
+        "fin_vigencia": "2027-01-02 23:59:03",
+        "ambito": "COSTA SUR",
+        "distritos": 24
       }
     ],
     "resumen": {
@@ -541,162 +541,12 @@
         "vivienda": 648194
       },
       "M": {
-        "distritos": 114,
-        "poblacion": 2679258,
-        "vivienda": 659250
+        "distritos": 108,
+        "poblacion": 2539483,
+        "vivienda": 618218
       }
     },
     "distritos": {
-      "040202": {
-        "nivel": "M",
-        "poblacion": 4641,
-        "vivienda": 1393,
-        "escenario": "1173"
-      },
-      "040204": {
-        "nivel": "M",
-        "poblacion": 6195,
-        "vivienda": 1775,
-        "escenario": "1173"
-      },
-      "040205": {
-        "nivel": "M",
-        "poblacion": 7106,
-        "vivienda": 2255,
-        "escenario": "1173"
-      },
-      "040206": {
-        "nivel": "M",
-        "poblacion": 4171,
-        "vivienda": 1344,
-        "escenario": "1173"
-      },
-      "040207": {
-        "nivel": "M",
-        "poblacion": 943,
-        "vivienda": 313,
-        "escenario": "1173"
-      },
-      "040208": {
-        "nivel": "M",
-        "poblacion": 15950,
-        "vivienda": 4755,
-        "escenario": "1173"
-      },
-      "040303": {
-        "nivel": "M",
-        "poblacion": 5215,
-        "vivienda": 1451,
-        "escenario": "1173"
-      },
-      "040305": {
-        "nivel": "M",
-        "poblacion": 3171,
-        "vivienda": 936,
-        "escenario": "1173"
-      },
-      "040307": {
-        "nivel": "M",
-        "poblacion": 9240,
-        "vivienda": 2559,
-        "escenario": "1173"
-      },
-      "040308": {
-        "nivel": "M",
-        "poblacion": 3685,
-        "vivienda": 950,
-        "escenario": "1173"
-      },
-      "040313": {
-        "nivel": "M",
-        "poblacion": 1877,
-        "vivienda": 615,
-        "escenario": "1173"
-      },
-      "040701": {
-        "nivel": "M",
-        "poblacion": 24073,
-        "vivienda": 6706,
-        "escenario": "1173"
-      },
-      "040702": {
-        "nivel": "M",
-        "poblacion": 8347,
-        "vivienda": 2690,
-        "escenario": "1173"
-      },
-      "040703": {
-        "nivel": "M",
-        "poblacion": 6854,
-        "vivienda": 2065,
-        "escenario": "1173"
-      },
-      "040704": {
-        "nivel": "M",
-        "poblacion": 5132,
-        "vivienda": 1461,
-        "escenario": "1173"
-      },
-      "040706": {
-        "nivel": "M",
-        "poblacion": 6456,
-        "vivienda": 2200,
-        "escenario": "1173"
-      },
-      "180101": {
-        "nivel": "M",
-        "poblacion": 65808,
-        "vivienda": 21122,
-        "escenario": "1173"
-      },
-      "180301": {
-        "nivel": "M",
-        "poblacion": 66479,
-        "vivienda": 19975,
-        "escenario": "1173"
-      },
-      "180303": {
-        "nivel": "M",
-        "poblacion": 4453,
-        "vivienda": 1427,
-        "escenario": "1173"
-      },
-      "230102": {
-        "nivel": "M",
-        "poblacion": 34061,
-        "vivienda": 8148,
-        "escenario": "1173"
-      },
-      "230104": {
-        "nivel": "M",
-        "poblacion": 31866,
-        "vivienda": 8864,
-        "escenario": "1173"
-      },
-      "230105": {
-        "nivel": "M",
-        "poblacion": 2613,
-        "vivienda": 1104,
-        "escenario": "1173"
-      },
-      "230109": {
-        "nivel": "M",
-        "poblacion": 3227,
-        "vivienda": 1635,
-        "escenario": "1173"
-      },
-      "230301": {
-        "nivel": "M",
-        "poblacion": 2256,
-        "vivienda": 858,
-        "escenario": "1173"
-      },
-      "230303": {
-        "nivel": "M",
-        "poblacion": 2822,
-        "vivienda": 732,
-        "escenario": "1173"
-      },
       "010205": {
         "nivel": "MA",
         "poblacion": 25162,
@@ -3804,10 +3654,124 @@
         "poblacion": 520,
         "vivienda": 172,
         "escenario": "1176"
+      },
+      "040202": {
+        "nivel": "M",
+        "poblacion": 4641,
+        "vivienda": 1393,
+        "escenario": "1177"
+      },
+      "040204": {
+        "nivel": "M",
+        "poblacion": 6195,
+        "vivienda": 1775,
+        "escenario": "1177"
+      },
+      "040205": {
+        "nivel": "M",
+        "poblacion": 7106,
+        "vivienda": 2255,
+        "escenario": "1177"
+      },
+      "040206": {
+        "nivel": "M",
+        "poblacion": 4171,
+        "vivienda": 1344,
+        "escenario": "1177"
+      },
+      "040207": {
+        "nivel": "M",
+        "poblacion": 943,
+        "vivienda": 313,
+        "escenario": "1177"
+      },
+      "040208": {
+        "nivel": "M",
+        "poblacion": 15950,
+        "vivienda": 4755,
+        "escenario": "1177"
+      },
+      "040303": {
+        "nivel": "M",
+        "poblacion": 5215,
+        "vivienda": 1451,
+        "escenario": "1177"
+      },
+      "040307": {
+        "nivel": "M",
+        "poblacion": 9240,
+        "vivienda": 2559,
+        "escenario": "1177"
+      },
+      "040308": {
+        "nivel": "M",
+        "poblacion": 3685,
+        "vivienda": 950,
+        "escenario": "1177"
+      },
+      "040313": {
+        "nivel": "M",
+        "poblacion": 1877,
+        "vivienda": 615,
+        "escenario": "1177"
+      },
+      "040701": {
+        "nivel": "M",
+        "poblacion": 24073,
+        "vivienda": 6706,
+        "escenario": "1177"
+      },
+      "040702": {
+        "nivel": "M",
+        "poblacion": 8347,
+        "vivienda": 2690,
+        "escenario": "1177"
+      },
+      "040703": {
+        "nivel": "M",
+        "poblacion": 6854,
+        "vivienda": 2065,
+        "escenario": "1177"
+      },
+      "040704": {
+        "nivel": "M",
+        "poblacion": 5132,
+        "vivienda": 1461,
+        "escenario": "1177"
+      },
+      "040706": {
+        "nivel": "M",
+        "poblacion": 6456,
+        "vivienda": 2200,
+        "escenario": "1177"
+      },
+      "180301": {
+        "nivel": "M",
+        "poblacion": 66479,
+        "vivienda": 19975,
+        "escenario": "1177"
+      },
+      "180303": {
+        "nivel": "M",
+        "poblacion": 4453,
+        "vivienda": 1427,
+        "escenario": "1177"
+      },
+      "230109": {
+        "nivel": "M",
+        "poblacion": 3227,
+        "vivienda": 1635,
+        "escenario": "1177"
+      },
+      "230303": {
+        "nivel": "M",
+        "poblacion": 2822,
+        "vivienda": 732,
+        "escenario": "1177"
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2027-01-01T00:50:37Z"
+    "leido": "2027-01-01T08:36:35Z"
   },
   "quebradas": {
     "fecha": "2026-12-27",
@@ -21283,7 +21247,7 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2027-01-01T00:53:38Z"
+    "leido": "2027-01-01T08:39:37Z"
   },
   "agua": {
     "total": 37,
@@ -21811,13 +21775,13 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2027-01-01T00:53:39Z"
+    "leido": "2027-01-01T08:39:38Z"
   },
   "incendios": {
     "total": 0,
     "lista": [],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2027-01-01T00:53:40Z"
+    "leido": "2027-01-01T08:39:39Z"
   },
   "phisis": {
     "estaciones": [
@@ -24069,7 +24033,7 @@
       "clasificacion": 99.96
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2027-01-01T00:53:42Z"
+    "leido": "2027-01-01T08:39:41Z"
   },
   "dhn": {
     "generado": "2026-12-31T13:40:09Z",
@@ -24581,7 +24545,7 @@
         }
       ]
     },
-    "leido": "2027-01-01T00:53:43Z"
+    "leido": "2027-01-01T08:39:42Z"
   },
   "inaigem": {
     "estaciones": [
@@ -24627,7 +24591,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2027-01-01T00:53:43Z"
+    "leido": "2027-01-01T08:39:43Z"
   },
   "enfen_docs": {
     "docs": [
