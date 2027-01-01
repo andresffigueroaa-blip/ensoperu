@@ -1,9 +1,7 @@
 {
   "_": "Generado por pipeline/fuentes/internacional.py. Cada bloque con su centro, fecha y enlace.",
-  "actualizado": "2027-01-01T08:39:43Z",
-  "fallas": [
-    "ciifen"
-  ],
+  "actualizado": "2027-01-01T17:40:26Z",
+  "fallas": [],
   "cpc": {
     "emitido": "2026-12-10",
     "estado": "El Niño Advisory",
@@ -513,18 +511,12 @@
   },
   "mjo": {
     "ultimo": {
-      "fecha": "2026-12-27",
-      "pc1": -0.849,
-      "pc2": -0.112,
-      "amplitud": 0.86
+      "fecha": "2026-12-28",
+      "pc1": -0.764,
+      "pc2": -0.115,
+      "amplitud": 0.77
     },
     "serie": [
-      {
-        "fecha": "2026-11-13",
-        "pc1": 0.756,
-        "pc2": 1.411,
-        "amplitud": 1.6
-      },
       {
         "fecha": "2026-11-14",
         "pc1": 0.602,
@@ -767,27 +759,33 @@
       },
       {
         "fecha": "2026-12-24",
-        "pc1": -0.708,
-        "pc2": 0.079,
-        "amplitud": 0.71
+        "pc1": -0.681,
+        "pc2": 0.02,
+        "amplitud": 0.68
       },
       {
         "fecha": "2026-12-25",
-        "pc1": -0.774,
-        "pc2": -0.037,
-        "amplitud": 0.77
+        "pc1": -0.735,
+        "pc2": -0.088,
+        "amplitud": 0.74
       },
       {
         "fecha": "2026-12-26",
-        "pc1": -0.821,
-        "pc2": -0.077,
-        "amplitud": 0.82
+        "pc1": -0.77,
+        "pc2": -0.129,
+        "amplitud": 0.78
       },
       {
         "fecha": "2026-12-27",
-        "pc1": -0.849,
-        "pc2": -0.112,
-        "amplitud": 0.86
+        "pc1": -0.785,
+        "pc2": -0.165,
+        "amplitud": 0.8
+      },
+      {
+        "fecha": "2026-12-28",
+        "pc1": -0.764,
+        "pc2": -0.115,
+        "amplitud": 0.77
       }
     ],
     "activa": false,
@@ -843,8 +841,7 @@
       "titulo": "Boletin_oceano_octubre_2026",
       "fecha": "2026-12-22",
       "url": "https://ciifen.org/wp-content/uploads/2026/12/Boletin_oceano_octubre_2026.pdf"
-    },
-    "atrasado": true
+    }
   },
   "wmo": {
     "titulo": "El Niño/La Niña Update (November 2026)",
@@ -876,10 +873,10 @@
       "id": "seas5",
       "titulo": "Pluma del modelo ECMWF SEAS5, regiones Niño",
       "fuente": "ECMWF",
-      "origen": "https://charts.ecmwf.int/content/20261230153128-0ba114d072e12a00c0d456cb2054c67d0bd85455.png",
-      "huella": "07e9dc7b04de",
+      "origen": "https://charts.ecmwf.int/content/20270101153115-17e325dfd2b74b3170a915517d14f715f51f5b1e.png",
+      "huella": "fca59335b406",
       "archivo": "seas5.png",
-      "fecha": "2026-12-30"
+      "fecha": "2027-01-01"
     },
     {
       "id": "iri",
@@ -904,9 +901,9 @@
       "titulo": "Pronóstico de la MJO, ECMWF corregido",
       "fuente": "NOAA CPC",
       "origen": "https://www.cpc.ncep.noaa.gov/products/precip/mjo/img/ECMF_BC.png",
-      "huella": "8b0f293f613f",
+      "huella": "56c550bcd6a1",
       "archivo": "mjo.png",
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     },
     {
       "id": "gth",
@@ -922,9 +919,9 @@
       "titulo": "Lluvia pronosticada a 10 días, Sudamérica",
       "fuente": "CIIFEN (CHIRPS-GEFS)",
       "origen": "https://ciifen.org/wp-content/uploads/imagenes_clima/pronostico/pron_precipitacion/chirps_forecast_10days.png",
-      "huella": "5e87c20e6d58",
+      "huella": "3f225dd84ab2",
       "archivo": "chirps10.png",
-      "fecha": "2026-12-31"
+      "fecha": "2027-01-01"
     }
   ]
 }
