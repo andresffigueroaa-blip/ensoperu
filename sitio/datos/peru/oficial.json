@@ -1,6 +1,6 @@
 {
   "_": "Generado por pipeline/fuentes/peru_oficial.py. Datos oficiales tal como se publican.",
-  "actualizado": "2027-01-02T06:35:50Z",
+  "actualizado": "2027-01-02T14:44:23Z",
   "fallas": [
     "coen",
     "indeci_rss",
@@ -3457,7 +3457,7 @@
       }
     },
     "url": "https://sigrid.cenepred.gob.pe/sigridv3/escenario-aviso",
-    "leido": "2027-01-02T06:37:26Z"
+    "leido": "2027-01-02T14:45:56Z"
   },
   "quebradas": {
     "fecha": "2026-12-27",
@@ -20933,11 +20933,11 @@
       }
     },
     "url": "https://visor.geoperu.gob.pe/",
-    "leido": "2027-01-02T06:40:28Z"
+    "leido": "2027-01-02T14:48:58Z"
   },
   "agua": {
-    "total": 33,
-    "conexiones": 107620,
+    "total": 39,
+    "conexiones": 144333,
     "cortes": [
       {
         "eps": "SEDAPAL",
@@ -20960,6 +20960,16 @@
         "distrito": "150103"
       },
       {
+        "eps": "SEDAPAL",
+        "lugar": "San Juan De Miraflores, Lima",
+        "conexiones": 9187,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "150133"
+      },
+      {
         "eps": "EPS EMAPAT S.A._",
         "lugar": "Tambopata, Madre De Dios",
         "conexiones": 9021,
@@ -20980,6 +20990,16 @@
         "distrito": "200101"
       },
       {
+        "eps": "SEDAPAR  S.A.",
+        "lugar": "Paucarpata, Arequipa",
+        "conexiones": 6712,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "040112"
+      },
+      {
         "eps": "EPS GRAU S.A.",
         "lugar": "Veintiseis De Octubre, Piura",
         "conexiones": 6598,
@@ -20988,6 +21008,16 @@
         "inicio": "2026-12-10",
         "restablece": "2027-01-20",
         "distrito": "200115"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "Puente Piedra, Lima",
+        "conexiones": 6349,
+        "tipo": "Imprevista",
+        "motivo": "Rotura de tubería de agua potable",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "150125"
       },
       {
         "eps": "EPS GRAU S.A.",
@@ -21000,6 +21030,16 @@
         "distrito": "200104"
       },
       {
+        "eps": "EPS SEMAPACH S.A",
+        "lugar": "Grocio Prado, Ica",
+        "conexiones": 5428,
+        "tipo": "Imprevista",
+        "motivo": "Otros",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "110206"
+      },
+      {
         "eps": "EPS EMAQ S.R.L.",
         "lugar": "Santa Ana, Cusco",
         "conexiones": 4943,
@@ -21008,6 +21048,26 @@
         "inicio": "2027-01-07",
         "restablece": "2027-01-08",
         "distrito": "080901"
+      },
+      {
+        "eps": "EPSSSC S.A.",
+        "lugar": "Pichanaqui, Junin",
+        "conexiones": 4500,
+        "tipo": "Imprevista",
+        "motivo": "Linea de conduccion de agua cruda",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "120303"
+      },
+      {
+        "eps": "SEDAPAL",
+        "lugar": "La Molina, Lima",
+        "conexiones": 4457,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "150114"
       },
       {
         "eps": "SEDAPAL",
@@ -21220,14 +21280,14 @@
         "distrito": "150504"
       },
       {
-        "eps": "SEDAPAL",
-        "lugar": "La Molina, Lima",
-        "conexiones": 120,
-        "tipo": "Programada",
-        "motivo": "Limpieza y desinfección de reservorio/cisterna",
-        "inicio": "2027-01-06",
-        "restablece": "2027-01-07",
-        "distrito": "150114"
+        "eps": "EPS ILO S.A.",
+        "lugar": "Ilo, Moquegua",
+        "conexiones": 200,
+        "tipo": "Imprevista",
+        "motivo": "Fuga en conexión",
+        "inicio": "2027-01-02",
+        "restablece": "2027-01-02",
+        "distrito": "180301"
       },
       {
         "eps": "SEDAPAL",
@@ -21279,6 +21339,10 @@
         "cortes": 1,
         "conexiones": 9792
       },
+      "150133": {
+        "cortes": 1,
+        "conexiones": 9187
+      },
       "170101": {
         "cortes": 1,
         "conexiones": 9021
@@ -21287,17 +21351,37 @@
         "cortes": 1,
         "conexiones": 7140
       },
+      "040112": {
+        "cortes": 1,
+        "conexiones": 6712
+      },
       "200115": {
         "cortes": 1,
         "conexiones": 6598
+      },
+      "150125": {
+        "cortes": 1,
+        "conexiones": 6349
       },
       "200104": {
         "cortes": 1,
         "conexiones": 5601
       },
+      "110206": {
+        "cortes": 1,
+        "conexiones": 5428
+      },
       "080901": {
         "cortes": 1,
         "conexiones": 4943
+      },
+      "120303": {
+        "cortes": 1,
+        "conexiones": 4500
+      },
+      "150114": {
+        "cortes": 1,
+        "conexiones": 4457
       },
       "150109": {
         "cortes": 1,
@@ -21383,9 +21467,9 @@
         "cortes": 1,
         "conexiones": 301
       },
-      "150114": {
+      "180301": {
         "cortes": 1,
-        "conexiones": 120
+        "conexiones": 200
       },
       "150135": {
         "cortes": 1,
@@ -21405,13 +21489,13 @@
       }
     },
     "url": "https://www.sunass.gob.pe/",
-    "leido": "2027-01-02T06:40:30Z"
+    "leido": "2027-01-02T14:48:59Z"
   },
   "incendios": {
     "total": 0,
     "lista": [],
     "url": "https://geo.serfor.gob.pe/visor/",
-    "leido": "2027-01-02T06:40:30Z"
+    "leido": "2027-01-02T14:49:00Z"
   },
   "phisis": {
     "estaciones": [
@@ -23663,27 +23747,23 @@
       "clasificacion": 99.96
     },
     "url": "http://met.igp.gob.pe/variabclim/",
-    "leido": "2027-01-02T06:40:32Z"
+    "leido": "2027-01-02T14:49:02Z"
   },
   "dhn": {
-    "generado": "2027-01-01T13:42:42Z",
+    "generado": "2027-01-02T13:32:56Z",
     "fuente": "Copernicus Marine - OSTIA L4 NRT (METOFFICE-GLO-SST-L4-NRT-OBS-SST-V2)",
     "url": "https://www.dhn.mil.pe/",
     "nino12": {
-      "tsm_actual": 29.0292,
-      "tsm_fecha": "2026-12-31",
-      "atsm_actual": 5.5025,
-      "atsm_fecha": "2026-12-31",
+      "tsm_actual": 29.2288,
+      "tsm_fecha": "2027-01-01",
+      "atsm_actual": 5.6041,
+      "atsm_fecha": "2027-01-01",
       "atsm_mensual": {
-        "mes": "Diciembre 2026",
-        "valor": 5.9891,
-        "dias": 31
+        "mes": "Enero 2027",
+        "valor": 5.6041,
+        "dias": 1
       },
       "atsm": [
-        {
-          "fecha": "2026-11-02",
-          "valor": 5.8294
-        },
         {
           "fecha": "2026-11-03",
           "valor": 5.8991
@@ -23919,24 +23999,24 @@
         {
           "fecha": "2026-12-31",
           "valor": 5.5025
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 5.6041
         }
       ]
     },
     "nino34": {
-      "tsm_actual": 30.08,
-      "tsm_fecha": "2026-12-31",
-      "atsm_actual": 3.624,
-      "atsm_fecha": "2026-12-31",
+      "tsm_actual": 30.1089,
+      "tsm_fecha": "2027-01-01",
+      "atsm_actual": 3.6053,
+      "atsm_fecha": "2027-01-01",
       "atsm_mensual": {
-        "mes": "Diciembre 2026",
-        "valor": 3.52,
-        "dias": 31
+        "mes": "Enero 2027",
+        "valor": 3.6053,
+        "dias": 1
       },
       "atsm": [
-        {
-          "fecha": "2026-11-02",
-          "valor": 3.2299
-        },
         {
           "fecha": "2026-11-03",
           "valor": 3.263
@@ -24172,10 +24252,14 @@
         {
           "fecha": "2026-12-31",
           "valor": 3.624
+        },
+        {
+          "fecha": "2027-01-01",
+          "valor": 3.6053
         }
       ]
     },
-    "leido": "2027-01-02T06:40:33Z"
+    "leido": "2027-01-02T14:49:03Z"
   },
   "inaigem": {
     "estaciones": [
@@ -24213,7 +24297,7 @@
       },
       {
         "nombre": "Upiscocha",
-        "semaforo": "verde",
+        "semaforo": "amarillo",
         "altitud": 4700.0,
         "lat": -13.774011,
         "lon": -71.25605,
@@ -24221,7 +24305,7 @@
       }
     ],
     "url": "https://www.inaigem.gob.pe/",
-    "leido": "2027-01-02T06:40:34Z"
+    "leido": "2027-01-02T14:49:03Z"
   },
   "enfen_docs": {
     "docs": [
